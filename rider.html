@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bakala Express — Rider App</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="container app-header__inner">
+      <a href="rider.html" class="brand" aria-label="Bakala Express Rider App">
+        <span class="brand__mark" aria-hidden="true" style="color:var(--color-accent);">
+          <svg viewBox="0 0 32 32" fill="none">
+            <rect width="32" height="32" rx="9" fill="currentColor"/>
+            <path d="M8 20.5a3 3 0 1 0 6 0 3 3 0 0 0-6 0Zm10 0a3 3 0 1 0 6 0 3 3 0 0 0-6 0ZM14 20.5h4M10 17l3-6h5l2 4h3" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="brand__text">
+          <span class="brand__name">Bakala Express &middot; Rider</span>
+          <span class="brand__tagline">Sector 4B Delivery Dispatch</span>
+        </span>
+      </a>
+
+      <div class="portal-topbar-meta" id="rider-header-actions">
+        <a href="index.html" target="_blank" rel="noopener" class="portal-link">Customer App ↗</a>
+        <a href="seller.html" target="_blank" rel="noopener" class="portal-link portal-link--seller">Seller Panel ↗</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="rider-root" class="app-main container" tabindex="-1">
+    <div class="loading-card" role="status">
+      <div class="spinner" aria-hidden="true"></div>
+      <p>Loading Rider App...</p>
+    </div>
+  </main>
+
+  <div class="toast-region" id="toast-region" aria-live="polite" aria-atomic="false"></div>
+  <script src="rider.js" defer></script>
+</body>
+</html>

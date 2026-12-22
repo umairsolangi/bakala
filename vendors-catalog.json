@@ -1,0 +1,1129 @@
+{
+    "metadata":  {
+                     "project":  "Bakala Express â€” Sector 4B Pilot",
+                     "location":  "Sector 4B, Baldia Town, Karachi, Pakistan",
+                     "currency":  "PKR",
+                     "total_vendors":  41,
+                     "total_categories":  12,
+                     "total_products":  123,
+                     "price_sources":  [
+                                           "Commissioner Office Karachi official price notifications",
+                                           "Naheed.pk",
+                                           "Metro Online Pakistan (metro-online.pk)",
+                                           "Dvago.pk / Dawaai.pk",
+                                           "Foodpanda Karachi",
+                                           "Daraz.pk",
+                                           "Karachi Sabzi Mandi & local neighborhood market rates"
+                                       ],
+                     "image_url_note":  "Real photographic product image URLs sourced via live web image search (Bing Image CDN thumbnails referencing Pakistani retailers & culinary photography, 123/123 products mapped)."
+                 },
+    "flat_catalog":  [
+                         {
+                             "vendor_id":  "4B-001",
+                             "shop_name":  "Saqib General Store",
+                             "category":  "Grocery & General",
+                             "product_name":  "Dalda Cooking Oil (1L Pouch)",
+                             "price_pkr":  625,
+                             "image_url":  "https://tse1.mm.bing.net/th/id/OIP.mfgLUNblNLXXVp5ga6JLygHaHa?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Naheed.pk Karachi retail reference (~PKR 625)"
+                         },
+                         {
+                             "vendor_id":  "4B-001",
+                             "shop_name":  "Saqib General Store",
+                             "category":  "Grocery & General",
+                             "product_name":  "Olper\u0027s Milk (1L)",
+                             "price_pkr":  372,
+                             "image_url":  "https://tse2.mm.bing.net/th/id/OIP.ZM0tcaDJXaIjd5NVl9cO1wHaHa?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Metro Online Pakistan reference (~PKR 372)"
+                         },
+                         {
+                             "vendor_id":  "4B-001",
+                             "shop_name":  "Saqib General Store",
+                             "category":  "Grocery & General",
+                             "product_name":  "White Sugar (1 kg)",
+                             "price_pkr":  180,
+                             "image_url":  "https://tse1.mm.bing.net/th/id/OIP.80IZU6FDXm04_lz3spXanQAAAA?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Naheed.pk / Metro Online range (PKR 165-200/kg)"
+                         },
+                         {
+                             "vendor_id":  "4B-002",
+                             "shop_name":  "Siddique Bhai General Store",
+                             "category":  "Grocery & General",
+                             "product_name":  "Tapal Danedar Tea (900g Pack)",
+                             "price_pkr":  1600,
+                             "image_url":  "https://tse2.mm.bing.net/th/id/OIP.ymQyyXN5heu23_grF66DQwHaHa?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Naheed.pk / Metro Online range (PKR 1,450-1,750)"
+                         },
+                         {
+                             "vendor_id":  "4B-002",
+                             "shop_name":  "Siddique Bhai General Store",
+                             "category":  "Grocery & General",
+                             "product_name":  "Surf Excel Washing Powder (1 kg)",
+                             "price_pkr":  640,
+                             "image_url":  "https://tse2.mm.bing.net/th/id/OIP.B3rwdB3ROCXNzID0myXlFQHaHa?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Naheed.pk / Metro Online range (PKR 600-680)"
+                         },
+                         {
+                             "vendor_id":  "4B-002",
+                             "shop_name":  "Siddique Bhai General Store",
+                             "category":  "Grocery & General",
+                             "product_name":  "Super Kernel Basmati Rice (1 kg)",
+                             "price_pkr":  380,
+                             "image_url":  "https://tse4.mm.bing.net/th/id/OIP.cPtmTIdoYCKsH1-SrGvn6wHaHa?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Metro Online / Naheed.pk range (PKR 250-450/kg)"
+                         },
+                         {
+                             "vendor_id":  "4B-003",
+                             "shop_name":  "Paracha General Store",
+                             "category":  "Grocery & General",
+                             "product_name":  "Dalda Cooking Oil (4.5L Bottle)",
+                             "price_pkr":  2965,
+                             "image_url":  "https://tse4.mm.bing.net/th/id/OIP.nfgZOSgR0gMT6rMUMpEMeAHaHa?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Naheed.pk Karachi retail reference (~PKR 2,965)"
+                         },
+                         {
+                             "vendor_id":  "4B-003",
+                             "shop_name":  "Paracha General Store",
+                             "category":  "Grocery & General",
+                             "product_name":  "Chakki Atta (5 kg Pack)",
+                             "price_pkr":  750,
+                             "image_url":  "https://tse3.mm.bing.net/th/id/OIP.78t8pPKzMk32wGA-OemQVwHaHa?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Naheed.pk / Metro Online range (PKR 650-850)"
+                         },
+                         {
+                             "vendor_id":  "4B-003",
+                             "shop_name":  "Paracha General Store",
+                             "category":  "Grocery & General",
+                             "product_name":  "Daal Masoor (1 kg)",
+                             "price_pkr":  330,
+                             "image_url":  "https://tse3.mm.bing.net/th/id/OIP.t9HzT0KqoCoQhkHCKXSxRQHaHa?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Naheed.pk Karachi retail reference (~PKR 330)"
+                         },
+                         {
+                             "vendor_id":  "4B-004",
+                             "shop_name":  "Ishfaq General Store",
+                             "category":  "Grocery & General",
+                             "product_name":  "Surf Excel Washing Powder (500g)",
+                             "price_pkr":  310,
+                             "image_url":  "https://tse3.mm.bing.net/th/id/OIP.n32_fNktEcoWaTi9_ZwaHgHaHa?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Naheed.pk Karachi retail reference (~PKR 310)"
+                         },
+                         {
+                             "vendor_id":  "4B-004",
+                             "shop_name":  "Ishfaq General Store",
+                             "category":  "Grocery & General",
+                             "product_name":  "Lifebuoy Soap Bar (Standard)",
+                             "price_pkr":  120,
+                             "image_url":  "https://tse3.mm.bing.net/th/id/OIP.poQq78KWY6AtgkpQsNF9BwHaHa?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Naheed.pk range (PKR 110-130)"
+                         },
+                         {
+                             "vendor_id":  "4B-004",
+                             "shop_name":  "Ishfaq General Store",
+                             "category":  "Grocery & General",
+                             "product_name":  "Shan Biryani Masala (50g-60g)",
+                             "price_pkr":  155,
+                             "image_url":  "https://tse2.mm.bing.net/th/id/OIP.JADqoJsYXUOJT_RKnilffAHaHa?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Naheed.pk range (PKR 150-160)"
+                         },
+                         {
+                             "vendor_id":  "4B-005",
+                             "shop_name":  "Jawed Fried Items",
+                             "category":  "Prepared Foods",
+                             "product_name":  "Aloo Samosa (1 pc)",
+                             "price_pkr":  40,
+                             "image_url":  "https://tse3.mm.bing.net/th/id/OIP.UOaYlQ5Q831Q4nd6PSWwjwHaEL?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Karachi street food range (PKR 30-50/pc)"
+                         },
+                         {
+                             "vendor_id":  "4B-005",
+                             "shop_name":  "Jawed Fried Items",
+                             "category":  "Prepared Foods",
+                             "product_name":  "Mix Pakora (Plate)",
+                             "price_pkr":  150,
+                             "image_url":  "https://tse3.mm.bing.net/th/id/OIP.71VpoBVMKJgOtnSlAXvgeAHaLG?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Karachi local snack shop range (PKR 100-200/plate)"
+                         },
+                         {
+                             "vendor_id":  "4B-005",
+                             "shop_name":  "Jawed Fried Items",
+                             "category":  "Prepared Foods",
+                             "product_name":  "Plain French Fries (Regular)",
+                             "price_pkr":  150,
+                             "image_url":  "https://tse4.mm.bing.net/th/id/OIP.KRaPBG-D8x53wBKZNYquTwHaE7?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Karachi fast-food range (PKR 100-200)"
+                         },
+                         {
+                             "vendor_id":  "4B-006",
+                             "shop_name":  "Manzoor Bakery",
+                             "category":  "Dairy & Bakery",
+                             "product_name":  "Cake Rusk (350g-400g Pack)",
+                             "price_pkr":  500,
+                             "image_url":  "https://tse4.mm.bing.net/th/id/OIP.KgphrimIu-uUeGj7HJ4auQHaF7?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Karachi bakery / Daraz range (PKR 450-650)"
+                         },
+                         {
+                             "vendor_id":  "4B-006",
+                             "shop_name":  "Manzoor Bakery",
+                             "category":  "Dairy & Bakery",
+                             "product_name":  "Bakery Cream Roll (1 pc)",
+                             "price_pkr":  50,
+                             "image_url":  "https://tse4.mm.bing.net/th/id/OIP.Vct4eXj5NgHdjf-VT1o6bwHaEK?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Karachi neighborhood bakery range (PKR 30-60)"
+                         },
+                         {
+                             "vendor_id":  "4B-006",
+                             "shop_name":  "Manzoor Bakery",
+                             "category":  "Dairy & Bakery",
+                             "product_name":  "Standard Cream Cake (1 kg)",
+                             "price_pkr":  1500,
+                             "image_url":  "https://tse3.mm.bing.net/th/id/OIP.PGUOqO3k21mPIKJwc7H0WQHaHa?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Karachi local bakery range (PKR 1,200-2,500/kg)"
+                         },
+                         {
+                             "vendor_id":  "4B-007",
+                             "shop_name":  "Memon Hardwares",
+                             "category":  "Hardware & Tools",
+                             "product_name":  "Philips LED Bulb (12W)",
+                             "price_pkr":  450,
+                             "image_url":  "https://tse4.mm.bing.net/th/id/OIP.JYn8aM_kkMjVPVbtCg6xuAHaHa?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Daraz.pk / Pakistan hardware market range (PKR 350-700)"
+                         },
+                         {
+                             "vendor_id":  "4B-007",
+                             "shop_name":  "Memon Hardwares",
+                             "category":  "Hardware & Tools",
+                             "product_name":  "PVC Electrical Insulation Tape (1 Roll)",
+                             "price_pkr":  60,
+                             "image_url":  "https://tse1.mm.bing.net/th/id/OIP.-qrwNPWnROpsdQ_xgW0CFgHaHa?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Daraz.pk / local hardware range (PKR 30-100/roll)"
+                         },
+                         {
+                             "vendor_id":  "4B-007",
+                             "shop_name":  "Memon Hardwares",
+                             "category":  "Hardware & Tools",
+                             "product_name":  "Standard Brass/Iron Padlock",
+                             "price_pkr":  350,
+                             "image_url":  "https://tse1.mm.bing.net/th/id/OIP.1ZiVHh-I23PJAqPNyG1l-AHaHa?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Pakistan hardware market range (PKR 200-400 indoor)"
+                         },
+                         {
+                             "vendor_id":  "4B-008",
+                             "shop_name":  "Al Madina Tandoor",
+                             "category":  "Daily Essentials",
+                             "product_name":  "Tandoori Plain Roti / Chapati (1 pc)",
+                             "price_pkr":  18,
+                             "image_url":  "https://tse3.mm.bing.net/th/id/OIP.P4bQHivVHDAffO0a0fgZUwHaFc?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Karachi tandoor market reality (PKR 15-20; official PKR 10-14)"
+                         },
+                         {
+                             "vendor_id":  "4B-008",
+                             "shop_name":  "Al Madina Tandoor",
+                             "category":  "Daily Essentials",
+                             "product_name":  "Plain Naan (1 pc)",
+                             "price_pkr":  25,
+                             "image_url":  "https://tse2.mm.bing.net/th/id/OIP.6JbdSxn6H2H2LsYeayUMxwHaKd?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Karachi tandoor market reality (PKR 25-30; official PKR 15-18)"
+                         },
+                         {
+                             "vendor_id":  "4B-008",
+                             "shop_name":  "Al Madina Tandoor",
+                             "category":  "Daily Essentials",
+                             "product_name":  "Roghni Naan (1 pc)",
+                             "price_pkr":  50,
+                             "image_url":  "https://tse3.mm.bing.net/th/id/OIP.RcUrDk2257QDxAQD_fUw4wHaHa?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Karachi tandoor range (PKR 40-70)"
+                         },
+                         {
+                             "vendor_id":  "4B-009",
+                             "shop_name":  "Raheem General Store",
+                             "category":  "Grocery & General",
+                             "product_name":  "Colgate Toothpaste (100g)",
+                             "price_pkr":  260,
+                             "image_url":  "https://tse4.mm.bing.net/th/id/OIP.lvcOj9ewQx4gwntnGDd6iQHaHa?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Metro Online / Naheed.pk range (PKR 236-350)"
+                         },
+                         {
+                             "vendor_id":  "4B-009",
+                             "shop_name":  "Raheem General Store",
+                             "category":  "Grocery & General",
+                             "product_name":  "Dawn Bread (Large)",
+                             "price_pkr":  220,
+                             "image_url":  "https://tse1.mm.bing.net/th/id/OIP.7ZNgMg1FmDK691SC8SqNfgHaHa?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Naheed.pk / Metro Online range (PKR 150-280)"
+                         },
+                         {
+                             "vendor_id":  "4B-009",
+                             "shop_name":  "Raheem General Store",
+                             "category":  "Grocery & General",
+                             "product_name":  "Pepsi (1.5L Bottle)",
+                             "price_pkr":  215,
+                             "image_url":  "https://tse3.mm.bing.net/th/id/OIP.cKArzNcBI6_O_h4eI-ue4QHaHa?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Naheed.pk / Metro Online range (PKR 210-220)"
+                         },
+                         {
+                             "vendor_id":  "4B-010",
+                             "shop_name":  "Attack Wholesale Egg Shop",
+                             "category":  "Wholesale & Bakery",
+                             "product_name":  "Farm Eggs â€” Retail Pack (1 Dozen)",
+                             "price_pkr":  298,
+                             "image_url":  "https://tse2.mm.bing.net/th/id/OIP.2RdrM33aqzFBCznCeZOOkQHaFj?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Commissioner Office Karachi official retail rate (PKR 298/doz, min 58g/egg)"
+                         },
+                         {
+                             "vendor_id":  "4B-010",
+                             "shop_name":  "Attack Wholesale Egg Shop",
+                             "category":  "Wholesale & Bakery",
+                             "product_name":  "Farm Eggs â€” Wholesale Rate (1 Dozen)",
+                             "price_pkr":  290,
+                             "image_url":  "https://tse2.mm.bing.net/th/id/OIP.2RdrM33aqzFBCznCeZOOkQHaFj?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Commissioner Office Karachi official wholesale rate (PKR 290/doz)"
+                         },
+                         {
+                             "vendor_id":  "4B-010",
+                             "shop_name":  "Attack Wholesale Egg Shop",
+                             "category":  "Wholesale & Bakery",
+                             "product_name":  "Farm Eggs â€” Wholesale Tray (30 Eggs / 2.5 Dozen)",
+                             "price_pkr":  725,
+                             "image_url":  "https://tse1.mm.bing.net/th/id/OIP.Bwdes_urfijj6VEtjqDIhAHaHa?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Derived from Commissioner Karachi wholesale rate (2.5 x PKR 290)"
+                         },
+                         {
+                             "vendor_id":  "4B-011",
+                             "shop_name":  "Rahil Fruits Shops",
+                             "category":  "Fresh Produce",
+                             "product_name":  "Banana / Kela (1 kg)",
+                             "price_pkr":  130,
+                             "image_url":  "https://tse2.mm.bing.net/th/id/OIP.rgFjI2CL_LUwYXXD48T4ggHaHa?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Karachi market/CK price list range (PKR 100-150/kg)"
+                         },
+                         {
+                             "vendor_id":  "4B-011",
+                             "shop_name":  "Rahil Fruits Shops",
+                             "category":  "Fresh Produce",
+                             "product_name":  "Kala Kullu / Golden Apple (1 kg)",
+                             "price_pkr":  290,
+                             "image_url":  "https://tse3.mm.bing.net/th/id/OIP.F9--eTFHzmnQ2FQ0qRf5MwHaJ4?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Karachi market range (PKR 250-320/kg)"
+                         },
+                         {
+                             "vendor_id":  "4B-011",
+                             "shop_name":  "Rahil Fruits Shops",
+                             "category":  "Fresh Produce",
+                             "product_name":  "Guava / Amrood (1 kg)",
+                             "price_pkr":  130,
+                             "image_url":  "https://tse3.mm.bing.net/th/id/OIP.iXIl3zNwxYyepvicbbMcRQHaE8?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Karachi Sabzi Mandi / retail range (PKR 120-140/kg)"
+                         },
+                         {
+                             "vendor_id":  "4B-012",
+                             "shop_name":  "Lala Tandoor Shop",
+                             "category":  "Daily Essentials",
+                             "product_name":  "Tandoori Plain Roti / Chapati (1 pc)",
+                             "price_pkr":  15,
+                             "image_url":  "https://tse3.mm.bing.net/th/id/OIP.P4bQHivVHDAffO0a0fgZUwHaFc?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Karachi tandoor market reality (PKR 15-20)"
+                         },
+                         {
+                             "vendor_id":  "4B-012",
+                             "shop_name":  "Lala Tandoor Shop",
+                             "category":  "Daily Essentials",
+                             "product_name":  "Plain Naan (1 pc)",
+                             "price_pkr":  25,
+                             "image_url":  "https://tse2.mm.bing.net/th/id/OIP.6JbdSxn6H2H2LsYeayUMxwHaKd?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Karachi tandoor market reality (PKR 25-30)"
+                         },
+                         {
+                             "vendor_id":  "4B-012",
+                             "shop_name":  "Lala Tandoor Shop",
+                             "category":  "Daily Essentials",
+                             "product_name":  "Tandoori Paratha (1 pc)",
+                             "price_pkr":  70,
+                             "image_url":  "https://tse2.mm.bing.net/th/id/OIP.Ol1h4TEDcdmd7vN-KXN6NwHaHa?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Karachi tandoor range (PKR 60-130)"
+                         },
+                         {
+                             "vendor_id":  "4B-013",
+                             "shop_name":  "Rehan Hardware",
+                             "category":  "Hardware & Tools",
+                             "product_name":  "Steel Claw Hammer (16oz)",
+                             "price_pkr":  650,
+                             "image_url":  "https://tse3.mm.bing.net/th/id/OIP.cJxFPai_mzr773CEK_1LzgHaHI?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Daraz.pk / local hardware range (PKR 400-1,200)"
+                         },
+                         {
+                             "vendor_id":  "4B-013",
+                             "shop_name":  "Rehan Hardware",
+                             "category":  "Hardware & Tools",
+                             "product_name":  "6-in-1 Multi-Bit Screwdriver Set",
+                             "price_pkr":  450,
+                             "image_url":  "https://tse2.mm.bing.net/th/id/OIP.NuBJdnYZ8OAHnP5Y5HLzIgHaH_?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Daraz.pk precision/pocket set range (PKR 250-600)"
+                         },
+                         {
+                             "vendor_id":  "4B-013",
+                             "shop_name":  "Rehan Hardware",
+                             "category":  "Hardware & Tools",
+                             "product_name":  "Heavy-Duty Gate / Shutter Padlock",
+                             "price_pkr":  850,
+                             "image_url":  "https://tse2.mm.bing.net/th/id/OIP.oDTnEkuePBHBWY8FxP_kMAHaHa?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Pakistan hardware market range (PKR 600-1,500)"
+                         },
+                         {
+                             "vendor_id":  "4B-014",
+                             "shop_name":  "Mazhar Bakery and Milk Shop",
+                             "category":  "Dairy & Bakery",
+                             "product_name":  "Fresh Milk (1 Litre)",
+                             "price_pkr":  250,
+                             "image_url":  "https://tse3.mm.bing.net/th/id/OIP.Z-qKi1yZ2RnN6x8mKy3N3gHaHa?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Commissioner Office Karachi official retail rate (PKR 250/L)"
+                         },
+                         {
+                             "vendor_id":  "4B-014",
+                             "shop_name":  "Mazhar Bakery and Milk Shop",
+                             "category":  "Dairy & Bakery",
+                             "product_name":  "Dawn Bread (Large)",
+                             "price_pkr":  220,
+                             "image_url":  "https://tse1.mm.bing.net/th/id/OIP.7ZNgMg1FmDK691SC8SqNfgHaHa?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Karachi retail range (PKR 150-280)"
+                         },
+                         {
+                             "vendor_id":  "4B-014",
+                             "shop_name":  "Mazhar Bakery and Milk Shop",
+                             "category":  "Dairy & Bakery",
+                             "product_name":  "Bakery Cream Roll (1 pc)",
+                             "price_pkr":  50,
+                             "image_url":  "https://tse4.mm.bing.net/th/id/OIP.Vct4eXj5NgHdjf-VT1o6bwHaEK?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Karachi neighborhood bakery range (PKR 30-60)"
+                         },
+                         {
+                             "vendor_id":  "4B-015",
+                             "shop_name":  "Classic Junk Foods",
+                             "category":  "Prepared Foods",
+                             "product_name":  "Zinger Burger",
+                             "price_pkr":  380,
+                             "image_url":  "https://tse1.mm.bing.net/th/id/OIP.OuKPeC7DDwr97dj5IAse_QHaHa?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Karachi local diner / Foodpanda range (PKR 300-450)"
+                         },
+                         {
+                             "vendor_id":  "4B-015",
+                             "shop_name":  "Classic Junk Foods",
+                             "category":  "Prepared Foods",
+                             "product_name":  "Club Sandwich",
+                             "price_pkr":  420,
+                             "image_url":  "https://tse3.mm.bing.net/th/id/OIP.wugacLtHyQBX4AgYv2T2qgHaFc?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Karachi local fast-food range (PKR 350-450)"
+                         },
+                         {
+                             "vendor_id":  "4B-015",
+                             "shop_name":  "Classic Junk Foods",
+                             "category":  "Prepared Foods",
+                             "product_name":  "Mayo Garlic Fries",
+                             "price_pkr":  220,
+                             "image_url":  "https://tse2.mm.bing.net/th/id/OIP.mUsA2ITgMr2DJz86NgdbawHaEK?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Karachi fast-food range (PKR 180-300)"
+                         },
+                         {
+                             "vendor_id":  "4B-016",
+                             "shop_name":  "Mama Bhatti Roti House",
+                             "category":  "Daily Essentials",
+                             "product_name":  "Tandoori Plain Roti / Chapati (1 pc)",
+                             "price_pkr":  20,
+                             "image_url":  "https://tse3.mm.bing.net/th/id/OIP.P4bQHivVHDAffO0a0fgZUwHaFc?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Karachi tandoor market reality (PKR 15-20)"
+                         },
+                         {
+                             "vendor_id":  "4B-016",
+                             "shop_name":  "Mama Bhatti Roti House",
+                             "category":  "Daily Essentials",
+                             "product_name":  "Plain Naan (1 pc)",
+                             "price_pkr":  30,
+                             "image_url":  "https://tse2.mm.bing.net/th/id/OIP.6JbdSxn6H2H2LsYeayUMxwHaKd?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Karachi tandoor market reality (PKR 25-30)"
+                         },
+                         {
+                             "vendor_id":  "4B-016",
+                             "shop_name":  "Mama Bhatti Roti House",
+                             "category":  "Daily Essentials",
+                             "product_name":  "Roghni Naan (1 pc)",
+                             "price_pkr":  60,
+                             "image_url":  "https://tse3.mm.bing.net/th/id/OIP.RcUrDk2257QDxAQD_fUw4wHaHa?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Karachi tandoor range (PKR 40-70)"
+                         },
+                         {
+                             "vendor_id":  "4B-017",
+                             "shop_name":  "Tariq Halwa Puri",
+                             "category":  "Prepared Foods",
+                             "product_name":  "Halwa Puri Breakfast Plate (2 Puris, Chana, Aloo & Halwa)",
+                             "price_pkr":  130,
+                             "image_url":  "https://tse3.mm.bing.net/th/id/OIP.ddBjMm619NYOxYcVMK2UxwHaHa?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Karachi street-side breakfast range (PKR 60-150)"
+                         },
+                         {
+                             "vendor_id":  "4B-017",
+                             "shop_name":  "Tariq Halwa Puri",
+                             "category":  "Prepared Foods",
+                             "product_name":  "Special Double Halwa Puri Serving",
+                             "price_pkr":  250,
+                             "image_url":  "https://tse3.mm.bing.net/th/id/OIP.ddBjMm619NYOxYcVMK2UxwHaHa?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Karachi breakfast spot / delivery portion range (PKR 200-350)"
+                         },
+                         {
+                             "vendor_id":  "4B-017",
+                             "shop_name":  "Tariq Halwa Puri",
+                             "category":  "Prepared Foods",
+                             "product_name":  "Plain Breakfast Paratha",
+                             "price_pkr":  80,
+                             "image_url":  "https://tse2.mm.bing.net/th/id/OIP.Ol1h4TEDcdmd7vN-KXN6NwHaHa?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Karachi tandoor/breakfast range (PKR 60-130)"
+                         },
+                         {
+                             "vendor_id":  "4B-018",
+                             "shop_name":  "Rehan Confectionery Store",
+                             "category":  "Wholesale & Snacks",
+                             "product_name":  "Lay\u0027s Potato Chips (Standard 30g-40g Pack)",
+                             "price_pkr":  40,
+                             "image_url":  "https://tse2.mm.bing.net/th/id/OIP.0HVA-aqtHnzy_c9qLwy0kAHaHa?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Naheed.pk Karachi retail reference (~PKR 40)"
+                         },
+                         {
+                             "vendor_id":  "4B-018",
+                             "shop_name":  "Rehan Confectionery Store",
+                             "category":  "Wholesale & Snacks",
+                             "product_name":  "Peek Freans Sooper Classic Chocolate (132g)",
+                             "price_pkr":  100,
+                             "image_url":  "https://tse3.mm.bing.net/th/id/OIP.hT9G0AuZzf-gK2ex-fQLkQAAAA?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Naheed.pk Karachi retail reference (~PKR 100)"
+                         },
+                         {
+                             "vendor_id":  "4B-018",
+                             "shop_name":  "Rehan Confectionery Store",
+                             "category":  "Wholesale & Snacks",
+                             "product_name":  "Cadbury Dairy Milk (Small Bar, ~27g)",
+                             "price_pkr":  90,
+                             "image_url":  "https://tse4.mm.bing.net/th/id/OIP.uSzZh95FMxxUvvM_XQs2VwHaHa?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Naheed.pk range (PKR 80-100)"
+                         },
+                         {
+                             "vendor_id":  "4B-019",
+                             "shop_name":  "Abdullah Vegetables Shop",
+                             "category":  "Fresh Produce",
+                             "product_name":  "Onion / Pyaaz (1 kg)",
+                             "price_pkr":  165,
+                             "image_url":  "https://tse2.mm.bing.net/th/id/OIP.uf7i_SohYYqgemlf-oefHAHaHX?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Karachi retail range (PKR 150-185/kg)"
+                         },
+                         {
+                             "vendor_id":  "4B-019",
+                             "shop_name":  "Abdullah Vegetables Shop",
+                             "category":  "Fresh Produce",
+                             "product_name":  "Tomato / Tamatar (1 kg)",
+                             "price_pkr":  160,
+                             "image_url":  "https://tse2.mm.bing.net/th/id/OIP.r5J_YvAhJmqfXUh_Sj8fYAHaLG?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Karachi retail range (PKR 130-210/kg)"
+                         },
+                         {
+                             "vendor_id":  "4B-019",
+                             "shop_name":  "Abdullah Vegetables Shop",
+                             "category":  "Fresh Produce",
+                             "product_name":  "Okra / Bhindi (1 kg)",
+                             "price_pkr":  130,
+                             "image_url":  "https://tse2.mm.bing.net/th/id/OIP.xumRcwl7KSMGud_gi7oWhwAAAA?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Karachi market range (PKR 100-160/kg)"
+                         },
+                         {
+                             "vendor_id":  "4B-020",
+                             "shop_name":  "Al Madina Fast Foods",
+                             "category":  "Prepared Foods",
+                             "product_name":  "Quarter Chicken Broast (with Bun & Fries)",
+                             "price_pkr":  420,
+                             "image_url":  "https://tse1.mm.bing.net/th/id/OIP.N_US-DkcsEE49p--ZD1ypgHaEK?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Karachi Foodpanda / local range (PKR 325-500)"
+                         },
+                         {
+                             "vendor_id":  "4B-020",
+                             "shop_name":  "Al Madina Fast Foods",
+                             "category":  "Prepared Foods",
+                             "product_name":  "Zinger Burger",
+                             "price_pkr":  400,
+                             "image_url":  "https://tse1.mm.bing.net/th/id/OIP.OuKPeC7DDwr97dj5IAse_QHaHa?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Karachi local / Foodpanda range (PKR 300-450)"
+                         },
+                         {
+                             "vendor_id":  "4B-020",
+                             "shop_name":  "Al Madina Fast Foods",
+                             "category":  "Prepared Foods",
+                             "product_name":  "Loaded / Pizza Fries",
+                             "price_pkr":  350,
+                             "image_url":  "https://tse2.mm.bing.net/th/id/OIP.-89XbUVO37McEhivfgPt2wHaEK?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Karachi fast-food range (PKR 280-450)"
+                         },
+                         {
+                             "vendor_id":  "4B-021",
+                             "shop_name":  "Gujjar Milk Shop",
+                             "category":  "Dairy & Bakery",
+                             "product_name":  "Fresh Milk (1 Litre)",
+                             "price_pkr":  250,
+                             "image_url":  "https://tse3.mm.bing.net/th/id/OIP.Z-qKi1yZ2RnN6x8mKy3N3gHaHa?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Commissioner Office Karachi official retail rate (PKR 250/L)"
+                         },
+                         {
+                             "vendor_id":  "4B-021",
+                             "shop_name":  "Gujjar Milk Shop",
+                             "category":  "Dairy & Bakery",
+                             "product_name":  "Fresh Yogurt / Dahi (1 kg)",
+                             "price_pkr":  320,
+                             "image_url":  "https://tse3.mm.bing.net/th/id/OIP.AiZ5qT7Gwf70k8kL0iMwvAHaE8?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Karachi local dairy market range (PKR 300-350/kg)"
+                         },
+                         {
+                             "vendor_id":  "4B-021",
+                             "shop_name":  "Gujjar Milk Shop",
+                             "category":  "Dairy & Bakery",
+                             "product_name":  "Farm Eggs (1 Dozen)",
+                             "price_pkr":  298,
+                             "image_url":  "https://tse2.mm.bing.net/th/id/OIP.2RdrM33aqzFBCznCeZOOkQHaFj?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Commissioner Office Karachi official retail rate (PKR 298/doz)"
+                         },
+                         {
+                             "vendor_id":  "4B-022",
+                             "shop_name":  "Zaheer General Store",
+                             "category":  "Grocery & General",
+                             "product_name":  "Nestle Pure Life Water (1.5L)",
+                             "price_pkr":  90,
+                             "image_url":  "https://tse2.mm.bing.net/th/id/OIP.vCQUEA8p5Jjo3ehdXvjvggHaH_?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Metro Online / Naheed.pk range (PKR 60-99)"
+                         },
+                         {
+                             "vendor_id":  "4B-022",
+                             "shop_name":  "Zaheer General Store",
+                             "category":  "Grocery & General",
+                             "product_name":  "Peek Freans Sooper Original (156g)",
+                             "price_pkr":  100,
+                             "image_url":  "https://tse1.mm.bing.net/th/id/OIP.cfAiNqZyT9vWmRx-1zfNOQHaHa?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Naheed.pk Karachi retail reference (~PKR 100)"
+                         },
+                         {
+                             "vendor_id":  "4B-022",
+                             "shop_name":  "Zaheer General Store",
+                             "category":  "Grocery & General",
+                             "product_name":  "Shan Chicken Masala (50g-60g)",
+                             "price_pkr":  155,
+                             "image_url":  "https://tse4.mm.bing.net/th/id/OIP.PEkv7BJR1Qi77NZBZBsbaQHaHa?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Naheed.pk range (PKR 150-160)"
+                         },
+                         {
+                             "vendor_id":  "4B-023",
+                             "shop_name":  "Memon Samoosa Corner",
+                             "category":  "Prepared Foods",
+                             "product_name":  "Aloo Samosa (1 pc)",
+                             "price_pkr":  40,
+                             "image_url":  "https://tse3.mm.bing.net/th/id/OIP.UOaYlQ5Q831Q4nd6PSWwjwHaEL?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Karachi street food range (PKR 30-50/pc)"
+                         },
+                         {
+                             "vendor_id":  "4B-023",
+                             "shop_name":  "Memon Samoosa Corner",
+                             "category":  "Prepared Foods",
+                             "product_name":  "Qeema Samosa (1 pc)",
+                             "price_pkr":  70,
+                             "image_url":  "https://tse3.mm.bing.net/th/id/OIP.kd1aPSwtj-KYdpjRRc-ZRgHaKe?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Karachi street food range (PKR 50-80/pc)"
+                         },
+                         {
+                             "vendor_id":  "4B-023",
+                             "shop_name":  "Memon Samoosa Corner",
+                             "category":  "Prepared Foods",
+                             "product_name":  "Mix Pakora (500g)",
+                             "price_pkr":  250,
+                             "image_url":  "https://tse3.mm.bing.net/th/id/OIP.71VpoBVMKJgOtnSlAXvgeAHaLG?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Derived from Karachi market range (PKR 400-600/kg)"
+                         },
+                         {
+                             "vendor_id":  "4B-024",
+                             "shop_name":  "Ali Gift Shop",
+                             "category":  "Novelties & Gifts",
+                             "product_name":  "Printed Ceramic Gift Mug",
+                             "price_pkr":  450,
+                             "image_url":  "https://tse3.mm.bing.net/th/id/OIP.DhrDCVUpRYbngddNh48KcAHaJ4?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Karachi gift shop range (PKR 350-500 simple; up to PKR 900+)"
+                         },
+                         {
+                             "vendor_id":  "4B-024",
+                             "shop_name":  "Ali Gift Shop",
+                             "category":  "Novelties & Gifts",
+                             "product_name":  "Mini / Pocket Plush Teddy Bear",
+                             "price_pkr":  500,
+                             "image_url":  "https://tse4.mm.bing.net/th/id/OIP.IDImnSEwrXxGRCALHBu9SQHaHa?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Karachi gift shop range (PKR 300-600)"
+                         },
+                         {
+                             "vendor_id":  "4B-024",
+                             "shop_name":  "Ali Gift Shop",
+                             "category":  "Novelties & Gifts",
+                             "product_name":  "Medium Gift Plush Teddy Bear",
+                             "price_pkr":  1200,
+                             "image_url":  "https://tse4.mm.bing.net/th/id/OIP.NAj8hPW35M_YOR622TAR1AHaHa?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Karachi gift shop range (PKR 1,000-2,500)"
+                         },
+                         {
+                             "vendor_id":  "4B-025",
+                             "shop_name":  "Al Qadir Paan Shop",
+                             "category":  "Refreshments",
+                             "product_name":  "Standard Meetha Paan (1 pc)",
+                             "price_pkr":  50,
+                             "image_url":  "https://tse3.mm.bing.net/th/id/OIP.0E4PCa5kzI6-raGsvR0bsQHaFc?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Karachi local paan shop range (PKR 30-50)"
+                         },
+                         {
+                             "vendor_id":  "4B-025",
+                             "shop_name":  "Al Qadir Paan Shop",
+                             "category":  "Refreshments",
+                             "product_name":  "Special Dry-Fruit / Malai Meetha Paan (1 pc)",
+                             "price_pkr":  100,
+                             "image_url":  "https://tse3.mm.bing.net/th/id/OIP.0E4PCa5kzI6-raGsvR0bsQHaFc?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Karachi specialty paan range (PKR 80-150)"
+                         },
+                         {
+                             "vendor_id":  "4B-025",
+                             "shop_name":  "Al Qadir Paan Shop",
+                             "category":  "Refreshments",
+                             "product_name":  "Nestle Pure Life Water (1.5L)",
+                             "price_pkr":  90,
+                             "image_url":  "https://tse2.mm.bing.net/th/id/OIP.vCQUEA8p5Jjo3ehdXvjvggHaH_?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Metro Online / Naheed.pk range (PKR 60-99)"
+                         },
+                         {
+                             "vendor_id":  "4B-026",
+                             "shop_name":  "Quetta Ice Depot",
+                             "category":  "Daily Essentials",
+                             "product_name":  "Commercial Ice Block (Full Standard Slab)",
+                             "price_pkr":  350,
+                             "image_url":  "https://tse3.mm.bing.net/th/id/OIP.TX_eoOa3hWt7Y8jLt9pC0wHaHa?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Karachi ice factory/depot range (PKR 250-450/block)"
+                         },
+                         {
+                             "vendor_id":  "4B-026",
+                             "shop_name":  "Quetta Ice Depot",
+                             "category":  "Daily Essentials",
+                             "product_name":  "Commercial Ice Block (Half Slab)",
+                             "price_pkr":  180,
+                             "image_url":  "https://tse3.mm.bing.net/th/id/OIP.TX_eoOa3hWt7Y8jLt9pC0wHaHa?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Proportional half cut of Karachi standard ice slab"
+                         },
+                         {
+                             "vendor_id":  "4B-026",
+                             "shop_name":  "Quetta Ice Depot",
+                             "category":  "Daily Essentials",
+                             "product_name":  "Crushed / Quarter Ice Portion",
+                             "price_pkr":  100,
+                             "image_url":  "https://tse4.mm.bing.net/th/id/OIP.D3Zt0nYN1AGIuHEQK_jwrAAAAA?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Proportional quarter cut of Karachi standard ice slab"
+                         },
+                         {
+                             "vendor_id":  "4B-027",
+                             "shop_name":  "Quetta Hotel",
+                             "category":  "Prepared Foods",
+                             "product_name":  "Doodh Patti Chai (Cup)",
+                             "price_pkr":  70,
+                             "image_url":  "https://tse2.mm.bing.net/th/id/OIP.kTET9TOoUL9o_nBwMbrdcgHaE8?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Karachi Quetta hotel / dhaba range (PKR 50-80)"
+                         },
+                         {
+                             "vendor_id":  "4B-027",
+                             "shop_name":  "Quetta Hotel",
+                             "category":  "Prepared Foods",
+                             "product_name":  "Plain Paratha",
+                             "price_pkr":  80,
+                             "image_url":  "https://tse2.mm.bing.net/th/id/OIP.Ol1h4TEDcdmd7vN-KXN6NwHaHa?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Karachi dhaba/tandoor range (PKR 60-130)"
+                         },
+                         {
+                             "vendor_id":  "4B-027",
+                             "shop_name":  "Quetta Hotel",
+                             "category":  "Prepared Foods",
+                             "product_name":  "Chai & Paratha Combo",
+                             "price_pkr":  150,
+                             "image_url":  "https://tse3.mm.bing.net/th/id/OIP.pX_dX5TxHh3YS-13-rgZEwHaHa?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Combined from verified Karachi dhaba chai + paratha rates"
+                         },
+                         {
+                             "vendor_id":  "4B-028",
+                             "shop_name":  "Raheel Milk Shop",
+                             "category":  "Dairy & Bakery",
+                             "product_name":  "Fresh Milk (1 Litre)",
+                             "price_pkr":  250,
+                             "image_url":  "https://tse3.mm.bing.net/th/id/OIP.Z-qKi1yZ2RnN6x8mKy3N3gHaHa?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Commissioner Office Karachi official retail rate (PKR 250/L)"
+                         },
+                         {
+                             "vendor_id":  "4B-028",
+                             "shop_name":  "Raheel Milk Shop",
+                             "category":  "Dairy & Bakery",
+                             "product_name":  "Malai Yogurt / Dahi (1 kg)",
+                             "price_pkr":  340,
+                             "image_url":  "https://tse3.mm.bing.net/th/id/OIP.AiZ5qT7Gwf70k8kL0iMwvAHaE8?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Karachi local dairy market range (PKR 300-350+/kg)"
+                         },
+                         {
+                             "vendor_id":  "4B-028",
+                             "shop_name":  "Raheel Milk Shop",
+                             "category":  "Dairy & Bakery",
+                             "product_name":  "Fresh Milk (Half Litre)",
+                             "price_pkr":  125,
+                             "image_url":  "https://tse3.mm.bing.net/th/id/OIP.Z-qKi1yZ2RnN6x8mKy3N3gHaHa?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Half of Commissioner Office Karachi official retail rate (PKR 250/L)"
+                         },
+                         {
+                             "vendor_id":  "4B-029",
+                             "shop_name":  "Kathiawari Roll Point",
+                             "category":  "Prepared Foods",
+                             "product_name":  "Chicken Mayo Garlic Paratha Roll",
+                             "price_pkr":  240,
+                             "image_url":  "https://tse4.mm.bing.net/th/id/OIP._F6sRL383FR7cebVdip4wQHaEK?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Karachi roll corner range (PKR 180-300)"
+                         },
+                         {
+                             "vendor_id":  "4B-029",
+                             "shop_name":  "Kathiawari Roll Point",
+                             "category":  "Prepared Foods",
+                             "product_name":  "Beef Seekh Kabab Roll",
+                             "price_pkr":  280,
+                             "image_url":  "https://tse4.mm.bing.net/th/id/OIP.5_CqCIYe-cU3NbSMG7Fk5QHaKB?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Karachi roll corner range (PKR 220-350)"
+                         },
+                         {
+                             "vendor_id":  "4B-029",
+                             "shop_name":  "Kathiawari Roll Point",
+                             "category":  "Prepared Foods",
+                             "product_name":  "Zinger Paratha Roll",
+                             "price_pkr":  320,
+                             "image_url":  "https://tse1.mm.bing.net/th/id/OIP.LKtY6n7sxWejTgAvM10_7AHaFj?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Karachi fast-food roll range (PKR 250-420)"
+                         },
+                         {
+                             "vendor_id":  "4B-030",
+                             "shop_name":  "Ali Spices",
+                             "category":  "Grocery & General",
+                             "product_name":  "National Turmeric Powder / Haldi (50g)",
+                             "price_pkr":  140,
+                             "image_url":  "https://tse2.mm.bing.net/th/id/OIP.2X-Yz3TIBGG_AZ7NMfgBkgHaHa?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Naheed.pk Karachi retail reference (~PKR 140); specialty spice vendor"
+                         },
+                         {
+                             "vendor_id":  "4B-030",
+                             "shop_name":  "Ali Spices",
+                             "category":  "Grocery & General",
+                             "product_name":  "National Red Chili Powder (200g)",
+                             "price_pkr":  380,
+                             "image_url":  "https://tse2.mm.bing.net/th/id/OIP.RAUgCXjsFZCBIKXTualcogHaHa?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Naheed.pk Karachi retail reference (~PKR 380)"
+                         },
+                         {
+                             "vendor_id":  "4B-030",
+                             "shop_name":  "Ali Spices",
+                             "category":  "Grocery & General",
+                             "product_name":  "Whole White Cumin Seeds / Zeera (100g)",
+                             "price_pkr":  180,
+                             "image_url":  "https://tse1.mm.bing.net/th/id/OIP.VIRy1YfoqMj9KPL8bVyMRgHaHa?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Metro Online range (PKR 170-340 for 100g-200g)"
+                         },
+                         {
+                             "vendor_id":  "4B-031",
+                             "shop_name":  "Amjad Gola Ganda",
+                             "category":  "Refreshments",
+                             "product_name":  "Classic Syrup Gola Ganda",
+                             "price_pkr":  150,
+                             "image_url":  "https://tse1.mm.bing.net/th/id/OIP.XH-TvmIygP64HsGTTWsloQHaEK?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Karachi street gola ganda range (PKR 150-400)"
+                         },
+                         {
+                             "vendor_id":  "4B-031",
+                             "shop_name":  "Amjad Gola Ganda",
+                             "category":  "Refreshments",
+                             "product_name":  "Special Condensed Milk & Khoya Gola Ganda",
+                             "price_pkr":  250,
+                             "image_url":  "https://tse1.mm.bing.net/th/id/OIP.XH-TvmIygP64HsGTTWsloQHaEK?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Karachi street gola ganda range (PKR 150-400)"
+                         },
+                         {
+                             "vendor_id":  "4B-031",
+                             "shop_name":  "Amjad Gola Ganda",
+                             "category":  "Refreshments",
+                             "product_name":  "Premium Ice Cream Gola Ganda",
+                             "price_pkr":  350,
+                             "image_url":  "https://tse3.mm.bing.net/th/id/OIP.GdHqBmOiMYv6YAmQL8cUyAHaHT?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Karachi specialty gola ganda range (PKR 150-400+)"
+                         },
+                         {
+                             "vendor_id":  "4B-032",
+                             "shop_name":  "Razzaq Pan Shop",
+                             "category":  "Refreshments",
+                             "product_name":  "Standard Meetha Paan (1 pc)",
+                             "price_pkr":  40,
+                             "image_url":  "https://tse3.mm.bing.net/th/id/OIP.0E4PCa5kzI6-raGsvR0bsQHaFc?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Karachi local paan shop range (PKR 30-50)"
+                         },
+                         {
+                             "vendor_id":  "4B-032",
+                             "shop_name":  "Razzaq Pan Shop",
+                             "category":  "Refreshments",
+                             "product_name":  "Special Silver-Foiled / Malai Paan (1 pc)",
+                             "price_pkr":  110,
+                             "image_url":  "https://tse3.mm.bing.net/th/id/OIP.0E4PCa5kzI6-raGsvR0bsQHaFc?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Karachi specialty paan range (PKR 80-150)"
+                         },
+                         {
+                             "vendor_id":  "4B-032",
+                             "shop_name":  "Razzaq Pan Shop",
+                             "category":  "Refreshments",
+                             "product_name":  "Lay\u0027s Potato Chips (Standard Pack)",
+                             "price_pkr":  40,
+                             "image_url":  "https://tse2.mm.bing.net/th/id/OIP.0HVA-aqtHnzy_c9qLwy0kAHaHa?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Naheed.pk retail reference (~PKR 40)"
+                         },
+                         {
+                             "vendor_id":  "4B-033",
+                             "shop_name":  "Zahid Medical Store",
+                             "category":  "Health & Pharmacy",
+                             "product_name":  "Panadol 500mg Tablets (Strip of 10)",
+                             "price_pkr":  30,
+                             "image_url":  "https://tse3.mm.bing.net/th/id/OIP.YRNhl9BFTc2UEseJfRzkMwHaHa?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Dvago.pk / Dawaai.pk range (PKR 20-30/strip)"
+                         },
+                         {
+                             "vendor_id":  "4B-033",
+                             "shop_name":  "Zahid Medical Store",
+                             "category":  "Health & Pharmacy",
+                             "product_name":  "Augmentin 625mg Tablets (Strip of 6)",
+                             "price_pkr":  300,
+                             "image_url":  "https://tse4.mm.bing.net/th/id/OIP.Tl4gg8qHu7kCo_kF-QhnhAHaHa?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Dvago.pk range (PKR 280-320/strip; prescription medicine)"
+                         },
+                         {
+                             "vendor_id":  "4B-033",
+                             "shop_name":  "Zahid Medical Store",
+                             "category":  "Health & Pharmacy",
+                             "product_name":  "ORS Low Osmolar Sachet (1 pc)",
+                             "price_pkr":  25,
+                             "image_url":  "https://tse2.mm.bing.net/th/id/OIP.lO0aMg1chRelpW61mUq7KQHaKh?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Dvago.pk range (PKR 18-30/sachet)"
+                         },
+                         {
+                             "vendor_id":  "4B-034",
+                             "shop_name":  "Waqar Chicken Shop",
+                             "category":  "Fresh Meat",
+                             "product_name":  "Broiler Chicken Meat (Cleaned, 1 kg)",
+                             "price_pkr":  650,
+                             "image_url":  "https://tse3.mm.bing.net/th/id/OIP.VE0z5i_dMmHOJp-HGGxybAHaHa?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Commissioner Office Karachi official retail rate (PKR 650/kg, without liver & gizzard)"
+                         },
+                         {
+                             "vendor_id":  "4B-034",
+                             "shop_name":  "Waqar Chicken Shop",
+                             "category":  "Fresh Meat",
+                             "product_name":  "Live Broiler Chicken (1 kg)",
+                             "price_pkr":  434,
+                             "image_url":  "https://tse3.mm.bing.net/th/id/OIP.691Jo2f7nT05eE9dEJYp7gHaHa?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Commissioner Office Karachi official retail rate (PKR 434/kg)"
+                         },
+                         {
+                             "vendor_id":  "4B-034",
+                             "shop_name":  "Waqar Chicken Shop",
+                             "category":  "Fresh Meat",
+                             "product_name":  "Farm Eggs (1 Dozen)",
+                             "price_pkr":  298,
+                             "image_url":  "https://tse2.mm.bing.net/th/id/OIP.2RdrM33aqzFBCznCeZOOkQHaFj?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Commissioner Office Karachi official retail rate (PKR 298/doz)"
+                         },
+                         {
+                             "vendor_id":  "4B-035",
+                             "shop_name":  "Asad Ullah Vegetables",
+                             "category":  "Fresh Produce",
+                             "product_name":  "Potato / Aloo (1 kg)",
+                             "price_pkr":  75,
+                             "image_url":  "https://tse3.mm.bing.net/th/id/OIP.AfVSrnikTH7N6X8qZAr81QHaKY?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Karachi retail range (PKR 65-90/kg)"
+                         },
+                         {
+                             "vendor_id":  "4B-035",
+                             "shop_name":  "Asad Ullah Vegetables",
+                             "category":  "Fresh Produce",
+                             "product_name":  "Ginger / Adrak (1 kg)",
+                             "price_pkr":  280,
+                             "image_url":  "https://tse1.mm.bing.net/th/id/OIP.ZQm2S_gBmJHHdRLREYxZggHaHa?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Karachi Sabzi Mandi retail translation (PKR 250-300+/kg)"
+                         },
+                         {
+                             "vendor_id":  "4B-035",
+                             "shop_name":  "Asad Ullah Vegetables",
+                             "category":  "Fresh Produce",
+                             "product_name":  "Garlic / Lehsun (1 kg)",
+                             "price_pkr":  200,
+                             "image_url":  "https://tse1.mm.bing.net/th/id/OIP.Q9Ivp39AoOo1Bye5xMQo7gHaGB?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Karachi Sabzi Mandi retail translation (PKR 180-220+/kg)"
+                         },
+                         {
+                             "vendor_id":  "4B-036",
+                             "shop_name":  "Mashallah Burger Point",
+                             "category":  "Prepared Foods",
+                             "product_name":  "Anda Shami Bun Kabab",
+                             "price_pkr":  140,
+                             "image_url":  "https://tse3.mm.bing.net/th/id/OIP.msPaBNPGcsWm6zMOWmaFWwHaEK?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Karachi classic street vendor range (PKR 80-150)"
+                         },
+                         {
+                             "vendor_id":  "4B-036",
+                             "shop_name":  "Mashallah Burger Point",
+                             "category":  "Prepared Foods",
+                             "product_name":  "Local Zinger Burger",
+                             "price_pkr":  350,
+                             "image_url":  "https://tse1.mm.bing.net/th/id/OIP.OuKPeC7DDwr97dj5IAse_QHaHa?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Karachi standalone diner range (PKR 300-450)"
+                         },
+                         {
+                             "vendor_id":  "4B-036",
+                             "shop_name":  "Mashallah Burger Point",
+                             "category":  "Prepared Foods",
+                             "product_name":  "Masala French Fries",
+                             "price_pkr":  200,
+                             "image_url":  "https://tse2.mm.bing.net/th/id/OIP.NtfGuMwWhWx0pwkRMrS_IgHaHa?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Karachi fast-food range (PKR 180-300)"
+                         },
+                         {
+                             "vendor_id":  "4B-037",
+                             "shop_name":  "Hafiz Medical Store",
+                             "category":  "Health & Pharmacy",
+                             "product_name":  "Disprin 300mg Tablets (Strip of 10)",
+                             "price_pkr":  32,
+                             "image_url":  "https://tse4.mm.bing.net/th/id/OIP.XZo3jTrLjIAPdwaeoDQ1JAHaHa?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "SmartMedics / Dvago range (PKR 30-35/strip)"
+                         },
+                         {
+                             "vendor_id":  "4B-037",
+                             "shop_name":  "Hafiz Medical Store",
+                             "category":  "Health & Pharmacy",
+                             "product_name":  "Brufen Suspension Syrup (Bottle)",
+                             "price_pkr":  150,
+                             "image_url":  "https://tse2.mm.bing.net/th/id/OIP.m1fTcp2vwbF5DPsPgtRwVgHaHa?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Dvago.pk / Dawaai.pk range (PKR 120-200/bottle)"
+                         },
+                         {
+                             "vendor_id":  "4B-037",
+                             "shop_name":  "Hafiz Medical Store",
+                             "category":  "Health & Pharmacy",
+                             "product_name":  "Liquid ORS Ready-to-Use (500ml Bottle)",
+                             "price_pkr":  120,
+                             "image_url":  "https://tse1.mm.bing.net/th/id/OIP.FZQ48CTsuFTyiBZfxcGdmgHaHa?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Dvago.pk / Dawaai.pk range (PKR 80-150/bottle)"
+                         },
+                         {
+                             "vendor_id":  "4B-038",
+                             "shop_name":  "Noor Chicken Shop",
+                             "category":  "Fresh Meat",
+                             "product_name":  "Broiler Chicken Meat (Cleaned, 1 kg)",
+                             "price_pkr":  650,
+                             "image_url":  "https://tse3.mm.bing.net/th/id/OIP.VE0z5i_dMmHOJp-HGGxybAHaHa?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Commissioner Office Karachi official retail rate (PKR 650/kg)"
+                         },
+                         {
+                             "vendor_id":  "4B-038",
+                             "shop_name":  "Noor Chicken Shop",
+                             "category":  "Fresh Meat",
+                             "product_name":  "Broiler Chicken Meat (Cleaned, 500g)",
+                             "price_pkr":  325,
+                             "image_url":  "https://tse3.mm.bing.net/th/id/OIP.VE0z5i_dMmHOJp-HGGxybAHaHa?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Half of Commissioner Office Karachi official retail rate (PKR 650/kg)"
+                         },
+                         {
+                             "vendor_id":  "4B-038",
+                             "shop_name":  "Noor Chicken Shop",
+                             "category":  "Fresh Meat",
+                             "product_name":  "Live Broiler Chicken (1 kg)",
+                             "price_pkr":  434,
+                             "image_url":  "https://tse3.mm.bing.net/th/id/OIP.691Jo2f7nT05eE9dEJYp7gHaHa?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Commissioner Office Karachi official retail rate (PKR 434/kg)"
+                         },
+                         {
+                             "vendor_id":  "4B-039",
+                             "shop_name":  "Sharjeel General Store",
+                             "category":  "Grocery & General",
+                             "product_name":  "Lifebuoy Soap Value Pack (3-Pack)",
+                             "price_pkr":  380,
+                             "image_url":  "https://tse4.mm.bing.net/th/id/OIP.U1DkzHaFBFu5Pv7eBQZXsAHaHa?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Naheed.pk Karachi retail reference (~PKR 380)"
+                         },
+                         {
+                             "vendor_id":  "4B-039",
+                             "shop_name":  "Sharjeel General Store",
+                             "category":  "Grocery & General",
+                             "product_name":  "National Chaat Masala (50g)",
+                             "price_pkr":  109,
+                             "image_url":  "https://tse2.mm.bing.net/th/id/OIP.Vsy9o_tVbhC6ZXAHgGJojAHaHa?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Metro Online Pakistan reference (~PKR 109)"
+                         },
+                         {
+                             "vendor_id":  "4B-039",
+                             "shop_name":  "Sharjeel General Store",
+                             "category":  "Grocery & General",
+                             "product_name":  "Olper\u0027s Milk (1L)",
+                             "price_pkr":  372,
+                             "image_url":  "https://tse2.mm.bing.net/th/id/OIP.ZM0tcaDJXaIjd5NVl9cO1wHaHa?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Metro Online Pakistan reference (~PKR 372)"
+                         },
+                         {
+                             "vendor_id":  "4B-040",
+                             "shop_name":  "Mazhar Milk Shop",
+                             "category":  "Dairy & Bakery",
+                             "product_name":  "Fresh Milk (1 Litre)",
+                             "price_pkr":  250,
+                             "image_url":  "https://tse3.mm.bing.net/th/id/OIP.Z-qKi1yZ2RnN6x8mKy3N3gHaHa?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Commissioner Office Karachi official retail rate (PKR 250/L)"
+                         },
+                         {
+                             "vendor_id":  "4B-040",
+                             "shop_name":  "Mazhar Milk Shop",
+                             "category":  "Dairy & Bakery",
+                             "product_name":  "Fresh Yogurt / Dahi (1 kg)",
+                             "price_pkr":  310,
+                             "image_url":  "https://tse3.mm.bing.net/th/id/OIP.AiZ5qT7Gwf70k8kL0iMwvAHaE8?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Karachi local dairy market range (PKR 300-350/kg)"
+                         },
+                         {
+                             "vendor_id":  "4B-040",
+                             "shop_name":  "Mazhar Milk Shop",
+                             "category":  "Dairy & Bakery",
+                             "product_name":  "Dawn Bread (Large)",
+                             "price_pkr":  220,
+                             "image_url":  "https://tse1.mm.bing.net/th/id/OIP.7ZNgMg1FmDK691SC8SqNfgHaHa?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Karachi retail range (PKR 150-280)"
+                         },
+                         {
+                             "vendor_id":  "4B-041",
+                             "shop_name":  "Paracha General Store (B2)",
+                             "category":  "Grocery & General",
+                             "product_name":  "Dalda Cooking Oil (1L Pouch)",
+                             "price_pkr":  625,
+                             "image_url":  "https://tse1.mm.bing.net/th/id/OIP.mfgLUNblNLXXVp5ga6JLygHaHa?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Naheed.pk Karachi retail reference (~PKR 625)"
+                         },
+                         {
+                             "vendor_id":  "4B-041",
+                             "shop_name":  "Paracha General Store (B2)",
+                             "category":  "Grocery & General",
+                             "product_name":  "Mehran Chaat Masala (100g)",
+                             "price_pkr":  190,
+                             "image_url":  "https://tse1.mm.bing.net/th/id/OIP.-3B1hbtweFgz3nXPaM2tXgAAAA?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Naheed.pk Karachi retail reference (~PKR 190)"
+                         },
+                         {
+                             "vendor_id":  "4B-041",
+                             "shop_name":  "Paracha General Store (B2)",
+                             "category":  "Grocery & General",
+                             "product_name":  "National Garam Masala Powder (50g)",
+                             "price_pkr":  120,
+                             "image_url":  "https://tse4.mm.bing.net/th/id/OIP.hUheLPO6SN3gXolIGsSqPAHaHa?w=320&h=320&c=7&rs=1&p=0",
+                             "source_or_notes":  "Naheed.pk / Metro Online range (PKR 100-130)"
+                         }
+                     ]
+}
