@@ -1,16 +1,21 @@
 /**
- * Bakala Express — Dedicated Seller Panel (Separate Window)
- * Syncs live with Customer App (index.html) and Rider App (rider.html) via localStorage.
+ * Bakala Express — Pilot Seller Monitor (Single Admin Account, Read-Only)
+ * - Uses a single Pilot Admin login (no individual seller accounts during pilot).
+ * - Displays ONLY active orders with a live 1-second elapsed timer since order placement.
+ * - Read-only: no controls to update, cancel, or complete orders (Rider handles all updates).
+ * - Automatically syncs in real time whenever the Rider updates order status.
  */
 (function () {
   'use strict';
 
   const STORAGE_KEY = 'bakala_express_pilot_state_v3';
-  const SESSION_KEY = 'bakala_express_seller_session_v1';
-  const DEMO_PIN = '1234';
+  const SESSION_KEY = 'bakala_express_pilot_admin_session_v1';
+  const LOGIN_PIN = '1234';
 
   const ui = {
-    activeTab: 'incoming', // 'incoming' | 'history' | 'inventory'
+    activeTab: 'orders', // 'orders' | 'items'
+    selectedShopFilter: 'ALL',
+    itemSearch: '',
     lastSnapshot: ''
   };
 
@@ -27,15 +32,25 @@
     return `Rs. ${Number(amount || 0).toLocaleString('en-PK')}`;
   }
 
-  function formatRelativeTime(iso) {
-    const d = new Date(iso);
-    if (Number.isNaN(d.getTime())) return '';
-    const mins = Math.round((Date.now() - d.getTime()) / 60000);
-    if (mins < 1) return 'Just now';
-    if (mins < 60) return `${mins} min ago`;
-    const hrs = Math.round(mins / 60);
-    if (hrs < 24) return `${hrs} hr ago`;
-    return d.toLocaleDateString('en-PK', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' });
+  function formatElapsed(isoString) {
+    const startMs = new Date(isoString).getTime();
+    if (Number.isNaN(startMs)) return '00:00';
+    const totalSec = Math.max(0, Math.floor((Date.now() - startMs) / 1000));
+    const hrs = Math.floor(totalSec / 3600);
+    const mins = Math.floor((totalSec % 3600) / 60);
+    const secs = totalSec % 60;
+    const pad = (n) => String(n).padStart(2, '0');
+    if (hrs > 0) return `${pad(hrs)}:${pad(mins)}:${pad(secs)}`;
+    return `${pad(mins)}:${pad(secs)}`;
+  }
+
+  function getElapsedToneClass(isoString) {
+    const startMs = new Date(isoString).getTime();
+    if (Number.isNaN(startMs)) return '';
+    const mins = (Date.now() - startMs) / 60000;
+    if (mins >= 25) return 'elapsed-timer--urgent';
+    if (mins >= 12) return 'elapsed-timer--warn';
+    return '';
   }
 
   function showToast(message, tone = 'success') {
@@ -47,7 +62,7 @@
     const remove = () => toast.remove();
     toast.querySelector('.toast__close').addEventListener('click', remove);
     region.appendChild(toast);
-    setTimeout(remove, 3500);
+    setTimeout(remove, 3200);
   }
 
   function readAppState() {
@@ -59,12 +74,6 @@
     } catch {
       return null;
     }
-  }
-
-  function writeAppState(nextState) {
-    const serialized = JSON.stringify(nextState);
-    ui.lastSnapshot = serialized;
-    window.localStorage.setItem(STORAGE_KEY, serialized);
   }
 
   function getSession() {
@@ -84,20 +93,18 @@
     }
   }
 
-  function getStatusLabel(status) {
+  function getStatusMeta(status) {
     const map = {
-      pending: { label: 'New Order — Needs Confirmation', cls: 'status-badge--pending' },
-      confirmed_by_seller: { label: 'Confirmed — Start Packing', cls: 'status-badge--active' },
-      preparing: { label: 'Packing Order', cls: 'status-badge--active' },
-      ready_for_pickup: { label: 'Ready for Rider Pickup', cls: 'status-badge--open' },
-      picked_up: { label: 'Rider Picked Up (En Route)', cls: 'status-badge--active' },
-      delivered: { label: 'Delivered', cls: 'status-badge--delivered' },
-      cancelled: { label: 'Cancelled', cls: 'status-badge--cancelled' }
+      pending: { label: 'Pending Rider Pickup / Confirmation', cls: 'status-badge--pending' },
+      confirmed_by_seller: { label: 'Confirmed (Rider Assigned)', cls: 'status-badge--active' },
+      preparing: { label: 'Preparing at Shop', cls: 'status-badge--active' },
+      ready_for_pickup: { label: 'Ready for Pickup', cls: 'status-badge--open' },
+      picked_up: { label: 'Picked Up — Rider On the Way', cls: 'status-badge--active' }
     };
     return map[status] || { label: status, cls: 'status-badge--closed' };
   }
 
-  function renderHeader(session, appState) {
+  function renderHeader(session) {
     const actions = document.getElementById('seller-header-actions');
     if (!actions) return;
 
@@ -109,24 +116,14 @@
       return;
     }
 
-    const shop = session.shopId !== 'ALL' && appState
-      ? appState.shops.find((s) => s.id === session.shopId)
-      : null;
-
-    const toggleHtml = shop
-      ? `
-        <button type="button" class="btn btn--sm ${shop.isOpen ? 'btn--primary' : 'btn--secondary'}" data-action="toggle-shop-open">
-          ${shop.isOpen ? '● Store Open' : '○ Store Closed'}
-        </button>
-      `
-      : `<span class="status-badge status-badge--open">All 41 Shops Mode</span>`;
+    const badgeLabel = session.shopId === 'ALL' ? 'Pilot Admin · Read-Only' : `${session.shopId} · Read-Only`;
 
     actions.innerHTML = `
-      ${toggleHtml}
-      <button type="button" class="btn btn--ghost btn--sm" data-action="manual-refresh">↻ Refresh</button>
+      <span class="status-badge status-badge--open">${escapeHtml(badgeLabel)}</span>
+      <button type="button" class="btn btn--ghost btn--sm" data-action="manual-refresh">↻ Sync</button>
       <a href="index.html" target="_blank" rel="noopener" class="portal-link">Customer ↗</a>
       <a href="rider.html" target="_blank" rel="noopener" class="portal-link portal-link--rider">Rider ↗</a>
-      <button type="button" class="btn btn--danger-outline btn--sm" data-action="seller-logout">Logout</button>
+      <button type="button" class="btn btn--danger-outline btn--sm" data-action="admin-logout">Logout</button>
     `;
   }
 
@@ -135,7 +132,7 @@
       return `
         <div class="portal-login-wrap">
           <div class="portal-login-card">
-            <span class="portal-login-card__badge portal-login-card__badge--seller">Seller Portal</span>
+            <span class="portal-login-card__badge portal-login-card__badge--seller">Seller Panel Login</span>
             <h1>Initialize Sector 4B Store Data</h1>
             <p class="portal-login-card__sub">
               Please open the Customer App once in this browser so all 41 Sector 4B shops load into shared storage, then click Refresh.
@@ -150,7 +147,7 @@
     }
 
     const optionsHtml = [
-      `<option value="ALL">All Sector 4B Shops (Multi-Shop Manager — 41 Vendors)</option>`,
+      `<option value="ALL">Pilot Admin — All Sector 4B Shops (41 Vendors)</option>`,
       ...appState.shops.map(
         (s) => `<option value="${escapeHtml(s.id)}">${escapeHtml(s.id)} — ${escapeHtml(s.name)} (${escapeHtml(s.category)})</option>`
       )
@@ -160,223 +157,315 @@
       <div class="portal-login-wrap">
         <div class="portal-login-card">
           <span class="portal-login-card__badge portal-login-card__badge--seller">Seller Panel Login</span>
-          <h1>Sign in to your Bakala</h1>
+          <h1>Sign in to Seller Monitor</h1>
           <p class="portal-login-card__sub">
-            Manage incoming Sector 4B customer orders, confirm &amp; prepare items, dispatch to riders, and update live shop stock.
+            Select your Sector 4B shop (or Pilot Admin for all shops) to monitor live active orders and elapsed timers in real time.
           </p>
 
           <form id="seller-login-form" novalidate>
             <div class="form-group">
-              <label for="seller-shop-select">Select Shop / Vendor ID <span class="req">*</span></label>
+              <label for="seller-shop-select">Select Shop / Admin Account <span class="req">*</span></label>
               <select id="seller-shop-select" name="shopId" required>
                 ${optionsHtml}
               </select>
             </div>
 
             <div class="form-group">
-              <label for="seller-pin">Seller PIN <span class="req">*</span></label>
-              <input type="password" id="seller-pin" name="pin" value="" placeholder="Enter 4-digit PIN (e.g. 1234)" maxlength="8" required />
+              <label for="seller-pin">PIN Code <span class="req">*</span></label>
+              <input type="password" id="seller-pin" name="pin" value="" placeholder="Enter PIN" maxlength="8" required autocomplete="current-password" />
               <span class="field-error" id="seller-login-error" role="alert"></span>
             </div>
 
-            <button type="submit" class="btn btn--primary btn--full">Login to Seller Dashboard &rarr;</button>
+            <button type="submit" class="btn btn--primary btn--full">Login to Seller Panel &rarr;</button>
           </form>
-
-          <div class="demo-creds-box">
-            <strong>Pilot Demo Credentials (PIN: <code>1234</code>)</strong>
-            <span class="muted">Quick sign-in as a shopkeeper or multi-shop manager:</span>
-            <div class="demo-quick-row">
-              <button type="button" class="btn btn--secondary btn--sm" data-action="quick-seller-login" data-shop-id="ALL">All 41 Shops</button>
-              <button type="button" class="btn btn--secondary btn--sm" data-action="quick-seller-login" data-shop-id="4B-001">4B-001 Saqib</button>
-              <button type="button" class="btn btn--secondary btn--sm" data-action="quick-seller-login" data-shop-id="4B-004">4B-004 Ishfaq</button>
-              <button type="button" class="btn btn--secondary btn--sm" data-action="quick-seller-login" data-shop-id="4B-006">4B-006 Manzoor</button>
-            </div>
-          </div>
         </div>
       </div>
     `;
   }
 
-  function renderOrderCard(order) {
-    const st = getStatusLabel(order.status);
+  function renderActiveOrderCard(order, appState) {
+    const st = getStatusMeta(order.status);
+    const shop = appState && Array.isArray(appState.shops)
+      ? appState.shops.find((s) => s.id === order.shopId)
+      : null;
+
     const itemsHtml = order.items
-      .map((i) => `<li>${i.qty} &times; <strong>${escapeHtml(i.name)}</strong> (${escapeHtml(i.unit)}) &mdash; ${formatMoney(i.price * i.qty)}</li>`)
+      .map(
+        (i) =>
+          `<li>${i.qty} &times; <strong>${escapeHtml(i.name)}</strong> (${escapeHtml(i.unit)}) &mdash; ${formatMoney(i.price * i.qty)}</li>`
+      )
       .join('');
 
-    let actionButtons = '';
-    if (order.status === 'pending') {
-      actionButtons = `
-        <button type="button" class="btn btn--primary btn--sm" data-action="seller-status" data-order-id="${escapeHtml(order.id)}" data-next="confirmed_by_seller">
-          ✓ Confirm Order
-        </button>
-        <button type="button" class="btn btn--danger-outline btn--sm" data-action="seller-cancel" data-order-id="${escapeHtml(order.id)}">
-          Reject / Cancel
-        </button>
-      `;
-    } else if (order.status === 'confirmed_by_seller') {
-      actionButtons = `
-        <button type="button" class="btn btn--primary btn--sm" data-action="seller-status" data-order-id="${escapeHtml(order.id)}" data-next="preparing">
-          📦 Start Preparing
-        </button>
-        <button type="button" class="btn btn--danger-outline btn--sm" data-action="seller-cancel" data-order-id="${escapeHtml(order.id)}">
-          Cancel Order
-        </button>
-      `;
-    } else if (order.status === 'preparing') {
-      actionButtons = `
-        <button type="button" class="btn btn--primary btn--sm" data-action="seller-status" data-order-id="${escapeHtml(order.id)}" data-next="ready_for_pickup">
-          🛵 Mark Ready for Rider
-        </button>
-      `;
-    } else if (order.status === 'ready_for_pickup') {
-      actionButtons = `<span class="muted" style="font-size:12.5px;">Waiting for a Rider to accept &amp; pick up in the <strong>Rider App</strong>&hellip;</span>`;
-    } else if (order.status === 'picked_up') {
-      actionButtons = `<span class="muted" style="font-size:12.5px;">Picked up by <strong>${escapeHtml(order.riderName || 'Rider')}</strong> &mdash; en route to customer.</span>`;
-    }
+    const elapsedStr = formatElapsed(order.createdAt);
+    const toneClass = getElapsedToneClass(order.createdAt);
+    const placedClock = new Date(order.createdAt).toLocaleTimeString('en-PK', {
+      hour: '2-digit',
+      minute: '2-digit'
+    });
 
     return `
-      <article class="order-card ${order.status === 'pending' ? 'order-card--highlight' : ''}">
+      <article class="order-card">
         <div class="order-card__head">
           <div>
-            <span class="order-id">${escapeHtml(order.id)} &middot; ${escapeHtml(formatRelativeTime(order.createdAt))}</span>
-            <h2 class="order-card__shop">${escapeHtml(order.shopName)} <span class="muted" style="font-size:13px;font-weight:500;">(${escapeHtml(order.shopId)})</span></h2>
+            <span class="order-id">${escapeHtml(order.id)} &middot; Placed at ${escapeHtml(placedClock)}</span>
+            <h2 class="order-card__shop">
+              ${escapeHtml(order.shopName)}
+              <span class="muted" style="font-size:13px;font-weight:500;">(${escapeHtml(order.shopId)}${shop ? ` &middot; ${escapeHtml(shop.category)}` : ''})</span>
+            </h2>
           </div>
-          <span class="status-badge ${st.cls}">${escapeHtml(st.label)}</span>
+
+          <div class="seller-head-badges">
+            <span class="elapsed-timer ${toneClass}" data-elapsed-since="${escapeHtml(order.createdAt)}" title="Elapsed time since order was placed">
+              ⏱ <strong class="elapsed-timer__val">${escapeHtml(elapsedStr)}</strong> elapsed
+            </span>
+            <span class="status-badge ${st.cls}">${escapeHtml(st.label)}</span>
+          </div>
         </div>
 
         <div class="order-meta-grid" style="margin-top:12px;">
           <div><span>Customer</span><strong>${escapeHtml(order.customerName)}</strong> &middot; ${escapeHtml(order.phone)}</div>
           <div><span>Delivery Address</span>${escapeHtml(order.address)}</div>
-          <div><span>COD Payable</span><strong>${formatMoney(order.total)}</strong>${order.promoCode ? ` (${escapeHtml(order.promoCode)})` : ''}</div>
+          <div><span>COD Total</span><strong>${formatMoney(order.total)}</strong>${order.promoCode ? ` (${escapeHtml(order.promoCode)})` : ''}</div>
+          <div><span>Assigned Rider</span>${escapeHtml(order.riderName || 'Awaiting Rider')}</div>
         </div>
 
-        ${order.note ? `<div class="inline-alert inline-alert--warn" style="margin:0 0 10px;"><span><strong>Customer Note:</strong> ${escapeHtml(order.note)}</span></div>` : ''}
+        ${order.note ? `<div class="inline-alert inline-alert--warn" style="margin:0 0 10px;"><span><strong>Delivery Note:</strong> ${escapeHtml(order.note)}</span></div>` : ''}
 
         <div class="order-items-mini">
           <ul>${itemsHtml}</ul>
         </div>
 
-        ${actionButtons ? `<div class="pilot-sim-bar"><div class="pilot-sim-bar__group">${actionButtons}</div></div>` : ''}
+        <div class="readonly-footer-note">
+          <span>View-only during pilot &mdash; Status updates automatically when updated by the Rider in the <strong>Rider App</strong>.</span>
+        </div>
       </article>
     `;
   }
 
-  function renderDashboardView(session, appState) {
+  function renderShopItemsSection(session, appState, showSearch = false) {
     const isAll = session.shopId === 'ALL';
-    const currentShop = !isAll ? appState.shops.find((s) => s.id === session.shopId) : null;
-    const scopedOrders = isAll
-      ? appState.orders
-      : appState.orders.filter((o) => o.shopId === session.shopId);
+    const shopsToShow = isAll
+      ? appState.shops
+      : appState.shops.filter((s) => s.id === session.shopId);
 
-    const activeOrders = scopedOrders.filter((o) => !['delivered', 'cancelled'].includes(o.status));
-    const historyOrders = scopedOrders.filter((o) => ['delivered', 'cancelled'].includes(o.status));
+    const q = ui.itemSearch.trim().toLowerCase();
+    const allItems = [];
+    shopsToShow.forEach((shop) => {
+      shop.products.forEach((product) => {
+        if (
+          !q ||
+          product.name.toLowerCase().includes(q) ||
+          shop.name.toLowerCase().includes(q) ||
+          shop.id.toLowerCase().includes(q) ||
+          shop.category.toLowerCase().includes(q)
+        ) {
+          allItems.push({ shop, product });
+        }
+      });
+    });
 
-    const pendingCount = scopedOrders.filter((o) => o.status === 'pending').length;
-    const packingCount = scopedOrders.filter((o) => ['confirmed_by_seller', 'preparing'].includes(o.status)).length;
-    const readyCount = scopedOrders.filter((o) => o.status === 'ready_for_pickup').length;
-    const revenue = scopedOrders
-      .filter((o) => o.status === 'delivered')
-      .reduce((sum, o) => sum + Number(o.subtotal || o.total || 0), 0);
+    const searchHtml = showSearch
+      ? `
+        <div class="toolbar" style="margin-bottom:14px;">
+          <div class="search-box">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <label class="sr-only" for="seller-item-search">Search shop items</label>
+            <input
+              type="text"
+              id="seller-item-search"
+              value="${escapeHtml(ui.itemSearch)}"
+              placeholder="Search items${isAll ? ' or shop name' : ''}..."
+              autocomplete="off"
+            />
+          </div>
+          <span class="muted">Showing ${allItems.length} item${allItems.length === 1 ? '' : 's'}</span>
+        </div>
+      `
+      : '';
 
-    let tabBodyHtml = '';
-    if (ui.activeTab === 'incoming') {
-      tabBodyHtml =
-        activeOrders.length === 0
-          ? `
-            <div class="empty-state">
-              <h2>No incoming or active orders</h2>
-              <p>Place an order from the Customer App (<a href="index.html" target="_blank" rel="noopener">index.html</a>) and it will appear here automatically.</p>
-            </div>
-          `
-          : `<div class="order-stack">${activeOrders.map(renderOrderCard).join('')}</div>`;
-    } else if (ui.activeTab === 'history') {
-      tabBodyHtml =
-        historyOrders.length === 0
-          ? `<div class="empty-state"><h2>No past orders yet</h2><p>Delivered and cancelled orders will appear here.</p></div>`
-          : `<div class="order-stack">${historyOrders.map(renderOrderCard).join('')}</div>`;
-    } else {
-      const shopsToShow = isAll ? appState.shops : currentShop ? [currentShop] : [];
-      const rows = shopsToShow
-        .map((shop) => {
-          const items = shop.products
-            .map(
-              (p) => `
-                <div class="inventory-row">
-                  <div class="inventory-row__left">
-                    <img class="inventory-row__img" src="${escapeHtml(p.imageUrl || '')}" alt="${escapeHtml(p.name)}" loading="lazy" referrerpolicy="no-referrer" />
-                    <div>
-                      <div style="font-weight:700;font-size:14px;">${escapeHtml(p.name)}</div>
-                      <div class="muted" style="font-size:12px;">${escapeHtml(shop.name)} &middot; ${escapeHtml(p.unit)} &middot; <strong>${formatMoney(p.price)}</strong></div>
+    const cardsHtml =
+      allItems.length === 0
+        ? `<div class="empty-state"><h2>No matching items found</h2><p>Try clearing your search filter.</p></div>`
+        : `
+          <div class="grid-products">
+            ${allItems
+              .map(({ shop, product }) => {
+                const outOfStock = product.stock <= 0;
+                const stockClass = outOfStock ? 'stock-note--out' : product.stock <= 4 ? 'stock-note--low' : '';
+                const stockLabel = outOfStock ? 'Out of stock' : `${product.stock} in stock`;
+                const photoUrl = product.imageUrl && product.imageUrl !== 'UNVERIFIED_PLACEHOLDER' ? product.imageUrl : '';
+                return `
+                  <article class="product-card">
+                    <div class="product-card__visual">
+                      ${
+                        photoUrl
+                          ? `<img class="product-card__img" src="${escapeHtml(photoUrl)}" alt="${escapeHtml(product.name)}" loading="lazy" referrerpolicy="no-referrer" />`
+                          : `<div class="product-card__fallback">${escapeHtml(product.unit)}</div>`
+                      }
                     </div>
-                  </div>
-                  <div style="display:flex;align-items:center;gap:10px;">
-                    <span class="stock-note ${p.stock <= 0 ? 'stock-note--out' : p.stock <= 4 ? 'stock-note--low' : ''}">Stock: ${p.stock}</span>
-                    <div class="qty-stepper">
-                      <button type="button" data-action="adj-stock" data-shop-id="${escapeHtml(shop.id)}" data-product-id="${escapeHtml(p.id)}" data-delta="-1" ${p.stock <= 0 ? 'disabled' : ''}>&minus;</button>
-                      <span>${p.stock}</span>
-                      <button type="button" data-action="adj-stock" data-shop-id="${escapeHtml(shop.id)}" data-product-id="${escapeHtml(p.id)}" data-delta="1">+</button>
+                    <h3 class="product-card__name">${escapeHtml(product.name)}</h3>
+                    <span class="product-card__unit-pill">${escapeHtml(product.unit)}</span>
+                    ${isAll ? `<span class="product-card__shop-link">${escapeHtml(shop.name)} (${escapeHtml(shop.id)})</span>` : ''}
+                    <p class="product-card__desc">${escapeHtml(product.desc || '')}</p>
+                    <div class="product-card__bottom">
+                      <div class="price-block">
+                        <span class="price-value">${formatMoney(product.price)}</span>
+                        <span class="stock-note ${stockClass}">${stockLabel}</span>
+                      </div>
                     </div>
-                  </div>
-                </div>
-              `
-            )
-            .join('');
-          return items;
-        })
-        .join('');
+                  </article>
+                `;
+              })
+              .join('')}
+          </div>
+        `;
 
-      tabBodyHtml = `<div class="order-stack">${rows}</div>`;
+    return `
+      <section class="store-section" style="margin-top:26px;" aria-labelledby="seller-items-heading">
+        <div class="section-head">
+          <h2 id="seller-items-heading">${isAll ? 'All Sector 4B Listed Items' : `${escapeHtml(session.shopName)} — Listed Items`} (${allItems.length})</h2>
+          <span class="muted" style="font-size:12.5px;">Live catalog prices &amp; stock</span>
+        </div>
+        ${searchHtml}
+        ${cardsHtml}
+      </section>
+    `;
+  }
+
+  function renderDashboardView(session, appState) {
+    if (!appState || !Array.isArray(appState.orders)) {
+      return `
+        <div class="empty-state">
+          <h2>Waiting for Sector 4B orders</h2>
+          <p>Open the <a href="index.html" target="_blank" rel="noopener">Customer App</a> to place an order. Active orders will appear here automatically.</p>
+          <button type="button" class="btn btn--secondary" data-action="manual-refresh">Refresh</button>
+        </div>
+      `;
     }
+
+    const isAll = session.shopId === 'ALL';
+    const scopedShops = isAll ? appState.shops : appState.shops.filter((s) => s.id === session.shopId);
+    const totalListedItems = scopedShops.reduce((sum, s) => sum + (s.products ? s.products.length : 0), 0);
+
+    // Active orders ONLY (exclude delivered and cancelled), scoped to logged-in shop or all shops for Admin
+    const scopedActiveOrders = appState.orders.filter((o) => {
+      if (['delivered', 'cancelled'].includes(o.status)) return false;
+      return isAll ? true : o.shopId === session.shopId;
+    });
+
+    // Optional shop filter chips only when logged in as Admin (All Shops)
+    const activeShopIds = isAll ? [...new Set(scopedActiveOrders.map((o) => o.shopId))] : [];
+    const visibleOrders =
+      isAll && ui.selectedShopFilter !== 'ALL'
+        ? scopedActiveOrders.filter((o) => o.shopId === ui.selectedShopFilter)
+        : scopedActiveOrders;
+
+    const pendingCount = scopedActiveOrders.filter((o) => o.status === 'pending').length;
+    const inPrepCount = scopedActiveOrders.filter((o) => ['confirmed_by_seller', 'preparing', 'ready_for_pickup'].includes(o.status)).length;
+    const enRouteCount = scopedActiveOrders.filter((o) => o.status === 'picked_up').length;
+
+    const filterChipsHtml =
+      isAll && activeShopIds.length > 1
+        ? `
+          <div class="chip-row" role="group" aria-label="Filter active orders by seller">
+            <button type="button" class="filter-chip ${ui.selectedShopFilter === 'ALL' ? 'is-active' : ''}" data-action="filter-shop" data-shop-id="ALL">
+              All Active Sellers (${scopedActiveOrders.length})
+            </button>
+            ${activeShopIds
+              .map((sid) => {
+                const sample = scopedActiveOrders.find((o) => o.shopId === sid);
+                const cnt = scopedActiveOrders.filter((o) => o.shopId === sid).length;
+                return `
+                  <button type="button" class="filter-chip ${ui.selectedShopFilter === sid ? 'is-active' : ''}" data-action="filter-shop" data-shop-id="${escapeHtml(sid)}">
+                    ${escapeHtml(sample ? sample.shopName : sid)} (${cnt})
+                  </button>
+                `;
+              })
+              .join('')}
+          </div>
+        `
+        : '';
+
+    const ordersListHtml =
+      visibleOrders.length === 0
+        ? `
+          <div class="empty-state">
+            <h2>No active orders right now</h2>
+            <p>Completed orders disappear automatically once marked delivered by the Rider. New orders placed in the <a href="index.html" target="_blank" rel="noopener">Customer App</a> appear here live with an elapsed timer.</p>
+          </div>
+        `
+        : `<div class="order-stack">${visibleOrders.map((o) => renderActiveOrderCard(o, appState)).join('')}</div>`;
+
+    const bodyHtml =
+      ui.activeTab === 'items'
+        ? renderShopItemsSection(session, appState, true)
+        : `
+          ${filterChipsHtml}
+          ${ordersListHtml}
+          ${!isAll ? renderShopItemsSection(session, appState, false) : ''}
+        `;
 
     return `
       <div class="section-head">
         <div>
-          <span class="muted" style="font-size:12.5px;">Logged in as Seller &middot; ${escapeHtml(session.shopId)}</span>
+          <span class="muted" style="font-size:12.5px;">${isAll ? 'Pilot Admin View' : `Seller Panel &middot; ${escapeHtml(session.shopId)}`} &middot; Read-Only Live Feed</span>
           <h1 style="margin:2px 0 0;font-size:23px;">${escapeHtml(session.shopName)}</h1>
         </div>
-        <span class="muted" style="font-size:12.5px;">Auto-syncing live with Customer &amp; Rider windows</span>
+        <span class="muted" style="font-size:12.5px;">Timers &amp; Rider status updates sync automatically</span>
+      </div>
+
+      <div class="inline-alert inline-alert--info" style="margin-top:0;margin-bottom:16px;" role="status">
+        <span><strong>Pilot Workflow:</strong> Sellers view active orders, elapsed wait time, and their listed items here (read-only). All order status updates are performed by the Rider in the <a href="rider.html" target="_blank" rel="noopener"><strong>Rider App</strong></a> and reflected here in real time.</span>
       </div>
 
       <div class="kpi-grid">
+        <div class="kpi-card kpi-card--accent">
+          <div class="kpi-card__label">Active Orders</div>
+          <div class="kpi-card__value">${scopedActiveOrders.length}</div>
+        </div>
         <div class="kpi-card kpi-card--warn">
-          <div class="kpi-card__label">Pending Approval</div>
+          <div class="kpi-card__label">Awaiting Rider</div>
           <div class="kpi-card__value">${pendingCount}</div>
         </div>
         <div class="kpi-card">
-          <div class="kpi-card__label">Confirmed / Packing</div>
-          <div class="kpi-card__value">${packingCount}</div>
-        </div>
-        <div class="kpi-card kpi-card--accent">
-          <div class="kpi-card__label">Ready for Rider</div>
-          <div class="kpi-card__value">${readyCount}</div>
+          <div class="kpi-card__label">In Shop / On the Way</div>
+          <div class="kpi-card__value">${inPrepCount + enRouteCount}</div>
         </div>
         <div class="kpi-card">
-          <div class="kpi-card__label">Delivered Sales</div>
-          <div class="kpi-card__value">${formatMoney(revenue)}</div>
+          <div class="kpi-card__label">Listed Items</div>
+          <div class="kpi-card__value">${totalListedItems}</div>
         </div>
       </div>
 
       <div class="tabs-bar" role="tablist">
-        <button type="button" class="filter-chip ${ui.activeTab === 'incoming' ? 'is-active' : ''}" data-action="seller-tab" data-tab="incoming">
-          Incoming &amp; Active (${activeOrders.length})
+        <button type="button" class="filter-chip ${ui.activeTab === 'orders' ? 'is-active' : ''}" data-action="seller-tab" data-tab="orders">
+          Active Orders (${scopedActiveOrders.length})
         </button>
-        <button type="button" class="filter-chip ${ui.activeTab === 'history' ? 'is-active' : ''}" data-action="seller-tab" data-tab="history">
-          Order History (${historyOrders.length})
-        </button>
-        <button type="button" class="filter-chip ${ui.activeTab === 'inventory' ? 'is-active' : ''}" data-action="seller-tab" data-tab="inventory">
-          Shop Inventory
+        <button type="button" class="filter-chip ${ui.activeTab === 'items' ? 'is-active' : ''}" data-action="seller-tab" data-tab="items">
+          ${isAll ? 'All Shop Items' : 'My Shop Items'} (${totalListedItems})
         </button>
       </div>
 
-      ${tabBodyHtml}
+      ${bodyHtml}
     `;
+  }
+
+  function tickElapsedTimers() {
+    document.querySelectorAll('[data-elapsed-since]').forEach((el) => {
+      const iso = el.getAttribute('data-elapsed-since');
+      const valEl = el.querySelector('.elapsed-timer__val');
+      if (valEl) valEl.textContent = formatElapsed(iso);
+      el.classList.remove('elapsed-timer--warn', 'elapsed-timer--urgent');
+      const tone = getElapsedToneClass(iso);
+      if (tone) el.classList.add(tone);
+    });
   }
 
   function render() {
     const root = document.getElementById('seller-root');
-    const appState = readAppState();
     const session = getSession();
-    renderHeader(session, appState);
+    const appState = readAppState();
+    renderHeader(session);
 
     if (!session || !appState) {
       root.innerHTML = renderLoginView(appState);
@@ -385,18 +474,31 @@
     }
 
     root.innerHTML = renderDashboardView(session, appState);
+    const searchEl = document.getElementById('seller-item-search');
+    if (searchEl) {
+      searchEl.addEventListener('input', (e) => {
+        ui.itemSearch = e.target.value;
+        const pos = e.target.selectionStart;
+        render();
+        const refreshed = document.getElementById('seller-item-search');
+        if (refreshed) {
+          refreshed.focus();
+          refreshed.setSelectionRange(pos, pos);
+        }
+      });
+    }
   }
 
   function loginAsShop(shopId, appState) {
     if (!appState) return;
     if (shopId === 'ALL') {
-      setSession({ shopId: 'ALL', shopName: 'All Sector 4B Shops (Admin View)' });
+      setSession({ role: 'pilot_admin', shopId: 'ALL', shopName: 'All Sector 4B Shops' });
     } else {
       const shop = appState.shops.find((s) => s.id === shopId);
       if (!shop) return;
-      setSession({ shopId: shop.id, shopName: shop.name });
+      setSession({ role: 'seller', shopId: shop.id, shopName: shop.name });
     }
-    showToast('Signed in to Seller Panel.');
+    showToast('Signed in to Seller Monitor.');
     render();
   }
 
@@ -409,8 +511,8 @@
       const pin = document.getElementById('seller-pin').value.trim();
       const errEl = document.getElementById('seller-login-error');
 
-      if (pin !== DEMO_PIN) {
-        errEl.textContent = 'Invalid PIN. Use demo PIN 1234.';
+      if (pin !== LOGIN_PIN) {
+        errEl.textContent = 'Invalid PIN code. Please try again.';
         return;
       }
       errEl.textContent = '';
@@ -418,111 +520,50 @@
     });
   }
 
-  function updateOrderStatus(orderId, nextStatus) {
-    const appState = readAppState();
-    if (!appState) return;
-    const order = appState.orders.find((o) => o.id === orderId);
-    if (!order) return;
-
-    order.status = nextStatus;
-    order.updatedAt = new Date().toISOString();
-    if (nextStatus === 'confirmed_by_seller') {
-      order.riderName = 'Seller confirmed • Packing soon';
-    } else if (nextStatus === 'preparing') {
-      order.riderName = 'Shopkeeper packing order';
-    } else if (nextStatus === 'ready_for_pickup') {
-      order.riderName = 'Waiting for Rider pickup';
-    }
-    writeAppState(appState);
-    showToast(`Order ${order.id} updated to ${nextStatus.replace(/_/g, ' ')}.`);
-    render();
-  }
-
-  function cancelOrderAsSeller(orderId) {
-    const appState = readAppState();
-    if (!appState) return;
-    const order = appState.orders.find((o) => o.id === orderId);
-    if (!order) return;
-
-    order.status = 'cancelled';
-    order.updatedAt = new Date().toISOString();
-    const shop = appState.shops.find((s) => s.id === order.shopId);
-    if (shop) {
-      order.items.forEach((item) => {
-        const prod = shop.products.find((p) => p.id === item.productId);
-        if (prod) prod.stock += item.qty;
-      });
-    }
-    writeAppState(appState);
-    showToast(`Order ${order.id} cancelled and stock restored.`, 'warn');
-    render();
-  }
-
-  function adjustStock(shopId, productId, delta) {
-    const appState = readAppState();
-    if (!appState) return;
-    const shop = appState.shops.find((s) => s.id === shopId);
-    if (!shop) return;
-    const prod = shop.products.find((p) => p.id === productId);
-    if (!prod) return;
-    prod.stock = Math.max(0, prod.stock + Number(delta));
-    writeAppState(appState);
-    render();
-  }
-
-  function toggleShopOpen() {
-    const session = getSession();
-    const appState = readAppState();
-    if (!session || session.shopId === 'ALL' || !appState) return;
-    const shop = appState.shops.find((s) => s.id === session.shopId);
-    if (!shop) return;
-    shop.isOpen = !shop.isOpen;
-    writeAppState(appState);
-    showToast(`${shop.name} is now ${shop.isOpen ? 'OPEN' : 'CLOSED'} for customer orders.`);
-    render();
-  }
-
   document.addEventListener('click', (e) => {
     const target = e.target.closest('[data-action]');
     if (!target) return;
     const action = target.getAttribute('data-action');
-    if (action === 'quick-seller-login') {
-      loginAsShop(target.getAttribute('data-shop-id'), readAppState());
-    } else if (action === 'seller-logout') {
+    if (action === 'admin-logout') {
       setSession(null);
-      showToast('Logged out of Seller Panel.', 'warn');
+      ui.selectedShopFilter = 'ALL';
+      ui.activeTab = 'orders';
+      ui.itemSearch = '';
+      showToast('Logged out of Seller Monitor.', 'warn');
       render();
     } else if (action === 'seller-tab') {
       ui.activeTab = target.getAttribute('data-tab');
       render();
-    } else if (action === 'seller-status') {
-      updateOrderStatus(target.getAttribute('data-order-id'), target.getAttribute('data-next'));
-    } else if (action === 'seller-cancel') {
-      cancelOrderAsSeller(target.getAttribute('data-order-id'));
-    } else if (action === 'adj-stock') {
-      adjustStock(target.getAttribute('data-shop-id'), target.getAttribute('data-product-id'), target.getAttribute('data-delta'));
-    } else if (action === 'toggle-shop-open') {
-      toggleShopOpen();
+    } else if (action === 'filter-shop') {
+      ui.selectedShopFilter = target.getAttribute('data-shop-id');
+      render();
     } else if (action === 'manual-refresh') {
       render();
-      showToast('Synced latest orders.');
+      showToast('Synced latest active orders.');
     }
   });
 
+  // Live cross-window sync when Customer places an order or Rider updates status
   window.addEventListener('storage', (e) => {
     if (e.key === STORAGE_KEY) render();
   });
 
-  // Fallback polling for file:/// sessions where storage events may not fire across tabs
+  // 1-second live elapsed timer tick + 2-second storage fallback check
+  let pollCounter = 0;
   setInterval(() => {
     if (!getSession()) return;
-    try {
-      const latest = window.localStorage.getItem(STORAGE_KEY) || '';
-      if (latest && latest !== ui.lastSnapshot) {
-        render();
-      }
-    } catch {}
-  }, 2000);
+    tickElapsedTimers();
+    pollCounter++;
+    if (pollCounter % 2 === 0) {
+      try {
+        const latest = window.localStorage.getItem(STORAGE_KEY) || '';
+        const activeTag = document.activeElement ? document.activeElement.tagName : '';
+        if (latest && latest !== ui.lastSnapshot && activeTag !== 'INPUT') {
+          render();
+        }
+      } catch {}
+    }
+  }, 1000);
 
   document.addEventListener('DOMContentLoaded', render);
 })();

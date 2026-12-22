@@ -1,6 +1,9 @@
 /**
- * Bakala Express — Dedicated Rider App (Separate Window)
- * Syncs live with Customer App (index.html) and Seller Panel (seller.html) via localStorage.
+ * Bakala Express — Dedicated Rider Panel (Pilot Fulfillment Controller)
+ * - Displays full order details: Seller info (shop, ID, category, address, hours),
+ *   full itemized list with prices, customer delivery details, and live elapsed timer.
+ * - Rider handles ALL order status updates (Confirm -> Preparing -> Ready -> Picked Up -> Delivered).
+ * - Every status update syncs automatically in real time to Seller Panel and Customer App.
  */
 (function () {
   'use strict';
@@ -15,8 +18,17 @@
     { id: 'R-103', name: 'Imran Rider', phone: '0333-9900113', vehicle: 'Super Power 70cc (KHI-3319)' }
   ];
 
+  const ORDER_STEPS = [
+    { key: 'pending', label: 'Pending' },
+    { key: 'confirmed_by_seller', label: 'Confirmed' },
+    { key: 'preparing', label: 'Preparing' },
+    { key: 'ready_for_pickup', label: 'Ready' },
+    { key: 'picked_up', label: 'Picked Up' },
+    { key: 'delivered', label: 'Delivered' }
+  ];
+
   const ui = {
-    activeTab: 'available', // 'available' | 'active' | 'completed'
+    activeTab: 'active', // 'active' | 'new' | 'completed'
     lastSnapshot: ''
   };
 
@@ -33,15 +45,25 @@
     return `Rs. ${Number(amount || 0).toLocaleString('en-PK')}`;
   }
 
-  function formatRelativeTime(iso) {
-    const d = new Date(iso);
-    if (Number.isNaN(d.getTime())) return '';
-    const mins = Math.round((Date.now() - d.getTime()) / 60000);
-    if (mins < 1) return 'Just now';
-    if (mins < 60) return `${mins} min ago`;
-    const hrs = Math.round(mins / 60);
-    if (hrs < 24) return `${hrs} hr ago`;
-    return d.toLocaleDateString('en-PK', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' });
+  function formatElapsed(isoString) {
+    const startMs = new Date(isoString).getTime();
+    if (Number.isNaN(startMs)) return '00:00';
+    const totalSec = Math.max(0, Math.floor((Date.now() - startMs) / 1000));
+    const hrs = Math.floor(totalSec / 3600);
+    const mins = Math.floor((totalSec % 3600) / 60);
+    const secs = totalSec % 60;
+    const pad = (n) => String(n).padStart(2, '0');
+    if (hrs > 0) return `${pad(hrs)}:${pad(mins)}:${pad(secs)}`;
+    return `${pad(mins)}:${pad(secs)}`;
+  }
+
+  function getElapsedToneClass(isoString) {
+    const startMs = new Date(isoString).getTime();
+    if (Number.isNaN(startMs)) return '';
+    const mins = (Date.now() - startMs) / 60000;
+    if (mins >= 25) return 'elapsed-timer--urgent';
+    if (mins >= 12) return 'elapsed-timer--warn';
+    return '';
   }
 
   function showToast(message, tone = 'success') {
@@ -90,6 +112,19 @@
     }
   }
 
+  function getStatusMeta(status) {
+    const map = {
+      pending: { label: 'New Order (Pending)', cls: 'status-badge--pending' },
+      confirmed_by_seller: { label: 'Confirmed by Rider', cls: 'status-badge--active' },
+      preparing: { label: 'Preparing at Seller Shop', cls: 'status-badge--active' },
+      ready_for_pickup: { label: 'Ready for Pickup', cls: 'status-badge--open' },
+      picked_up: { label: 'Picked Up — On the Way', cls: 'status-badge--active' },
+      delivered: { label: 'Completed / Delivered', cls: 'status-badge--delivered' },
+      cancelled: { label: 'Cancelled', cls: 'status-badge--cancelled' }
+    };
+    return map[status] || { label: status, cls: 'status-badge--closed' };
+  }
+
   function renderHeader(session) {
     const actions = document.getElementById('rider-header-actions');
     if (!actions) return;
@@ -97,18 +132,18 @@
     if (!session) {
       actions.innerHTML = `
         <a href="index.html" target="_blank" rel="noopener" class="portal-link">Customer App ↗</a>
-        <a href="seller.html" target="_blank" rel="noopener" class="portal-link portal-link--seller">Seller Panel ↗</a>
+        <a href="seller.html" target="_blank" rel="noopener" class="portal-link portal-link--seller">Seller Monitor ↗</a>
       `;
       return;
     }
 
     actions.innerHTML = `
       <button type="button" class="btn btn--sm ${session.online ? 'btn--primary' : 'btn--secondary'}" data-action="toggle-duty">
-        ${session.online ? '● Online (Accepting Trips)' : '○ Offline'}
+        ${session.online ? '● Online (On Duty)' : '○ Offline'}
       </button>
-      <button type="button" class="btn btn--ghost btn--sm" data-action="manual-refresh">↻ Refresh</button>
+      <button type="button" class="btn btn--ghost btn--sm" data-action="manual-refresh">↻ Sync</button>
       <a href="index.html" target="_blank" rel="noopener" class="portal-link">Customer ↗</a>
-      <a href="seller.html" target="_blank" rel="noopener" class="portal-link portal-link--seller">Seller ↗</a>
+      <a href="seller.html" target="_blank" rel="noopener" class="portal-link portal-link--seller">Seller Monitor ↗</a>
       <button type="button" class="btn btn--danger-outline btn--sm" data-action="rider-logout">Logout</button>
     `;
   }
@@ -118,93 +153,201 @@
       (r) => `<option value="${escapeHtml(r.id)}">${escapeHtml(r.id)} — ${escapeHtml(r.name)} (${escapeHtml(r.phone)})</option>`
     ).join('');
 
-    const quickBtns = DEMO_RIDERS.map(
-      (r) => `<button type="button" class="btn btn--secondary btn--sm" data-action="quick-rider-login" data-rider-id="${escapeHtml(r.id)}">${escapeHtml(r.name)}</button>`
-    ).join('');
-
     return `
       <div class="portal-login-wrap">
         <div class="portal-login-card">
           <span class="portal-login-card__badge portal-login-card__badge--rider">Rider App Login</span>
-          <h1>Sign in to start delivering</h1>
+          <h1>Sign in to manage deliveries</h1>
           <p class="portal-login-card__sub">
-            Accept ready orders from Sector 4B shops, collect Cash on Delivery, and update customers in real time.
+            View full seller pickup details, item lists, and customer addresses. All order status updates made here sync live to the Seller Monitor and Customer App.
           </p>
 
           <form id="rider-login-form" novalidate>
             <div class="form-group">
-              <label for="rider-select">Rider ID / Account <span class="req">*</span></label>
+              <label for="rider-select">Rider Account <span class="req">*</span></label>
               <select id="rider-select" name="riderId" required>
                 ${riderOptions}
               </select>
             </div>
 
             <div class="form-group">
-              <label for="rider-pin">Rider PIN <span class="req">*</span></label>
-              <input type="password" id="rider-pin" name="pin" value="" placeholder="Enter 4-digit PIN (e.g. 1234)" maxlength="8" required />
+              <label for="rider-pin">PIN Code <span class="req">*</span></label>
+              <input type="password" id="rider-pin" name="pin" value="" placeholder="Enter PIN" maxlength="8" required autocomplete="current-password" />
               <span class="field-error" id="rider-login-error" role="alert"></span>
             </div>
 
-            <button type="submit" class="btn btn--primary btn--full">Login to Rider Dispatch &rarr;</button>
+            <button type="submit" class="btn btn--primary btn--full">Login to Rider Panel &rarr;</button>
           </form>
-
-          <div class="demo-creds-box">
-            <strong>Pilot Demo Riders (PIN: <code>1234</code>)</strong>
-            <span class="muted">One-click login for testing:</span>
-            <div class="demo-quick-row">${quickBtns}</div>
-          </div>
         </div>
       </div>
     `;
   }
 
-  function renderTripCard(order, session) {
-    const itemsHtml = order.items
-      .map((i) => `<li>${i.qty} &times; <strong>${escapeHtml(i.name)}</strong> (${escapeHtml(i.unit)})</li>`)
-      .join('');
+  function renderRiderControls(order, session) {
+    if (order.status === 'delivered' || order.status === 'cancelled') return '';
 
-    let badgeHtml = '';
-    let actionHtml = '';
+    if (!session.online) {
+      return `<div class="pilot-sim-bar"><span class="muted" style="font-size:12.5px;">Switch to <strong>Online</strong> in the header to update order statuses.</span></div>`;
+    }
 
-    if (order.status === 'ready_for_pickup') {
-      badgeHtml = `<span class="status-badge status-badge--pending">Ready for Pickup</span>`;
-      actionHtml = session.online
-        ? `<button type="button" class="btn btn--primary btn--sm" data-action="rider-pickup" data-order-id="${escapeHtml(order.id)}">🛵 Accept &amp; Pick Up from Shop</button>`
-        : `<span class="muted" style="font-size:12.5px;">Switch to <strong>Online</strong> above to accept pickups.</span>`;
-    } else if (order.status === 'picked_up') {
-      badgeHtml = `<span class="status-badge status-badge--active">On the Way to Customer</span>`;
-      actionHtml = `
-        <button type="button" class="btn btn--primary btn--sm" data-action="rider-deliver" data-order-id="${escapeHtml(order.id)}">
-          ✓ Cash Collected (${formatMoney(order.total)}) &mdash; Mark Delivered
-        </button>
-      `;
-    } else {
-      badgeHtml = `<span class="status-badge status-badge--delivered">Delivered</span>`;
+    let primaryBtn = '';
+    let secondaryBtns = '';
+
+    switch (order.status) {
+      case 'pending':
+        primaryBtn = `
+          <button type="button" class="btn btn--primary btn--sm" data-action="rider-set-status" data-order-id="${escapeHtml(order.id)}" data-next="confirmed_by_seller">
+            ✓ Accept &amp; Confirm Order
+          </button>
+        `;
+        secondaryBtns = `
+          <button type="button" class="btn btn--secondary btn--sm" data-action="rider-set-status" data-order-id="${escapeHtml(order.id)}" data-next="picked_up">
+            🛵 Mark Picked Up Directly
+          </button>
+          <button type="button" class="btn btn--danger-outline btn--sm" data-action="rider-cancel" data-order-id="${escapeHtml(order.id)}">
+            Cancel Order
+          </button>
+        `;
+        break;
+      case 'confirmed_by_seller':
+        primaryBtn = `
+          <button type="button" class="btn btn--primary btn--sm" data-action="rider-set-status" data-order-id="${escapeHtml(order.id)}" data-next="preparing">
+            📦 Mark Preparing at Shop
+          </button>
+        `;
+        secondaryBtns = `
+          <button type="button" class="btn btn--secondary btn--sm" data-action="rider-set-status" data-order-id="${escapeHtml(order.id)}" data-next="picked_up">
+            🛵 Mark Picked Up
+          </button>
+          <button type="button" class="btn btn--danger-outline btn--sm" data-action="rider-cancel" data-order-id="${escapeHtml(order.id)}">
+            Cancel Order
+          </button>
+        `;
+        break;
+      case 'preparing':
+        primaryBtn = `
+          <button type="button" class="btn btn--primary btn--sm" data-action="rider-set-status" data-order-id="${escapeHtml(order.id)}" data-next="ready_for_pickup">
+            ✓ Mark Ready for Pickup
+          </button>
+        `;
+        secondaryBtns = `
+          <button type="button" class="btn btn--secondary btn--sm" data-action="rider-set-status" data-order-id="${escapeHtml(order.id)}" data-next="picked_up">
+            🛵 Mark Picked Up
+          </button>
+        `;
+        break;
+      case 'ready_for_pickup':
+        primaryBtn = `
+          <button type="button" class="btn btn--primary btn--sm" data-action="rider-set-status" data-order-id="${escapeHtml(order.id)}" data-next="picked_up">
+            🛵 Picked Up — Head to Customer
+          </button>
+        `;
+        break;
+      case 'picked_up':
+        primaryBtn = `
+          <button type="button" class="btn btn--primary btn--sm" data-action="rider-set-status" data-order-id="${escapeHtml(order.id)}" data-next="delivered">
+            ✓ Cash Collected (${formatMoney(order.total)}) — Mark Completed
+          </button>
+        `;
+        break;
+      default:
+        break;
     }
 
     return `
-      <article class="order-card ${order.status === 'ready_for_pickup' ? 'order-card--highlight' : ''}">
+      <div class="pilot-sim-bar">
+        <div class="pilot-sim-bar__group">
+          ${primaryBtn}
+          ${secondaryBtns}
+        </div>
+        <span class="muted" style="font-size:11.5px;">Syncs live to Seller &amp; Customer</span>
+      </div>
+    `;
+  }
+
+  function renderOrderCard(order, session, appState) {
+    const st = getStatusMeta(order.status);
+    const shop = appState && Array.isArray(appState.shops)
+      ? appState.shops.find((s) => s.id === order.shopId)
+      : null;
+
+    const isActive = !['delivered', 'cancelled'].includes(order.status);
+    const stepIdx = ORDER_STEPS.findIndex((s) => s.key === order.status);
+
+    const trackerHtml =
+      order.status === 'cancelled'
+        ? ''
+        : `
+          <div class="tracker" role="list" aria-label="Order status progress">
+            ${ORDER_STEPS.map((step, idx) => {
+              const cls = idx < stepIdx ? 'is-done' : idx === stepIdx ? 'is-current' : '';
+              return `
+                <div class="tracker__step ${cls}" role="listitem">
+                  <div class="tracker__dot" aria-hidden="true">${idx < stepIdx ? '✓' : idx + 1}</div>
+                  <span>${escapeHtml(step.label)}</span>
+                </div>
+              `;
+            }).join('')}
+          </div>
+        `;
+
+    const itemsHtml = order.items
+      .map(
+        (i) =>
+          `<li>${i.qty} &times; <strong>${escapeHtml(i.name)}</strong> (${escapeHtml(i.unit)}) &mdash; ${formatMoney(i.price * i.qty)}</li>`
+      )
+      .join('');
+
+    const elapsedHtml = isActive
+      ? `<span class="elapsed-timer ${getElapsedToneClass(order.createdAt)}" data-elapsed-since="${escapeHtml(order.createdAt)}">
+           ⏱ <strong class="elapsed-timer__val">${escapeHtml(formatElapsed(order.createdAt))}</strong>
+         </span>`
+      : '';
+
+    return `
+      <article class="order-card ${order.status === 'pending' ? 'order-card--highlight' : ''}">
         <div class="order-card__head">
           <div>
-            <span class="order-id">${escapeHtml(order.id)} &middot; ${escapeHtml(formatRelativeTime(order.updatedAt || order.createdAt))}</span>
-            <h2 class="order-card__shop">Pickup: ${escapeHtml(order.shopName)}</h2>
+            <span class="order-id">${escapeHtml(order.id)} &middot; ${escapeHtml(order.paymentMethod || 'Cash on Delivery')}</span>
+            <h2 class="order-card__shop">Seller: ${escapeHtml(order.shopName)} <span class="muted" style="font-size:13px;font-weight:500;">(${escapeHtml(order.shopId)})</span></h2>
           </div>
-          ${badgeHtml}
+          <div class="seller-head-badges">
+            ${elapsedHtml}
+            <span class="status-badge ${st.cls}">${escapeHtml(st.label)}</span>
+          </div>
         </div>
 
-        <div class="order-meta-grid" style="margin-top:12px;">
-          <div><span>Dropoff Customer</span><strong>${escapeHtml(order.customerName)}</strong> &middot; <a href="tel:${escapeHtml(order.phone)}">${escapeHtml(order.phone)}</a></div>
-          <div><span>Dropoff Address</span>${escapeHtml(order.address)}</div>
-          <div><span>Collect Cash (COD)</span><strong>${formatMoney(order.total)}</strong></div>
+        ${trackerHtml}
+
+        <!-- Full Seller Pickup + Customer Dropoff Details -->
+        <div class="rider-details-split">
+          <div class="rider-detail-box">
+            <span class="rider-detail-box__tag">1. Pickup From (Seller)</span>
+            <strong>${escapeHtml(order.shopName)} (${escapeHtml(order.shopId)})</strong>
+            <div>${escapeHtml(shop ? shop.category : 'Sector 4B Vendor')}</div>
+            <div class="muted">${escapeHtml(shop ? shop.address : 'Sector 4B, Baldia Town, Karachi')}</div>
+            ${shop && shop.hours ? `<div class="muted">Hours: ${escapeHtml(shop.hours)}</div>` : ''}
+          </div>
+
+          <div class="rider-detail-box">
+            <span class="rider-detail-box__tag">2. Deliver To (Customer)</span>
+            <strong>${escapeHtml(order.customerName)}</strong>
+            <div>Phone: <a href="tel:${escapeHtml(order.phone)}"><strong>${escapeHtml(order.phone)}</strong></a></div>
+            <div>${escapeHtml(order.address)}</div>
+            <div style="margin-top:4px;">Collect COD: <strong>${formatMoney(order.total)}</strong>${order.promoCode ? ` <span class="muted">(${escapeHtml(order.promoCode)})</span>` : ''}</div>
+          </div>
         </div>
 
-        ${order.note ? `<div class="inline-alert inline-alert--warn" style="margin:0 0 10px;"><span><strong>Delivery Note:</strong> ${escapeHtml(order.note)}</span></div>` : ''}
+        ${order.note ? `<div class="inline-alert inline-alert--warn" style="margin:10px 0 0;"><span><strong>Customer Delivery Note:</strong> ${escapeHtml(order.note)}</span></div>` : ''}
 
         <div class="order-items-mini">
+          <div style="font-size:11.5px;font-weight:700;text-transform:uppercase;letter-spacing:0.04em;color:var(--color-text-muted);margin-bottom:6px;">
+            3. Order Items (${order.items.reduce((s, i) => s + i.qty, 0)} pcs &middot; Subtotal ${formatMoney(order.subtotal)} + Delivery ${formatMoney(order.deliveryFee)})
+          </div>
           <ul>${itemsHtml}</ul>
         </div>
 
-        ${actionHtml ? `<div class="pilot-sim-bar"><div class="pilot-sim-bar__group">${actionHtml}</div></div>` : ''}
+        ${renderRiderControls(order, session)}
       </article>
     `;
   }
@@ -214,61 +357,60 @@
       return `
         <div class="empty-state">
           <h2>No Sector 4B orders loaded yet</h2>
-          <p>Open the Customer App (<a href="index.html" target="_blank" rel="noopener">index.html</a>) to place an order, and confirm it in the Seller Panel.</p>
-          <button type="button" class="btn btn--secondary" data-action="manual-refresh">Refresh Dispatch</button>
+          <p>Open the <a href="index.html" target="_blank" rel="noopener">Customer App</a> to place an order. All orders immediately appear here for Rider fulfillment.</p>
+          <button type="button" class="btn btn--secondary" data-action="manual-refresh">Refresh</button>
         </div>
       `;
     }
 
-    const availableOrders = appState.orders.filter((o) => o.status === 'ready_for_pickup');
-    const activeOrders = appState.orders.filter((o) => o.status === 'picked_up');
-    const completedOrders = appState.orders.filter((o) => o.status === 'delivered');
-    const codCollected = completedOrders.reduce((sum, o) => sum + Number(o.total || 0), 0);
+    const activeOrders = appState.orders.filter((o) => !['delivered', 'cancelled'].includes(o.status));
+    const newOrders = appState.orders.filter((o) => o.status === 'pending');
+    const completedOrders = appState.orders.filter((o) => ['delivered', 'cancelled'].includes(o.status));
+    const deliveredOrders = appState.orders.filter((o) => o.status === 'delivered');
+    const codCollected = deliveredOrders.reduce((sum, o) => sum + Number(o.total || 0), 0);
 
-    let listHtml = '';
-    if (ui.activeTab === 'available') {
-      listHtml =
-        availableOrders.length === 0
-          ? `
-            <div class="empty-state">
-              <h2>No orders ready for pickup right now</h2>
-              <p>When a shopkeeper marks an order <strong>Ready for Rider</strong> in the <a href="seller.html" target="_blank" rel="noopener">Seller Panel</a>, it appears here automatically.</p>
-            </div>
-          `
-          : `<div class="order-stack">${availableOrders.map((o) => renderTripCard(o, session)).join('')}</div>`;
-    } else if (ui.activeTab === 'active') {
-      listHtml =
-        activeOrders.length === 0
-          ? `<div class="empty-state"><h2>No active deliveries</h2><p>Accept an available pickup to start a delivery trip.</p></div>`
-          : `<div class="order-stack">${activeOrders.map((o) => renderTripCard(o, session)).join('')}</div>`;
-    } else {
-      listHtml =
-        completedOrders.length === 0
-          ? `<div class="empty-state"><h2>No completed deliveries yet</h2><p>Delivered trips and COD totals will appear here.</p></div>`
-          : `<div class="order-stack">${completedOrders.map((o) => renderTripCard(o, session)).join('')}</div>`;
-    }
+    const visibleOrders =
+      ui.activeTab === 'new'
+        ? newOrders
+        : ui.activeTab === 'completed'
+        ? completedOrders
+        : activeOrders;
+
+    const listHtml =
+      visibleOrders.length === 0
+        ? `
+          <div class="empty-state">
+            <h2>No orders in this queue</h2>
+            <p>${
+              ui.activeTab === 'completed'
+                ? 'Completed and cancelled deliveries will appear here.'
+                : 'New orders placed in the Customer App appear here automatically.'
+            }</p>
+          </div>
+        `
+        : `<div class="order-stack">${visibleOrders.map((o) => renderOrderCard(o, session, appState)).join('')}</div>`;
 
     return `
       <div class="section-head">
         <div>
           <span class="muted" style="font-size:12.5px;">${escapeHtml(session.id)} &middot; ${escapeHtml(session.vehicle)}</span>
-          <h1 style="margin:2px 0 0;font-size:23px;">Welcome, ${escapeHtml(session.name)}</h1>
+          <h1 style="margin:2px 0 0;font-size:23px;">Rider Dispatch &mdash; ${escapeHtml(session.name)}</h1>
         </div>
-        <span class="muted" style="font-size:12.5px;">Live dispatch sync active</span>
+        <span class="muted" style="font-size:12.5px;">Status updates sync live to Seller &amp; Customer</span>
       </div>
 
       <div class="kpi-grid">
         <div class="kpi-card kpi-card--warn">
-          <div class="kpi-card__label">Available Pickups</div>
-          <div class="kpi-card__value">${availableOrders.length}</div>
+          <div class="kpi-card__label">New / Pending</div>
+          <div class="kpi-card__value">${newOrders.length}</div>
         </div>
         <div class="kpi-card kpi-card--accent">
-          <div class="kpi-card__label">Active Deliveries</div>
+          <div class="kpi-card__label">Total Active</div>
           <div class="kpi-card__value">${activeOrders.length}</div>
         </div>
         <div class="kpi-card">
-          <div class="kpi-card__label">Delivered Orders</div>
-          <div class="kpi-card__value">${completedOrders.length}</div>
+          <div class="kpi-card__label">Completed Trips</div>
+          <div class="kpi-card__value">${deliveredOrders.length}</div>
         </div>
         <div class="kpi-card">
           <div class="kpi-card__label">COD Collected</div>
@@ -277,19 +419,30 @@
       </div>
 
       <div class="tabs-bar" role="tablist">
-        <button type="button" class="filter-chip ${ui.activeTab === 'available' ? 'is-active' : ''}" data-action="rider-tab" data-tab="available">
-          Available Pickups (${availableOrders.length})
-        </button>
         <button type="button" class="filter-chip ${ui.activeTab === 'active' ? 'is-active' : ''}" data-action="rider-tab" data-tab="active">
-          Active Deliveries (${activeOrders.length})
+          All Active Orders (${activeOrders.length})
+        </button>
+        <button type="button" class="filter-chip ${ui.activeTab === 'new' ? 'is-active' : ''}" data-action="rider-tab" data-tab="new">
+          New / Pending (${newOrders.length})
         </button>
         <button type="button" class="filter-chip ${ui.activeTab === 'completed' ? 'is-active' : ''}" data-action="rider-tab" data-tab="completed">
-          Completed (${completedOrders.length})
+          Completed &amp; History (${completedOrders.length})
         </button>
       </div>
 
       ${listHtml}
     `;
+  }
+
+  function tickElapsedTimers() {
+    document.querySelectorAll('[data-elapsed-since]').forEach((el) => {
+      const iso = el.getAttribute('data-elapsed-since');
+      const valEl = el.querySelector('.elapsed-timer__val');
+      if (valEl) valEl.textContent = formatElapsed(iso);
+      el.classList.remove('elapsed-timer--warn', 'elapsed-timer--urgent');
+      const tone = getElapsedToneClass(iso);
+      if (tone) el.classList.add(tone);
+    });
   }
 
   function render() {
@@ -324,7 +477,7 @@
       const errEl = document.getElementById('rider-login-error');
 
       if (pin !== DEMO_PIN) {
-        errEl.textContent = 'Invalid PIN. Use demo PIN 1234.';
+        errEl.textContent = 'Invalid PIN code. Please try again.';
         return;
       }
       errEl.textContent = '';
@@ -332,35 +485,55 @@
     });
   }
 
-  function acceptAndPickup(orderId) {
+  function setOrderStatusAsRider(orderId, nextStatus) {
     const session = getSession();
     const appState = readAppState();
     if (!session || !appState) return;
     const order = appState.orders.find((o) => o.id === orderId);
-    if (!order || order.status !== 'ready_for_pickup') return;
+    if (!order) return;
 
-    order.status = 'picked_up';
-    order.riderName = `${session.name} (En route • ~8 mins)`;
+    order.status = nextStatus;
     order.updatedAt = new Date().toISOString();
+
+    if (nextStatus === 'confirmed_by_seller') {
+      order.riderName = `${session.name} (Heading to shop)`;
+    } else if (nextStatus === 'preparing') {
+      order.riderName = `${session.name} (At shop — preparing)`;
+    } else if (nextStatus === 'ready_for_pickup') {
+      order.riderName = `${session.name} (Ready for pickup)`;
+    } else if (nextStatus === 'picked_up') {
+      order.riderName = `${session.name} (En route • ~8 mins)`;
+    } else if (nextStatus === 'delivered') {
+      order.riderName = `${session.name} (Delivered)`;
+    }
+
     writeAppState(appState);
-    ui.activeTab = 'active';
-    showToast(`Picked up order ${order.id}! Head to customer dropoff.`);
+
+    if (nextStatus === 'delivered') {
+      showToast(`Order ${order.id} Completed! Collected ${formatMoney(order.total)}. Synced to Seller & Customer.`);
+    } else {
+      showToast(`Order ${order.id} updated to: ${getStatusMeta(nextStatus).label}.`);
+    }
     render();
   }
 
-  function markDelivered(orderId) {
-    const session = getSession();
+  function cancelOrderAsRider(orderId) {
     const appState = readAppState();
-    if (!session || !appState) return;
+    if (!appState) return;
     const order = appState.orders.find((o) => o.id === orderId);
-    if (!order || order.status !== 'picked_up') return;
+    if (!order) return;
 
-    order.status = 'delivered';
-    order.riderName = `${session.name} (Delivered)`;
+    order.status = 'cancelled';
     order.updatedAt = new Date().toISOString();
+    const shop = appState.shops.find((s) => s.id === order.shopId);
+    if (shop) {
+      order.items.forEach((item) => {
+        const prod = shop.products.find((p) => p.id === item.productId);
+        if (prod) prod.stock += item.qty;
+      });
+    }
     writeAppState(appState);
-    ui.activeTab = 'completed';
-    showToast(`Order ${order.id} marked Delivered! Collected ${formatMoney(order.total)}.`);
+    showToast(`Order ${order.id} cancelled and shop stock restored.`, 'warn');
     render();
   }
 
@@ -368,11 +541,9 @@
     const target = e.target.closest('[data-action]');
     if (!target) return;
     const action = target.getAttribute('data-action');
-    if (action === 'quick-rider-login') {
-      loginAsRider(target.getAttribute('data-rider-id'));
-    } else if (action === 'rider-logout') {
+    if (action === 'rider-logout') {
       setSession(null);
-      showToast('Logged out of Rider App.', 'warn');
+      showToast('Logged out of Rider Panel.', 'warn');
       render();
     } else if (action === 'toggle-duty') {
       const session = getSession();
@@ -384,13 +555,13 @@
     } else if (action === 'rider-tab') {
       ui.activeTab = target.getAttribute('data-tab');
       render();
-    } else if (action === 'rider-pickup') {
-      acceptAndPickup(target.getAttribute('data-order-id'));
-    } else if (action === 'rider-deliver') {
-      markDelivered(target.getAttribute('data-order-id'));
+    } else if (action === 'rider-set-status') {
+      setOrderStatusAsRider(target.getAttribute('data-order-id'), target.getAttribute('data-next'));
+    } else if (action === 'rider-cancel') {
+      cancelOrderAsRider(target.getAttribute('data-order-id'));
     } else if (action === 'manual-refresh') {
       render();
-      showToast('Refreshed dispatch queue.');
+      showToast('Synced latest orders.');
     }
   });
 
@@ -398,16 +569,20 @@
     if (e.key === STORAGE_KEY) render();
   });
 
-  // Fallback polling for file:/// sessions
+  let pollCounter = 0;
   setInterval(() => {
     if (!getSession()) return;
-    try {
-      const latest = window.localStorage.getItem(STORAGE_KEY) || '';
-      if (latest && latest !== ui.lastSnapshot) {
-        render();
-      }
-    } catch {}
-  }, 2000);
+    tickElapsedTimers();
+    pollCounter++;
+    if (pollCounter % 2 === 0) {
+      try {
+        const latest = window.localStorage.getItem(STORAGE_KEY) || '';
+        if (latest && latest !== ui.lastSnapshot) {
+          render();
+        }
+      } catch {}
+    }
+  }, 1000);
 
   document.addEventListener('DOMContentLoaded', render);
 })();

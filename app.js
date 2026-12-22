@@ -1895,7 +1895,7 @@
       </div>
 
       <div class="inline-alert inline-alert--info" style="margin-top:0;margin-bottom:16px;" role="status">
-        <span><strong>Real-time multi-window sync:</strong> Order updates happen from the dedicated <a href="seller.html" target="_blank" rel="noopener"><strong>Seller Panel</strong></a> (Confirm &rarr; Prepare &rarr; Ready) and <a href="rider.html" target="_blank" rel="noopener"><strong>Rider App</strong></a> (Pick Up &rarr; Deliver) windows and appear here automatically.</span>
+        <span><strong>Real-time pilot sync:</strong> The Rider manages all order status updates in the <a href="rider.html" target="_blank" rel="noopener"><strong>Rider App</strong></a>, and changes reflect automatically here and on the read-only <a href="seller.html" target="_blank" rel="noopener"><strong>Seller Monitor</strong></a>.</span>
       </div>
 
       <div class="tabs-bar" role="tablist" aria-label="Filter orders">
@@ -2013,9 +2013,7 @@
           <div class="pilot-sim-bar__group">
             ${
               isActive
-                ? `<span class="muted" style="font-size:12.5px;">Waiting for live update from ${
-                    ['ready_for_pickup', 'picked_up'].includes(order.status) ? 'Rider App' : 'Seller Panel'
-                  }&hellip;</span>`
+                ? `<span class="muted" style="font-size:12.5px;">Waiting for live update from <strong>Rider App</strong>&hellip;</span>`
                 : ''
             }
             ${
