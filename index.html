@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Bakala Express Pilot — Lightweight neighborhood grocery delivery prototype for validating core ordering and tracking workflows." />
+  <title>Bakala Express — Pilot Build</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Main Sticky App Header -->
+  <header class="app-header">
+    <div class="container app-header__inner">
+      <a href="#/shops" class="brand" aria-label="Bakala Express home">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none">
+            <rect width="32" height="32" rx="9" fill="currentColor"/>
+            <path d="M8 12.5L10.2 8.5H21.8L24 12.5M8 12.5H24M8 12.5V22.5C8 23.3 8.7 24 9.5 24H22.5C23.3 24 24 23.3 24 22.5V12.5M12.5 16.5C12.5 18.4 14.1 20 16 20C17.9 20 19.5 18.4 19.5 16.5" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="brand__text">
+          <span class="brand__name">Bakala Express</span>
+          <span class="brand__tagline">Neighborhood essentials in minutes</span>
+        </span>
+      </a>
+
+      <!-- Primary Navigation (3 Core Workflows + Disabled Future Portals) -->
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="#/shops" class="nav-link" data-route="shops">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          <span>Shops</span>
+        </a>
+        <a href="#/cart" class="nav-link" data-route="cart">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+          <span>Cart</span>
+          <span class="nav-badge" id="cart-count-badge" hidden>0</span>
+        </a>
+        <a href="#/orders" class="nav-link" data-route="orders">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+          <span>Orders</span>
+          <span class="nav-badge nav-badge--soft" id="active-orders-badge" hidden>0</span>
+        </a>
+      </nav>
+
+      <!-- Dedicated Separate Portal Windows -->
+      <div class="header-future" aria-label="Seller and Rider Portals">
+        <a href="seller.html" target="_blank" rel="noopener" class="portal-link portal-link--seller" title="Open Seller Panel in a new window">
+          Seller Panel <span aria-hidden="true">↗</span>
+        </a>
+        <a href="rider.html" target="_blank" rel="noopener" class="portal-link portal-link--rider" title="Open Rider App in a new window">
+          Rider App <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Global Inline Error / Storage Warning Banner -->
+  <div class="container" id="global-alert-container" aria-live="assertive"></div>
+
+  <!-- Main SPA View Outlet -->
+  <main id="main-content" class="app-main container" tabindex="-1">
+    <!-- Rendered dynamically by app.js -->
+    <div class="loading-card" role="status" aria-live="polite">
+      <div class="spinner" aria-hidden="true"></div>
+      <p>Loading Bakala Express pilot...</p>
+    </div>
+  </main>
+
+  <!-- Signature Fresh Lime Trust Strip & Forest Feature Cards -->
+  <section class="trust-band" aria-label="Why shop with Bakala Express">
+    <div class="container">
+      <h2 class="trust-band__title">We always provide you the best in Sector 4B, Karachi</h2>
+      <div class="trust-cards">
+        <div class="trust-card">
+          <div>
+            <div class="trust-card__label">41 Local Bakalas</div>
+            <div class="trust-card__sub">Every neighborhood shop in Sector 4B</div>
+          </div>
+          <svg class="trust-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+        </div>
+        <div class="trust-card">
+          <div>
+            <div class="trust-card__label">Karachi Market Rates</div>
+            <div class="trust-card__sub">Real PKR retail &amp; Commissioner rates</div>
+          </div>
+          <svg class="trust-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9 9h4a2 2 0 0 1 0 4H9m0-4v8m4-4l3 4"/></svg>
+        </div>
+        <div class="trust-card">
+          <div>
+            <div class="trust-card__label">Easy COD Payments</div>
+            <div class="trust-card__sub">Cash on Delivery now &middot; Digital in v1</div>
+          </div>
+          <svg class="trust-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg>
+        </div>
+        <div class="trust-card">
+          <div>
+            <div class="trust-card__label">Fast Sector Delivery</div>
+            <div class="trust-card__sub">10&ndash;25 min doorstep fulfillment</div>
+          </div>
+          <svg class="trust-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5.5" cy="17.5" r="2.5"/><circle cx="18.5" cy="17.5" r="2.5"/><path d="M15 6h3l3 5v6h-2.5M8 17.5h8M3 17.5H2V6h11v11.5"/></svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer with Pilot Scope Transparency -->
+  <footer class="app-footer">
+    <div class="container app-footer__inner">
+      <div class="app-footer__col">
+        <strong>Bakala Express &mdash; Sector 4B Pilot</strong>
+        <p class="muted">
+          Validating core customer workflows: browsing 41 neighborhood shops, Cash-on-Delivery checkout, and live order tracking.
+          All data is stored locally in your browser.
+        </p>
+      </div>
+      <div class="app-footer__col">
+        <span class="roadmap-label">Quick Categories</span>
+        <ul class="footer-links">
+          <li><a href="#/shops" data-action="select-category" data-category="Grocery & General">Grocery &amp; General</a></li>
+          <li><a href="#/shops" data-action="select-category" data-category="Prepared Foods">Prepared Foods</a></li>
+          <li><a href="#/shops" data-action="select-category" data-category="Dairy & Bakery">Dairy &amp; Bakery</a></li>
+          <li><a href="#/shops" data-action="select-category" data-category="Fresh Produce">Fresh Produce</a></li>
+          <li><a href="#/shops" data-action="select-category" data-category="Daily Essentials">Daily Essentials</a></li>
+          <li><a href="#/shops" data-action="select-category" data-category="Health & Pharmacy">Health &amp; Pharmacy</a></li>
+        </ul>
+      </div>
+      <div class="app-footer__col app-footer__roadmap">
+        <span class="roadmap-label">Separate Portal Windows:</span>
+        <div class="roadmap-pills" style="margin-bottom:10px;">
+          <a href="seller.html" target="_blank" rel="noopener" class="portal-link portal-link--seller">Seller Panel Login ↗</a>
+          <a href="rider.html" target="_blank" rel="noopener" class="portal-link portal-link--rider">Rider App Login ↗</a>
+        </div>
+        <span class="roadmap-label">Planned for v1 Launch:</span>
+        <div class="roadmap-pills">
+          <span class="v1-pill">OTP Login &amp; Saved Addresses</span>
+          <span class="v1-pill">JazzCash / EasyPaisa / Cards</span>
+          <span class="v1-pill">Live GPS Rider Map</span>
+          <span class="v1-pill">In-Order Shop Chat</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Bottom Navigation -->
+  <nav class="mobile-nav" aria-label="Mobile navigation">
+    <a href="#/shops" class="mobile-nav__item" data-route="shops">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      <span>Shops</span>
+    </a>
+    <a href="#/cart" class="mobile-nav__item" data-route="cart">
+      <span class="mobile-nav__icon-wrap">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+        <span class="mobile-badge" id="mobile-cart-badge" hidden>0</span>
+      </span>
+      <span>Cart</span>
+    </a>
+    <a href="#/orders" class="mobile-nav__item" data-route="orders">
+      <span class="mobile-nav__icon-wrap">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+        <span class="mobile-badge mobile-badge--soft" id="mobile-orders-badge" hidden>0</span>
+      </span>
+      <span>Orders</span>
+    </a>
+    <button type="button" class="mobile-nav__item" id="btn-mobile-feedback">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+      <span>Feedback</span>
+    </button>
+  </nav>
+
+  <!-- Floating Feedback Quick Trigger (Desktop) -->
+  <button type="button" class="fab-feedback" id="btn-fab-feedback" aria-label="Report issue or leave feedback">
+    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+    <span>Leave Feedback</span>
+  </button>
+
+  <!-- Feedback & Issue Reporting Drawer/Modal -->
+  <div class="modal-backdrop" id="feedback-modal" hidden role="dialog" aria-modal="true" aria-labelledby="feedback-modal-title">
+    <div class="modal-drawer">
+      <div class="modal-drawer__header">
+        <div>
+          <span class="pilot-badge pilot-badge--sm">PILOT FEEDBACK</span>
+          <h2 id="feedback-modal-title">Report Issue / Leave Feedback</h2>
+        </div>
+        <button type="button" class="icon-btn" id="btn-close-feedback" aria-label="Close feedback drawer">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+
+      <div class="drawer-tabs" role="tablist" aria-label="Feedback views">
+        <button type="button" class="drawer-tab is-active" role="tab" aria-selected="true" id="tab-new-feedback" data-feedback-tab="new">
+          Submit Note
+        </button>
+        <button type="button" class="drawer-tab" role="tab" aria-selected="false" id="tab-saved-feedback" data-feedback-tab="log">
+          Saved Log (<span id="feedback-tab-count">0</span>)
+        </button>
+      </div>
+
+      <!-- Tab 1: New Feedback Form -->
+      <div class="modal-drawer__body" id="feedback-panel-new" role="tabpanel" aria-labelledby="tab-new-feedback">
+        <form id="feedback-form" novalidate>
+          <div class="form-group">
+            <label for="fb-category">Feedback Type</label>
+            <div class="segmented-control" role="radiogroup" aria-label="Feedback category">
+              <label class="segmented-option">
+                <input type="radio" name="category" value="bug" checked />
+                <span>Bug / Issue</span>
+              </label>
+              <label class="segmented-option">
+                <input type="radio" name="category" value="ux" />
+                <span>UX Friction</span>
+              </label>
+              <label class="segmented-option">
+                <input type="radio" name="category" value="idea" />
+                <span>Feature Idea</span>
+              </label>
+              <label class="segmented-option">
+                <input type="radio" name="category" value="praise" />
+                <span>Works Great</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="fb-note">What happened or what could be better? <span class="req">*</span></label>
+            <textarea
+              id="fb-note"
+              name="note"
+              rows="4"
+              required
+              minlength="5"
+              maxlength="1000"
+              placeholder="Example: Switching from Manzoor Bakery to Saqib General Store cleared my cart, which felt unexpected..."
+            ></textarea>
+            <div class="field-meta">
+              <span class="field-error" id="fb-note-error" role="alert"></span>
+              <span class="char-count" id="fb-char-count">0 / 1000</span>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="fb-tester">Your Name or Email <span class="muted">(optional)</span></label>
+            <input type="text" id="fb-tester" name="tester" maxlength="80" placeholder="e.g. Ayesha (Sector 4B tester)" />
+          </div>
+
+          <details class="context-preview" open>
+            <summary>Auto-captured screen &amp; browser info</summary>
+            <dl class="context-list" id="fb-context-preview"></dl>
+          </details>
+
+          <div class="drawer-actions">
+            <button type="submit" class="btn btn--primary btn--full">Save Feedback Note</button>
+            <div class="drawer-actions__row">
+              <button type="button" class="btn btn--secondary" id="btn-copy-current-fb">Copy Note as JSON</button>
+              <button type="button" class="btn btn--ghost" id="btn-cancel-feedback">Cancel</button>
+            </div>
+          </div>
+        </form>
+      </div>
+
+      <!-- Tab 2: Saved Feedback Log & Export -->
+      <div class="modal-drawer__body" id="feedback-panel-log" role="tabpanel" aria-labelledby="tab-saved-feedback" hidden>
+        <div class="export-bar">
+          <button type="button" class="btn btn--secondary btn--sm" id="btn-copy-all-fb">Copy JSON</button>
+          <button type="button" class="btn btn--secondary btn--sm" id="btn-download-fb-json">Download JSON</button>
+          <button type="button" class="btn btn--secondary btn--sm" id="btn-download-fb-csv">Download CSV</button>
+        </div>
+        <div id="feedback-log-list" class="feedback-log"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Confirmation Dialog (Reset Demo / Switch Shop / Cancel Order) -->
+  <div class="modal-backdrop" id="confirm-modal" hidden role="dialog" aria-modal="true" aria-labelledby="confirm-modal-title">
+    <div class="modal-card">
+      <h2 id="confirm-modal-title">Confirm Action</h2>
+      <p id="confirm-modal-message" class="muted"></p>
+      <div class="modal-card__actions">
+        <button type="button" class="btn btn--ghost" id="btn-confirm-cancel">Cancel</button>
+        <button type="button" class="btn btn--primary" id="btn-confirm-ok">Confirm</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Subtle Toast Notification Container -->
+  <div class="toast-region" id="toast-region" aria-live="polite" aria-atomic="false"></div>
+
+  <script src="catalog-data.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,2667 @@
+{
+    "metadata":  {
+                     "project":  "Bakala Express — Sector 4B Pilot",
+                     "location":  "Sector 4B, Baldia Town, Karachi, Pakistan",
+                     "currency":  "PKR",
+                     "total_excel_items":  295,
+                     "total_excel_categories":  23,
+                     "image_url_note":  "Real photographic product image URLs fetched via live web image search (295/295 Excel items mapped)."
+                 },
+    "excel_items":  [
+                        {
+                            "item_id":  "ex-1",
+                            "category":  "Vegetables",
+                            "product_name":  "Tomatoes",
+                            "unit":  "1 kg",
+                            "price_pkr":  359,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.eJfELhrS5U_6guz41uzEdQHaE7?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list (Original 399)"
+                        },
+                        {
+                            "item_id":  "ex-2",
+                            "category":  "Vegetables",
+                            "product_name":  "Potatoes (Pakistan Mix)",
+                            "unit":  "1 kg",
+                            "price_pkr":  179,
+                            "image_url":  "https://tse2.mm.bing.net/th/id/OIP.PMag5HnPlr2iqXlo4ljloQHaE8?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-3",
+                            "category":  "Vegetables",
+                            "product_name":  "Potatoes (Okara Medium)",
+                            "unit":  "1 kg",
+                            "price_pkr":  449,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.XvwQVETb2t_g_GOPLz3-JAHaE4?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-4",
+                            "category":  "Vegetables",
+                            "product_name":  "Onions (Pakistani)",
+                            "unit":  "1 kg",
+                            "price_pkr":  179,
+                            "image_url":  "https://tse2.mm.bing.net/th/id/OIP.4AR-7HTJmM2oYd0xXLAacQHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list (Range 179-269)"
+                        },
+                        {
+                            "item_id":  "ex-5",
+                            "category":  "Vegetables",
+                            "product_name":  "Cucumber (Pakistan)",
+                            "unit":  "1 kg",
+                            "price_pkr":  449,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP.d9qwIt9MhB7OZYkOVdum0wHaEb?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-6",
+                            "category":  "Vegetables",
+                            "product_name":  "Cucumber (Hybrid)",
+                            "unit":  "1 kg",
+                            "price_pkr":  359,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP.2lIH1PJanPfaI4yT9pAqVQHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-7",
+                            "category":  "Vegetables",
+                            "product_name":  "Carrot (Red, Pakistan)",
+                            "unit":  "500 g",
+                            "price_pkr":  269,
+                            "image_url":  "https://tse2.mm.bing.net/th/id/OIP.FqOdg0U7PhRbDMvZ_lV_jgAAAA?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-8",
+                            "category":  "Vegetables",
+                            "product_name":  "Carrot (China)",
+                            "unit":  "500 g",
+                            "price_pkr":  179,
+                            "image_url":  "https://tse2.mm.bing.net/th/id/OIP.L-9fjH5QUR1lo19neUVrqwHaHQ?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-9",
+                            "category":  "Vegetables",
+                            "product_name":  "Spinach (Palak)",
+                            "unit":  "500 g",
+                            "price_pkr":  179,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP.3M4oAj6wajhbR0dlpoKRWQHaHe?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-10",
+                            "category":  "Vegetables",
+                            "product_name":  "Cauliflower",
+                            "unit":  "700 g",
+                            "price_pkr":  179,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP.Q5R2xkCpNfxIWGImJwtyzQHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-11",
+                            "category":  "Vegetables",
+                            "product_name":  "Cabbage",
+                            "unit":  "1 pc",
+                            "price_pkr":  179,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP._MU3G7nSWphKoO5CobmgngHaGC?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-12",
+                            "category":  "Vegetables",
+                            "product_name":  "Lady Finger (Bhindi)",
+                            "unit":  "500 g",
+                            "price_pkr":  269,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.xO7biNmnwwYu72F05A-BDwHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-13",
+                            "category":  "Vegetables",
+                            "product_name":  "Ridge Gourd (Torai)",
+                            "unit":  "500 g",
+                            "price_pkr":  179,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP.PC6BMpJfg4P9znC3XdeSFgHaFj?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-14",
+                            "category":  "Vegetables",
+                            "product_name":  "Bottle Gourd (Lauki)",
+                            "unit":  "500 g",
+                            "price_pkr":  149,
+                            "image_url":  "https://tse2.mm.bing.net/th/id/OIP.0Tr7HypHRSaBFFY-HNX7HAHaIs?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-15",
+                            "category":  "Vegetables",
+                            "product_name":  "Apple Gourd (Tinda)",
+                            "unit":  "500 g",
+                            "price_pkr":  149,
+                            "image_url":  "https://tse1.mm.bing.net/th/id/OIP.QP8UpEQ3f3MnWA_jaYokNgHaGu?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-16",
+                            "category":  "Vegetables",
+                            "product_name":  "Brinjal (Long)",
+                            "unit":  "500 g",
+                            "price_pkr":  179,
+                            "image_url":  "https://tse2.mm.bing.net/th/id/OIP.iBICIzL0cG70My4gQFBpIwHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-17",
+                            "category":  "Vegetables",
+                            "product_name":  "Green Chillies",
+                            "unit":  "500 g",
+                            "price_pkr":  179,
+                            "image_url":  "https://tse1.mm.bing.net/th/id/OIP.5pjFtnDSeX9DjQf2GsitcAHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-18",
+                            "category":  "Vegetables",
+                            "product_name":  "Capsicum",
+                            "unit":  "250 g",
+                            "price_pkr":  179,
+                            "image_url":  "https://tse1.mm.bing.net/th/id/OIP.9NgMRmhlQKSqBQx9_GCN6gHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-19",
+                            "category":  "Vegetables",
+                            "product_name":  "Beetroot",
+                            "unit":  "1 kg",
+                            "price_pkr":  269,
+                            "image_url":  "https://tse2.mm.bing.net/th/id/OIP.Mf8lxM-571WA-Swmhe39JAHaE7?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-20",
+                            "category":  "Vegetables",
+                            "product_name":  "Sweet Potato",
+                            "unit":  "500 g",
+                            "price_pkr":  179,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.djirtNVWeLxcRAhfHakqHgHaEJ?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-21",
+                            "category":  "Vegetables",
+                            "product_name":  "Mint (Podina)",
+                            "unit":  "1 bunch",
+                            "price_pkr":  45,
+                            "image_url":  "https://tse2.mm.bing.net/th/id/OIP.Jgfkbc5R6oEXc6B-Ybnv3QHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-22",
+                            "category":  "Vegetables",
+                            "product_name":  "Salad Leaves",
+                            "unit":  "1 bunch",
+                            "price_pkr":  179,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP.1IXCOLrFsZ7Sw6a1GJf3-QHaE8?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-23",
+                            "category":  "Vegetables",
+                            "product_name":  "Italian Basil",
+                            "unit":  "50 g",
+                            "price_pkr":  179,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.pcGGQ5RtkkYHsWYp4c33BAHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-24",
+                            "category":  "Vegetables",
+                            "product_name":  "Celery (Organic)",
+                            "unit":  "200 g",
+                            "price_pkr":  359,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.E33CG8u85Cge8_00ln3J-QHaE7?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-25",
+                            "category":  "Vegetables",
+                            "product_name":  "Dill (Organic)",
+                            "unit":  "50 g",
+                            "price_pkr":  179,
+                            "image_url":  "https://tse2.mm.bing.net/th/id/OIP.26GwCjc8NYhtv7DGpca5rgHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-26",
+                            "category":  "Vegetables",
+                            "product_name":  "Romaine (Organic)",
+                            "unit":  "100 g",
+                            "price_pkr":  179,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP.tgVkSNJyppVTfuslzGDcGgHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-27",
+                            "category":  "Vegetables",
+                            "product_name":  "Rocket (Organic)",
+                            "unit":  "50 g",
+                            "price_pkr":  179,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.Vu9tw2tP-XOvwObCVkSjWwHaFj?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-28",
+                            "category":  "Vegetables",
+                            "product_name":  "Yellow Bell Pepper",
+                            "unit":  "200 g",
+                            "price_pkr":  449,
+                            "image_url":  "https://tse1.mm.bing.net/th/id/OIP.mMS8ugPsBp4oVtuWKd5CSQHaE0?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-29",
+                            "category":  "Vegetables",
+                            "product_name":  "Bell Pepper Mix",
+                            "unit":  "250 g",
+                            "price_pkr":  899,
+                            "image_url":  "https://tse1.mm.bing.net/th/id/OIP.L54z4A0yusGYxuYqyQ8rmgHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-30",
+                            "category":  "Fruits",
+                            "product_name":  "Banana (Medium/Small)",
+                            "unit":  "6 pcs",
+                            "price_pkr":  179,
+                            "image_url":  "https://tse2.mm.bing.net/th/id/OIP.mk21QIE2Bgc_HlFPRMm8xgHaJ4?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-31",
+                            "category":  "Fruits",
+                            "product_name":  "Apple Kala Kulu (Irani)",
+                            "unit":  "500 g",
+                            "price_pkr":  359,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.Ss4CtslHUMkDYuByoRB2aQHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-32",
+                            "category":  "Fruits",
+                            "product_name":  "Apple Shinkulu (KPK)",
+                            "unit":  "1 kg",
+                            "price_pkr":  539,
+                            "image_url":  "https://tse2.mm.bing.net/th/id/OIP.U_k4r7-DrTrF9QZ7uB6nGQHaJ5?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-33",
+                            "category":  "Fruits",
+                            "product_name":  "Red Apple (China)",
+                            "unit":  "1 kg",
+                            "price_pkr":  629,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.SYzj-aFjCe07lH6a0rDAEgHaFW?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-34",
+                            "category":  "Fruits",
+                            "product_name":  "Grapes Sunder Khani",
+                            "unit":  "250 g",
+                            "price_pkr":  449,
+                            "image_url":  "https://tse2.mm.bing.net/th/id/OIP.1F4PR4NzP0gBZpBH708t3QHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-35",
+                            "category":  "Fruits",
+                            "product_name":  "Grapes (Indian)",
+                            "unit":  "500 g",
+                            "price_pkr":  1079,
+                            "image_url":  "https://tse1.mm.bing.net/th/id/OIP.ZbEzybBcBcnrEE3P4r0qCAHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-36",
+                            "category":  "Fruits",
+                            "product_name":  "Black Grapes",
+                            "unit":  "500 g",
+                            "price_pkr":  1079,
+                            "image_url":  "https://tse2.mm.bing.net/th/id/OIP.pEwKbf1fHT5RS55UeeDG4AHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-37",
+                            "category":  "Fruits",
+                            "product_name":  "Guava",
+                            "unit":  "500 g",
+                            "price_pkr":  269,
+                            "image_url":  "https://tse2.mm.bing.net/th/id/OIP.vUbhDhimmrw7lMbh8NdxygHaE8?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-38",
+                            "category":  "Fruits",
+                            "product_name":  "Papaya",
+                            "unit":  "700 g",
+                            "price_pkr":  359,
+                            "image_url":  "https://tse1.mm.bing.net/th/id/OIP.pspdt_J10gLayOZqcXsFWgHaE8?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-39",
+                            "category":  "Fruits",
+                            "product_name":  "Honeydew Melon",
+                            "unit":  "1 pc",
+                            "price_pkr":  539,
+                            "image_url":  "https://tse1.mm.bing.net/th/id/OIP.xcDMfnpQpB5jnoJIw52FYgHaEL?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-40",
+                            "category":  "Fruits",
+                            "product_name":  "Grapefruit (Punjab)",
+                            "unit":  "1 pc",
+                            "price_pkr":  179,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.B5_ohRVvnDN-IEIJ0oDEwgHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-41",
+                            "category":  "Fruits",
+                            "product_name":  "Sweet Lime (Mitha)",
+                            "unit":  "500 g",
+                            "price_pkr":  449,
+                            "image_url":  "https://tse1.mm.bing.net/th/id/OIP.jDMfZwqsz0BKXaOzePtzkwHaNK?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-42",
+                            "category":  "Fruits",
+                            "product_name":  "Chiku",
+                            "unit":  "500 g",
+                            "price_pkr":  179,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.grXyfCaW5pQvr_HTg0g3IQHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-43",
+                            "category":  "Fruits",
+                            "product_name":  "Dates (Irani)",
+                            "unit":  "500 g",
+                            "price_pkr":  699,
+                            "image_url":  "https://tse2.mm.bing.net/th/id/OIP.CDEcoPerxRpjR53RN6rFEgHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-44",
+                            "category":  "Fruits",
+                            "product_name":  "Dates (Ajwa)",
+                            "unit":  "500 g",
+                            "price_pkr":  3999,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP.ApQ8zIpqVWoZQGFdVxdrUgHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-45",
+                            "category":  "Fruits",
+                            "product_name":  "Tamarind (Thailand)",
+                            "unit":  "250 g",
+                            "price_pkr":  359,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP.hmxNEQYjhDgJSNmaDoX3ewHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-46",
+                            "category":  "Kitchen Appliances",
+                            "product_name":  "Anex Blender Grinder TS-695",
+                            "unit":  "1 unit",
+                            "price_pkr":  7500,
+                            "image_url":  "https://tse2.mm.bing.net/th/id/OIP.k4ipFO3nh5JswZzyaXVtOgHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-47",
+                            "category":  "Kitchen Appliances",
+                            "product_name":  "Kenwood Blender Grinder BLP-335",
+                            "unit":  "1 unit",
+                            "price_pkr":  15500,
+                            "image_url":  "https://tse2.mm.bing.net/th/id/OIP._UPHREM-wTC0IKjda2WFKQHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-48",
+                            "category":  "Kitchen Appliances",
+                            "product_name":  "Westpoint Blender Grinder WF-365",
+                            "unit":  "1 unit",
+                            "price_pkr":  6549,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP.VHfU_dTSsasrGxOeqvYwIQHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-49",
+                            "category":  "Kitchen Appliances",
+                            "product_name":  "Braun Juicer J-500",
+                            "unit":  "1 unit",
+                            "price_pkr":  4549,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.JOZ88-nL5sRbMSyhmwzj0AHaHl?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list (Promo)"
+                        },
+                        {
+                            "item_id":  "ex-50",
+                            "category":  "Kitchen Appliances",
+                            "product_name":  "Philips Juicer HR1847/00",
+                            "unit":  "1 unit",
+                            "price_pkr":  14499,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP.CSACHuG7TJzWufu61HCHaAHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-51",
+                            "category":  "Kitchen Appliances",
+                            "product_name":  "Anex Chopper AG-3042",
+                            "unit":  "1 unit",
+                            "price_pkr":  3799,
+                            "image_url":  "https://tse2.mm.bing.net/th/id/OIP.MOiTD7kBQ_9NhMOJ_PNekQHaGc?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-52",
+                            "category":  "Kitchen Appliances",
+                            "product_name":  "Anex 6-in-1 Food Processor",
+                            "unit":  "1 unit",
+                            "price_pkr":  22300,
+                            "image_url":  "https://tse2.mm.bing.net/th/id/OIP.Mp_vpl810pomosUSIZQuVQHaId?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-53",
+                            "category":  "Kitchen Appliances",
+                            "product_name":  "Westpoint Chopper WF-495",
+                            "unit":  "1 unit",
+                            "price_pkr":  6199,
+                            "image_url":  "https://tse1.mm.bing.net/th/id/OIP.N_sJKDL-JMBPO0EGpPsEeAHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-54",
+                            "category":  "Kitchen Appliances",
+                            "product_name":  "Braun Food Processor FP-3132",
+                            "unit":  "1 unit",
+                            "price_pkr":  16475,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.-gd2Ykahj_pOe5h2iPS8wwHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-55",
+                            "category":  "Kitchen Appliances",
+                            "product_name":  "Philips Food Processor HR7510/00",
+                            "unit":  "1 unit",
+                            "price_pkr":  14999,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.tX0kxv0X__7-zZl1Ak9avAHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-56",
+                            "category":  "Kitchen Appliances",
+                            "product_name":  "Kenwood Air Fryer HFP-45",
+                            "unit":  "1 unit",
+                            "price_pkr":  26700,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.UjPbOZj2L09Nxe9v5Mn3FAHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-57",
+                            "category":  "Kitchen Appliances",
+                            "product_name":  "Philips Air Fryer HD9200/90",
+                            "unit":  "1 unit",
+                            "price_pkr":  19499,
+                            "image_url":  "https://tse1.mm.bing.net/th/id/OIP.Y5qGIrLguwtVlxm0wZrNowHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-58",
+                            "category":  "Kitchen Appliances",
+                            "product_name":  "Dawlance Microwave DW-MD20",
+                            "unit":  "1 unit",
+                            "price_pkr":  18000,
+                            "image_url":  "https://tse2.mm.bing.net/th/id/OIP.k9Y1IVWlCcfcmrG8UPxjMgHaES?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-59",
+                            "category":  "Kitchen Appliances",
+                            "product_name":  "Westpoint Rotisserie Oven WF-4500",
+                            "unit":  "1 unit",
+                            "price_pkr":  12999,
+                            "image_url":  "https://tse1.mm.bing.net/th/id/OIP.z99VBkxbrUUN8nY3H6c65gHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-60",
+                            "category":  "Kitchen Appliances",
+                            "product_name":  "Kenwood Induction Plate IDC01",
+                            "unit":  "1 unit",
+                            "price_pkr":  19000,
+                            "image_url":  "https://tse1.mm.bing.net/th/id/OIP.wZy_kTv2NZBcyNXCC7rP2wHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-61",
+                            "category":  "Kitchen Appliances",
+                            "product_name":  "Westpoint Induction Cooker WF-143",
+                            "unit":  "1 unit",
+                            "price_pkr":  7999,
+                            "image_url":  "https://tse1.mm.bing.net/th/id/OIP.puQObaOb604rZ3IyF1NB2wHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-62",
+                            "category":  "Kitchen Appliances",
+                            "product_name":  "Anex Hot Plate AG-2061",
+                            "unit":  "1 unit",
+                            "price_pkr":  3999,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP.AIBo54hE1nd8_JcfM0NbpAHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-63",
+                            "category":  "Kitchen Appliances",
+                            "product_name":  "Anex Kettle AG-4051",
+                            "unit":  "1 unit",
+                            "price_pkr":  4200,
+                            "image_url":  "https://tse1.mm.bing.net/th/id/OIP.fQ4Ioa1IuoO5nkYOGbwlOQHaHZ?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi market rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-64",
+                            "category":  "Kitchen Appliances",
+                            "product_name":  "Philips Hand Mixer HR2534/00",
+                            "unit":  "1 unit",
+                            "price_pkr":  7499,
+                            "image_url":  "https://tse1.mm.bing.net/th/id/OIP.Y44L80wH0PEmyaMWFnY5sQHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-65",
+                            "category":  "Home Appliances",
+                            "product_name":  "Haier Refrigerator HRF-216-EPR",
+                            "unit":  "1 unit",
+                            "price_pkr":  77000,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.EgG-DScXvQVf8IZ0dBL7ygHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-66",
+                            "category":  "Home Appliances",
+                            "product_name":  "Haier Refrigerator HRF-368 IDRT",
+                            "unit":  "1 unit",
+                            "price_pkr":  111500,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.NES1bLYNypcq7YRO4Q0KVQAAAA?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-67",
+                            "category":  "Home Appliances",
+                            "product_name":  "PEL Refrigerator PRGD-6360",
+                            "unit":  "1 unit",
+                            "price_pkr":  95900,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP.XvhA9HwJlNeMZgiufUWlMwHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-68",
+                            "category":  "Home Appliances",
+                            "product_name":  "PEL Refrigerator PRGD-21960",
+                            "unit":  "1 unit",
+                            "price_pkr":  107999,
+                            "image_url":  "https://tse2.mm.bing.net/th/id/OIP.WMfS4ximEdyzY4HXrhvG5AHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-69",
+                            "category":  "Home Appliances",
+                            "product_name":  "LG Refrigerator C752HQCL",
+                            "unit":  "1 unit",
+                            "price_pkr":  362900,
+                            "image_url":  "https://tse2.mm.bing.net/th/id/OIP.xI2UvSNtmVuZ6_Z2Mbt14AHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-70",
+                            "category":  "Home Appliances",
+                            "product_name":  "Kenwood AC KES-1273S",
+                            "unit":  "1 ton",
+                            "price_pkr":  132900,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.2CfMl2DN7CMm4Jj0gVDCPwHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-71",
+                            "category":  "Home Appliances",
+                            "product_name":  "Kenwood AC KES-1271S",
+                            "unit":  "1 ton",
+                            "price_pkr":  147900,
+                            "image_url":  "https://tse2.mm.bing.net/th/id/OIP.ceyxap8x6SGtcPiG1wf8_QHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-72",
+                            "category":  "Home Appliances",
+                            "product_name":  "Dawlance AC Aura X-30",
+                            "unit":  "1.5 ton",
+                            "price_pkr":  188000,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.owM07KYC-nfdo_q9fpOdGQHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-73",
+                            "category":  "Home Appliances",
+                            "product_name":  "Anex Vacuum Cleaner AG-2099",
+                            "unit":  "1 unit",
+                            "price_pkr":  5799,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP.4pT8y6j4NTuOHV8RtwE1QAHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-74",
+                            "category":  "Home Appliances",
+                            "product_name":  "Westpoint Vacuum Cleaner WF-3469",
+                            "unit":  "1 unit",
+                            "price_pkr":  12749,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP.ZaKVhbwnMaMDQqeLUjEFPwHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-75",
+                            "category":  "Home Appliances",
+                            "product_name":  "Westpoint Iron WF-78B/80B",
+                            "unit":  "1 unit",
+                            "price_pkr":  2825,
+                            "image_url":  "https://tse1.mm.bing.net/th/id/OIP.1OvxvSaGJqWH5u-t458AwQHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-76",
+                            "category":  "Home Appliances",
+                            "product_name":  "Anex Garment Steamer AG-1020",
+                            "unit":  "1 unit",
+                            "price_pkr":  15999,
+                            "image_url":  "https://tse2.mm.bing.net/th/id/OIP.m0EnzL3tUZCIGXsSOo7lrwHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-77",
+                            "category":  "Home Appliances",
+                            "product_name":  "Philips Garment Steamer GC484/49",
+                            "unit":  "1 unit",
+                            "price_pkr":  17999,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP.SaD5mZxXaT3637cwN2Ax6wHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-78",
+                            "category":  "Mobile & Audio",
+                            "product_name":  "Nokia 1.4",
+                            "unit":  "3/64 GB",
+                            "price_pkr":  15499,
+                            "image_url":  "https://tse1.mm.bing.net/th/id/OIP.qjIh1Hzm7aQNCrK320BZIwHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-79",
+                            "category":  "Mobile & Audio",
+                            "product_name":  "Tecno Camon 17 SE",
+                            "unit":  "6/128 GB",
+                            "price_pkr":  20999,
+                            "image_url":  "https://tse1.mm.bing.net/th/id/OIP.RVN7DZVVRfF5c3SD95BiGwAAAA?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-80",
+                            "category":  "Mobile & Audio",
+                            "product_name":  "Tecno Pova 2",
+                            "unit":  "1 unit",
+                            "price_pkr":  25999,
+                            "image_url":  "https://tse1.mm.bing.net/th/id/OIP.Pt90IIvvHBbKpGCmqXuheAHaGG?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-81",
+                            "category":  "Mobile & Audio",
+                            "product_name":  "Audionic Power Bank G-101",
+                            "unit":  "10000 mAh",
+                            "price_pkr":  3200,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.zZfpS5dUf9ZJu3D7qBf3XAHaDt?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi market rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-82",
+                            "category":  "Mobile & Audio",
+                            "product_name":  "Audionic Speaker Max-290",
+                            "unit":  "1 unit",
+                            "price_pkr":  2649,
+                            "image_url":  "https://tse1.mm.bing.net/th/id/OIP.xCwHzOF7QTI_n0uXr2p3nAHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-83",
+                            "category":  "Mobile & Audio",
+                            "product_name":  "Audionic REX-10+",
+                            "unit":  "1 unit",
+                            "price_pkr":  2799,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP.I1b5lG1cyciJac7M1QW70QHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-84",
+                            "category":  "Mobile & Audio",
+                            "product_name":  "Dany Headphone B-26",
+                            "unit":  "1 unit",
+                            "price_pkr":  2299,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.E4LmhVTVFk0_xQYaHebKWAAAAA?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Excel list"
+                        },
+                        {
+                            "item_id":  "ex-85",
+                            "category":  "Atta, Rice & Daal",
+                            "product_name":  "Wheat Atta",
+                            "unit":  "5 kg",
+                            "price_pkr":  750,
+                            "image_url":  "https://tse1.mm.bing.net/th/id/OIP.M9gTXqeusHbIKG0pYYgfTQHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-86",
+                            "category":  "Atta, Rice & Daal",
+                            "product_name":  "Fine Atta",
+                            "unit":  "5 kg",
+                            "price_pkr":  790,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.9Q40esRmUNeq9AHutQFgogHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-87",
+                            "category":  "Atta, Rice & Daal",
+                            "product_name":  "Maida",
+                            "unit":  "1 kg",
+                            "price_pkr":  190,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.-Bqs-asZHiNHhAv_NuzSOwHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-88",
+                            "category":  "Atta, Rice & Daal",
+                            "product_name":  "Sooji",
+                            "unit":  "1 kg",
+                            "price_pkr":  210,
+                            "image_url":  "https://tse1.mm.bing.net/th/id/OIP.cm1CMzZMWM9yfnsnhH2guQHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-89",
+                            "category":  "Atta, Rice & Daal",
+                            "product_name":  "Besan",
+                            "unit":  "1 kg",
+                            "price_pkr":  340,
+                            "image_url":  "https://tse1.mm.bing.net/th/id/OIP.Rnlh7MEszur4L7JH_CAnZQHaJ3?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-90",
+                            "category":  "Atta, Rice & Daal",
+                            "product_name":  "Basmati Rice",
+                            "unit":  "1 kg",
+                            "price_pkr":  380,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.vPcg2j5cw07B9yLbBGKCjAHaJ4?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Karachi retail rate (Naheed/Metro)"
+                        },
+                        {
+                            "item_id":  "ex-91",
+                            "category":  "Atta, Rice & Daal",
+                            "product_name":  "Sella Rice",
+                            "unit":  "1 kg",
+                            "price_pkr":  360,
+                            "image_url":  "https://tse2.mm.bing.net/th/id/OIP.zvN8X7RaMsEIIW3__ePj2QAAAA?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-92",
+                            "category":  "Atta, Rice & Daal",
+                            "product_name":  "Broken Rice",
+                            "unit":  "1 kg",
+                            "price_pkr":  240,
+                            "image_url":  "https://tse2.mm.bing.net/th/id/OIP.psbvtvM3ik6ldg_sDiI1aQHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-93",
+                            "category":  "Atta, Rice & Daal",
+                            "product_name":  "Daal Chana",
+                            "unit":  "1 kg",
+                            "price_pkr":  340,
+                            "image_url":  "https://tse2.mm.bing.net/th/id/OIP.UhEM3iA5Mgy4xsYrWo92CQHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-94",
+                            "category":  "Atta, Rice & Daal",
+                            "product_name":  "Daal Masoor",
+                            "unit":  "1 kg",
+                            "price_pkr":  330,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.nEPTqQ63w6RSBBT_fNBOzQHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Karachi retail rate (Naheed.pk)"
+                        },
+                        {
+                            "item_id":  "ex-95",
+                            "category":  "Atta, Rice & Daal",
+                            "product_name":  "Daal Moong",
+                            "unit":  "1 kg",
+                            "price_pkr":  350,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.ID9molubCRyquKrZKQv2XgHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-96",
+                            "category":  "Atta, Rice & Daal",
+                            "product_name":  "Daal Mash",
+                            "unit":  "1 kg",
+                            "price_pkr":  540,
+                            "image_url":  "https://tse2.mm.bing.net/th/id/OIP.yL8yzHb6XtbbBHHWW1-FrQHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-97",
+                            "category":  "Atta, Rice & Daal",
+                            "product_name":  "Kala Chana",
+                            "unit":  "1 kg",
+                            "price_pkr":  320,
+                            "image_url":  "https://tse2.mm.bing.net/th/id/OIP.9fRWGzb49RxL98D4zq8nxgHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-98",
+                            "category":  "Atta, Rice & Daal",
+                            "product_name":  "Kabuli Chana",
+                            "unit":  "1 kg",
+                            "price_pkr":  420,
+                            "image_url":  "https://tse2.mm.bing.net/th/id/OIP.sDLs_s7_m3yguLtfK9QlqAHaJ4?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-99",
+                            "category":  "Atta, Rice & Daal",
+                            "product_name":  "Red Lobia",
+                            "unit":  "1 kg",
+                            "price_pkr":  460,
+                            "image_url":  "https://tse2.mm.bing.net/th/id/OIP.e6tNGz-T7wPhaBBdNCPXkAHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-100",
+                            "category":  "Atta, Rice & Daal",
+                            "product_name":  "White Lobia",
+                            "unit":  "1 kg",
+                            "price_pkr":  440,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP.RR-ohc2cjQMuGprtzqBLfAHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-101",
+                            "category":  "Atta, Rice & Daal",
+                            "product_name":  "Dalia",
+                            "unit":  "500 g",
+                            "price_pkr":  220,
+                            "image_url":  "https://tse1.mm.bing.net/th/id/OIP.8_oxE13MEOSMyMN_6APf-gHaEl?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-102",
+                            "category":  "Atta, Rice & Daal",
+                            "product_name":  "Sugar",
+                            "unit":  "1 kg",
+                            "price_pkr":  180,
+                            "image_url":  "https://tse1.mm.bing.net/th/id/OIP.ocWIdjvdOXR3lMQTT0DKTgHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Karachi retail rate (Naheed/Metro)"
+                        },
+                        {
+                            "item_id":  "ex-103",
+                            "category":  "Atta, Rice & Daal",
+                            "product_name":  "Brown Sugar",
+                            "unit":  "1 kg",
+                            "price_pkr":  290,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.7usEx_BpIEiOmbOlfw-lSgHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-104",
+                            "category":  "Atta, Rice & Daal",
+                            "product_name":  "Gur",
+                            "unit":  "1 kg",
+                            "price_pkr":  260,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.FlGtQOV1ZNpgaDz83szKwAHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-105",
+                            "category":  "Atta, Rice & Daal",
+                            "product_name":  "Salt",
+                            "unit":  "800 g",
+                            "price_pkr":  65,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.CACQAReIRHoFFxSpT1x5EgHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-106",
+                            "category":  "Atta, Rice & Daal",
+                            "product_name":  "Pink Salt",
+                            "unit":  "800 g",
+                            "price_pkr":  140,
+                            "image_url":  "https://tse1.mm.bing.net/th/id/OIP._iKKWdtHHKzplocm3gLLhgHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-107",
+                            "category":  "Oil & Ghee",
+                            "product_name":  "Cooking Oil",
+                            "unit":  "1 L Pouch",
+                            "price_pkr":  625,
+                            "image_url":  "https://tse2.mm.bing.net/th/id/OIP.Z8kAqSwyWyymH3jMBfQYBgHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Karachi retail rate (Naheed.pk)"
+                        },
+                        {
+                            "item_id":  "ex-108",
+                            "category":  "Oil & Ghee",
+                            "product_name":  "Canola Oil",
+                            "unit":  "1 L Pouch",
+                            "price_pkr":  635,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.qgq4jdM1vr1BfZdbvi4pvwHaJ6?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-109",
+                            "category":  "Oil & Ghee",
+                            "product_name":  "Sunflower Oil",
+                            "unit":  "1 L Pouch",
+                            "price_pkr":  640,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.j9YVjt58nFPmvcdcZyaZ2wHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-110",
+                            "category":  "Oil & Ghee",
+                            "product_name":  "Corn Oil",
+                            "unit":  "1 L Bottle",
+                            "price_pkr":  750,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP.GztsovTFdz3Yni01k7YsbgAAAA?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-111",
+                            "category":  "Oil & Ghee",
+                            "product_name":  "Olive Oil",
+                            "unit":  "500 ml",
+                            "price_pkr":  1850,
+                            "image_url":  "https://tse1.mm.bing.net/th/id/OIP.KgbhT320WIr-549aLStBQAHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-112",
+                            "category":  "Oil & Ghee",
+                            "product_name":  "Banaspati Ghee",
+                            "unit":  "1 kg Pouch",
+                            "price_pkr":  610,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP.Q-Ql2Ivs4rzU8qkC52mAegHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-113",
+                            "category":  "Oil & Ghee",
+                            "product_name":  "Desi Ghee",
+                            "unit":  "500 g",
+                            "price_pkr":  1450,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP.GQRFgGo1Tjj8Oj512F4oUQHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-114",
+                            "category":  "Spices & Sauces",
+                            "product_name":  "Red Chilli Powder",
+                            "unit":  "200 g",
+                            "price_pkr":  380,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP.JBiedcdMQabWLcpAWbRAVQHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Karachi retail rate (Naheed.pk)"
+                        },
+                        {
+                            "item_id":  "ex-115",
+                            "category":  "Spices & Sauces",
+                            "product_name":  "Haldi",
+                            "unit":  "50 g",
+                            "price_pkr":  140,
+                            "image_url":  "https://tse1.mm.bing.net/th/id/OIP.Ks5On3jEeg3_lT8uxtakPwHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Karachi retail rate (Naheed.pk)"
+                        },
+                        {
+                            "item_id":  "ex-116",
+                            "category":  "Spices & Sauces",
+                            "product_name":  "Dhania Powder",
+                            "unit":  "100 g",
+                            "price_pkr":  160,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.AEyPU9zeyUeJ2sGuzi1fQwHaLH?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-117",
+                            "category":  "Spices & Sauces",
+                            "product_name":  "Zeera",
+                            "unit":  "100 g",
+                            "price_pkr":  180,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.qepsHjHKMMylx5-CC_lk9AHaJQ?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Karachi retail rate (Metro Online)"
+                        },
+                        {
+                            "item_id":  "ex-118",
+                            "category":  "Spices & Sauces",
+                            "product_name":  "Black Pepper",
+                            "unit":  "50 g",
+                            "price_pkr":  240,
+                            "image_url":  "https://tse1.mm.bing.net/th/id/OIP.VRf1J6DN7RWQqzWgBsmh4gHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-119",
+                            "category":  "Spices & Sauces",
+                            "product_name":  "Garam Masala",
+                            "unit":  "50 g",
+                            "price_pkr":  120,
+                            "image_url":  "https://tse1.mm.bing.net/th/id/OIP.AVTCKgD-1uzD3vvP36bHaQHaGo?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Karachi retail rate (Naheed/Metro)"
+                        },
+                        {
+                            "item_id":  "ex-120",
+                            "category":  "Spices & Sauces",
+                            "product_name":  "Biryani Masala",
+                            "unit":  "50 g",
+                            "price_pkr":  155,
+                            "image_url":  "https://tse1.mm.bing.net/th/id/OIP.nJ2FQFgzFv0DMVeeyfQmIQHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Karachi retail rate (Naheed.pk)"
+                        },
+                        {
+                            "item_id":  "ex-121",
+                            "category":  "Spices & Sauces",
+                            "product_name":  "Karahi Masala",
+                            "unit":  "50 g",
+                            "price_pkr":  155,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP.vCTxVVV2tF1nLvjVjfkL8wHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Karachi retail rate (Naheed.pk)"
+                        },
+                        {
+                            "item_id":  "ex-122",
+                            "category":  "Spices & Sauces",
+                            "product_name":  "Ginger Garlic Paste",
+                            "unit":  "300 g",
+                            "price_pkr":  290,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP.ILiOjJFmPoVoY2HjhRGD5wHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-123",
+                            "category":  "Spices & Sauces",
+                            "product_name":  "Ketchup",
+                            "unit":  "800 g Pouch",
+                            "price_pkr":  420,
+                            "image_url":  "https://tse1.mm.bing.net/th/id/OIP.Ids8_pkF85GyJRrEypy7pAHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-124",
+                            "category":  "Spices & Sauces",
+                            "product_name":  "Chilli Sauce",
+                            "unit":  "300 ml",
+                            "price_pkr":  210,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.cH07tRfk-LSazUriZ9RlIgHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-125",
+                            "category":  "Spices & Sauces",
+                            "product_name":  "Soy Sauce",
+                            "unit":  "300 ml",
+                            "price_pkr":  220,
+                            "image_url":  "https://tse1.mm.bing.net/th/id/OIP.lp1AWaLCuS1W6sbKAnOqYgHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-126",
+                            "category":  "Spices & Sauces",
+                            "product_name":  "Vinegar",
+                            "unit":  "300 ml",
+                            "price_pkr":  150,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP.wtOKZeaoWaxCUmsBIZEc0QHaNK?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-127",
+                            "category":  "Spices & Sauces",
+                            "product_name":  "Mayonnaise",
+                            "unit":  "500 ml",
+                            "price_pkr":  490,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP.sJQggLM75CLVMfUxmGT2kQHaHc?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-128",
+                            "category":  "Spices & Sauces",
+                            "product_name":  "Pickle",
+                            "unit":  "400 g Jar",
+                            "price_pkr":  380,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.wLEJGhN504xlznnvAR_jPwHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-129",
+                            "category":  "Spices & Sauces",
+                            "product_name":  "Jam",
+                            "unit":  "440 g Jar",
+                            "price_pkr":  460,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.OzCz4yHHLJoybk6jJ4uohwHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-130",
+                            "category":  "Spices & Sauces",
+                            "product_name":  "Honey",
+                            "unit":  "250 g Jar",
+                            "price_pkr":  650,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP.U2IEgfh5_mSBXLqawaQSCwHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-131",
+                            "category":  "Spices & Sauces",
+                            "product_name":  "Peanut Butter",
+                            "unit":  "340 g Jar",
+                            "price_pkr":  780,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.NKifZqM-P6UU6dygmGsB4wAAAA?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-132",
+                            "category":  "Spices & Sauces",
+                            "product_name":  "Chocolate Spread",
+                            "unit":  "350 g Jar",
+                            "price_pkr":  950,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.tbulw7CRYX8M4DE2L2ykCQHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-133",
+                            "category":  "Breakfast & Pasta",
+                            "product_name":  "Cornflakes",
+                            "unit":  "250 g Box",
+                            "price_pkr":  450,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.zymXYid4ZbJCo2yuFg7tDQHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-134",
+                            "category":  "Breakfast & Pasta",
+                            "product_name":  "Oats",
+                            "unit":  "500 g",
+                            "price_pkr":  480,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.ZZwY0zKDAwDB38LesRefCwHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-135",
+                            "category":  "Breakfast & Pasta",
+                            "product_name":  "Muesli",
+                            "unit":  "375 g",
+                            "price_pkr":  790,
+                            "image_url":  "https://tse2.mm.bing.net/th/id/OIP.rUieAXjC6M-EAIlQcFloagHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-136",
+                            "category":  "Breakfast & Pasta",
+                            "product_name":  "Noodles",
+                            "unit":  "Pack of 4",
+                            "price_pkr":  260,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.-gSt40RPmJxvmU-3ujmMiwHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-137",
+                            "category":  "Breakfast & Pasta",
+                            "product_name":  "Spaghetti",
+                            "unit":  "450 g",
+                            "price_pkr":  280,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP.WEZBLTuWsHsm09dn1leK8gHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-138",
+                            "category":  "Breakfast & Pasta",
+                            "product_name":  "Macaroni",
+                            "unit":  "400 g",
+                            "price_pkr":  270,
+                            "image_url":  "https://tse2.mm.bing.net/th/id/OIP.btogwp57RT7jM4ldVAQ7DQHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-139",
+                            "category":  "Breakfast & Pasta",
+                            "product_name":  "Vermicelli",
+                            "unit":  "150 g",
+                            "price_pkr":  95,
+                            "image_url":  "https://tse2.mm.bing.net/th/id/OIP.sz_gpcGnACXJJJAdvA7hTAHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-140",
+                            "category":  "Breakfast & Pasta",
+                            "product_name":  "Custard Powder",
+                            "unit":  "300 g",
+                            "price_pkr":  240,
+                            "image_url":  "https://tse2.mm.bing.net/th/id/OIP.Qm3I_ZyWBYEd3gF_3ml1mwHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-141",
+                            "category":  "Breakfast & Pasta",
+                            "product_name":  "Jelly",
+                            "unit":  "80 g Pack",
+                            "price_pkr":  120,
+                            "image_url":  "https://tse2.mm.bing.net/th/id/OIP.8MAV-cduohOm4d27ADJ5NQHaFj?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-142",
+                            "category":  "Breakfast & Pasta",
+                            "product_name":  "Kheer Mix",
+                            "unit":  "155 g Box",
+                            "price_pkr":  175,
+                            "image_url":  "https://tse2.mm.bing.net/th/id/OIP.Xov8wKk0H4qXnTMTaDxo0QHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-143",
+                            "category":  "Dairy & Eggs",
+                            "product_name":  "Fresh Milk",
+                            "unit":  "1 Litre",
+                            "price_pkr":  250,
+                            "image_url":  "https://tse1.mm.bing.net/th/id/OIP.XR5GF7-Y84MrptWYU5vGHgHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Commissioner Karachi official retail rate"
+                        },
+                        {
+                            "item_id":  "ex-144",
+                            "category":  "Dairy & Eggs",
+                            "product_name":  "UHT Milk",
+                            "unit":  "1 Litre",
+                            "price_pkr":  372,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.1IdEGkBRZT3zkDjGEyLk5wAAAA?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Karachi retail rate (Metro Online)"
+                        },
+                        {
+                            "item_id":  "ex-145",
+                            "category":  "Dairy & Eggs",
+                            "product_name":  "Milk Powder",
+                            "unit":  "390 g Pack",
+                            "price_pkr":  890,
+                            "image_url":  "https://tse2.mm.bing.net/th/id/OIP.zcEX3eWEj_Oidzpnd3TrAgHaJL?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-146",
+                            "category":  "Dairy & Eggs",
+                            "product_name":  "Yogurt",
+                            "unit":  "1 kg",
+                            "price_pkr":  320,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.dLqnhhBuYv8Xa1IBUcn8xAHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Karachi dairy market rate"
+                        },
+                        {
+                            "item_id":  "ex-147",
+                            "category":  "Dairy & Eggs",
+                            "product_name":  "Butter",
+                            "unit":  "200 g",
+                            "price_pkr":  420,
+                            "image_url":  "https://tse2.mm.bing.net/th/id/OIP.rH2_bStBIQsgk_GL5oYt9AHaJ4?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-148",
+                            "category":  "Dairy & Eggs",
+                            "product_name":  "Margarine",
+                            "unit":  "250 g",
+                            "price_pkr":  340,
+                            "image_url":  "https://tse1.mm.bing.net/th/id/OIP.JTi5sTXFWLPbGjFzk2V3xQHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-149",
+                            "category":  "Dairy & Eggs",
+                            "product_name":  "Cheddar Cheese",
+                            "unit":  "200 g",
+                            "price_pkr":  560,
+                            "image_url":  "https://tse1.mm.bing.net/th/id/OIP.W3DHJ-_EoPVNPar860fnVQHaHG?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-150",
+                            "category":  "Dairy & Eggs",
+                            "product_name":  "Mozzarella Cheese",
+                            "unit":  "200 g",
+                            "price_pkr":  580,
+                            "image_url":  "https://tse1.mm.bing.net/th/id/OIP.fuZfLYCQrVGqPYnCzm9YZAHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-151",
+                            "category":  "Dairy & Eggs",
+                            "product_name":  "Cream",
+                            "unit":  "200 ml Pack",
+                            "price_pkr":  230,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.4mSjO1Mc4Bjamr1cW3YEZwHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-152",
+                            "category":  "Dairy & Eggs",
+                            "product_name":  "Lassi",
+                            "unit":  "Glass / 500 ml",
+                            "price_pkr":  180,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.tVvs_sfr_qv8MoLTZ4wLTAHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi dairy rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-153",
+                            "category":  "Dairy & Eggs",
+                            "product_name":  "Eggs",
+                            "unit":  "1 Dozen",
+                            "price_pkr":  298,
+                            "image_url":  "https://tse2.mm.bing.net/th/id/OIP.aUaa2Vp06iS8WzhRYhEaFAHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Commissioner Karachi official retail rate"
+                        },
+                        {
+                            "item_id":  "ex-154",
+                            "category":  "Bakery",
+                            "product_name":  "White Bread",
+                            "unit":  "Large Loaf",
+                            "price_pkr":  220,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP.J3F-q5OuO4CJM_9lQbUSagHaJ1?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Karachi retail rate (Naheed/Metro)"
+                        },
+                        {
+                            "item_id":  "ex-155",
+                            "category":  "Bakery",
+                            "product_name":  "Brown Bread",
+                            "unit":  "Large Loaf",
+                            "price_pkr":  240,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.Gq7dZorXljg0gedfQY0zCQHaE8?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-156",
+                            "category":  "Bakery",
+                            "product_name":  "Burger Bun",
+                            "unit":  "Pack of 4",
+                            "price_pkr":  160,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.P7gWEUYXnBsz7sfigy0CIgHaGj?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi bakery rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-157",
+                            "category":  "Bakery",
+                            "product_name":  "Hot Dog Bun",
+                            "unit":  "Pack of 4",
+                            "price_pkr":  170,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP.E32hXYqzy-fGwTiJ_O_D4QHaGi?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi bakery rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-158",
+                            "category":  "Bakery",
+                            "product_name":  "Rusk",
+                            "unit":  "300 g Pack",
+                            "price_pkr":  260,
+                            "image_url":  "https://tse1.mm.bing.net/th/id/OIP.1C9TxcWRKUcYII5ppTkukAHaJQ?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi bakery rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-159",
+                            "category":  "Bakery",
+                            "product_name":  "Cake Rusk",
+                            "unit":  "400 g Pack",
+                            "price_pkr":  500,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.luf9_Ggar7j6nnhjMl3A0QHaJQ?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Karachi bakery market rate"
+                        },
+                        {
+                            "item_id":  "ex-160",
+                            "category":  "Bakery",
+                            "product_name":  "Plain Cake",
+                            "unit":  "350 g Loaf",
+                            "price_pkr":  420,
+                            "image_url":  "https://tse1.mm.bing.net/th/id/OIP.NmBZRxkGNBfkKkDzA3cChAHaEK?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi bakery rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-161",
+                            "category":  "Bakery",
+                            "product_name":  "Cream Cake",
+                            "unit":  "1 kg",
+                            "price_pkr":  1500,
+                            "image_url":  "https://tse1.mm.bing.net/th/id/OIP.I46hctxq7kWug0Gnkz4mvwHaFA?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Karachi bakery market rate"
+                        },
+                        {
+                            "item_id":  "ex-162",
+                            "category":  "Bakery",
+                            "product_name":  "Pastry",
+                            "unit":  "1 pc",
+                            "price_pkr":  120,
+                            "image_url":  "https://tse1.mm.bing.net/th/id/OIP.TpXmz20d8NAerZ-JeFI4NAHaEK?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi bakery rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-163",
+                            "category":  "Bakery",
+                            "product_name":  "Croissant",
+                            "unit":  "1 pc",
+                            "price_pkr":  150,
+                            "image_url":  "https://tse2.mm.bing.net/th/id/OIP._hVNMSMoi4glq88jH-97XwHaHH?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi bakery rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-164",
+                            "category":  "Bakery",
+                            "product_name":  "Donut",
+                            "unit":  "1 pc",
+                            "price_pkr":  140,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.BKDsMH2HOdyPQD4AIUoF7wHaFj?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi bakery rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-165",
+                            "category":  "Bakery",
+                            "product_name":  "Muffin",
+                            "unit":  "1 pc",
+                            "price_pkr":  130,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.mHML9P6T3bSRQpgQoeoVlgHaEk?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi bakery rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-166",
+                            "category":  "Bakery",
+                            "product_name":  "Nan Khatai",
+                            "unit":  "250 g",
+                            "price_pkr":  320,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.Nfk2TilsNtm928GvwPAIcQHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi bakery rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-167",
+                            "category":  "Bakery",
+                            "product_name":  "Biscuits",
+                            "unit":  "250 g",
+                            "price_pkr":  280,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.D4wSldGBcjkF2MZnogtUkQHaNK?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi bakery rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-168",
+                            "category":  "Bakery",
+                            "product_name":  "Cookies",
+                            "unit":  "250 g",
+                            "price_pkr":  340,
+                            "image_url":  "https://tse2.mm.bing.net/th/id/OIP.28lS9epRmX9zsSGQKtSsNwHaEl?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi bakery rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-169",
+                            "category":  "Bakery",
+                            "product_name":  "Sheermal",
+                            "unit":  "1 pc",
+                            "price_pkr":  90,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP.fG-r0O7NV-O9yADL-X7vdwHaGd?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi bakery/tandoor rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-170",
+                            "category":  "Bakery",
+                            "product_name":  "Taftan",
+                            "unit":  "1 pc",
+                            "price_pkr":  80,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP.RoY-YrBD32-NZOPIPMqp8wHaEK?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi bakery/tandoor rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-171",
+                            "category":  "Bakery",
+                            "product_name":  "Pizza Base",
+                            "unit":  "Pack of 2",
+                            "price_pkr":  180,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.msVDWCB7s6RaQRBOSwN9AgHaFj?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi bakery rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-172",
+                            "category":  "Meat & Seafood",
+                            "product_name":  "Whole Chicken",
+                            "unit":  "1 kg",
+                            "price_pkr":  650,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP.yo3h4tENeodMrZRTaV45RwHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Commissioner Karachi official retail rate"
+                        },
+                        {
+                            "item_id":  "ex-173",
+                            "category":  "Meat & Seafood",
+                            "product_name":  "Chicken Boneless",
+                            "unit":  "1 kg",
+                            "price_pkr":  1050,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP.5NHMaHHH92H39Wwp7OYjjwHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi meat market rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-174",
+                            "category":  "Meat & Seafood",
+                            "product_name":  "Chicken Drumsticks",
+                            "unit":  "1 kg",
+                            "price_pkr":  760,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP.H1_QEOgV-RxQJcsY4F5ylAHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi meat market rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-175",
+                            "category":  "Meat & Seafood",
+                            "product_name":  "Chicken Wings",
+                            "unit":  "1 kg",
+                            "price_pkr":  680,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP.hXm-4jVJwxhbDpxC87btXgHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi meat market rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-176",
+                            "category":  "Meat & Seafood",
+                            "product_name":  "Chicken Qeema",
+                            "unit":  "1 kg",
+                            "price_pkr":  980,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.ownYXnyQxWpPSkZYInViUwHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi meat market rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-177",
+                            "category":  "Meat & Seafood",
+                            "product_name":  "Beef Boneless",
+                            "unit":  "1 kg",
+                            "price_pkr":  1450,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.zlh_uIj_wbeSZne3fsD68gHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi meat market rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-178",
+                            "category":  "Meat & Seafood",
+                            "product_name":  "Beef with Bone",
+                            "unit":  "1 kg",
+                            "price_pkr":  1150,
+                            "image_url":  "https://tse1.mm.bing.net/th/id/OIP.GCwkwHJhTLGoe15Z6t7eygHaJ3?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi meat market rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-179",
+                            "category":  "Meat & Seafood",
+                            "product_name":  "Beef Qeema",
+                            "unit":  "1 kg",
+                            "price_pkr":  1400,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP.S2ENZXw_YvdX78i_nvVV_QHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi meat market rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-180",
+                            "category":  "Meat & Seafood",
+                            "product_name":  "Mutton Leg",
+                            "unit":  "1 kg",
+                            "price_pkr":  2400,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP.AxaWZQf5AeIAie492UY13gHaE7?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi meat market rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-181",
+                            "category":  "Meat & Seafood",
+                            "product_name":  "Mutton Chops",
+                            "unit":  "1 kg",
+                            "price_pkr":  2350,
+                            "image_url":  "https://tse1.mm.bing.net/th/id/OIP.agHVbpSkLUpIW4W7mOawtAHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi meat market rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-182",
+                            "category":  "Meat & Seafood",
+                            "product_name":  "Mutton Qeema",
+                            "unit":  "1 kg",
+                            "price_pkr":  2450,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.niPbc8T3OylDeGn9OJOIawHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi meat market rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-183",
+                            "category":  "Meat & Seafood",
+                            "product_name":  "Rohu Fish",
+                            "unit":  "1 kg",
+                            "price_pkr":  950,
+                            "image_url":  "https://tse2.mm.bing.net/th/id/OIP.qqsORMg3ejI5SacyXt10agHaGN?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi seafood market rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-184",
+                            "category":  "Meat & Seafood",
+                            "product_name":  "Surmai Fish",
+                            "unit":  "1 kg",
+                            "price_pkr":  1650,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP.jMBtjDSqton81I-kujhNgAHaFF?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi seafood market rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-185",
+                            "category":  "Meat & Seafood",
+                            "product_name":  "Pomfret",
+                            "unit":  "1 kg",
+                            "price_pkr":  2200,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.dVQsCczZ0oV_lKX4UD_hDgHaFj?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi seafood market rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-186",
+                            "category":  "Meat & Seafood",
+                            "product_name":  "Prawns",
+                            "unit":  "500 g",
+                            "price_pkr":  1400,
+                            "image_url":  "https://tse1.mm.bing.net/th/id/OIP.kAvG6HeDLlJcSHiRQ2JQIAHaEC?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi seafood market rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-187",
+                            "category":  "Meat & Seafood",
+                            "product_name":  "Quail",
+                            "unit":  "Pack of 2",
+                            "price_pkr":  550,
+                            "image_url":  "https://tse2.mm.bing.net/th/id/OIP.pQ4VnA2qRkxAIMBIZIBQjQHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi poultry market rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-188",
+                            "category":  "Frozen Food",
+                            "product_name":  "Chicken Nuggets",
+                            "unit":  "500 g Pack",
+                            "price_pkr":  720,
+                            "image_url":  "https://tse1.mm.bing.net/th/id/OIP.wr_MFYt8naLmCt9CLTorIwHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-189",
+                            "category":  "Frozen Food",
+                            "product_name":  "Seekh Kabab",
+                            "unit":  "480 g Pack",
+                            "price_pkr":  760,
+                            "image_url":  "https://tse1.mm.bing.net/th/id/OIP.sD48yqi1lhw663epo7UKkwHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-190",
+                            "category":  "Frozen Food",
+                            "product_name":  "Shami Kabab",
+                            "unit":  "450 g Pack",
+                            "price_pkr":  690,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.iorIBeMypCFNU8XbVAIPnAHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-191",
+                            "category":  "Frozen Food",
+                            "product_name":  "Chicken Samosa",
+                            "unit":  "12 pcs Pack",
+                            "price_pkr":  520,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP.OvGorlUKGgt8Nj6ENwm6WAHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-192",
+                            "category":  "Frozen Food",
+                            "product_name":  "Spring Rolls",
+                            "unit":  "12 pcs Pack",
+                            "price_pkr":  490,
+                            "image_url":  "https://tse1.mm.bing.net/th/id/OIP.is7y6cc9VQemm6hs178-mwHaIu?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-193",
+                            "category":  "Frozen Food",
+                            "product_name":  "Paratha",
+                            "unit":  "5 pcs Pack",
+                            "price_pkr":  380,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP.XLaCs4xei-B8WaxR9qLARQHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-194",
+                            "category":  "Frozen Food",
+                            "product_name":  "French Fries",
+                            "unit":  "1 kg Pack",
+                            "price_pkr":  620,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.8gu674Lvonn-hWF1qhgRqAHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-195",
+                            "category":  "Frozen Food",
+                            "product_name":  "Burger Patty",
+                            "unit":  "6 pcs Pack",
+                            "price_pkr":  680,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP.8e_I8FYuicX886BXk6sQ-gHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-196",
+                            "category":  "Frozen Food",
+                            "product_name":  "Chicken Strips",
+                            "unit":  "500 g Pack",
+                            "price_pkr":  780,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.lGkn_2D7Od6Epgt7b66NqgHaFj?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-197",
+                            "category":  "Frozen Food",
+                            "product_name":  "Frozen Peas",
+                            "unit":  "500 g Pack",
+                            "price_pkr":  320,
+                            "image_url":  "https://tse2.mm.bing.net/th/id/OIP.YR7Ew1h8nUbIhOUnYa6c6gHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-198",
+                            "category":  "Frozen Food",
+                            "product_name":  "Frozen Pizza",
+                            "unit":  "1 pc",
+                            "price_pkr":  650,
+                            "image_url":  "https://tse1.mm.bing.net/th/id/OIP.oKf1-Nen4BHSyNO-NMe1_QHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-199",
+                            "category":  "Frozen Food",
+                            "product_name":  "Ice Cream",
+                            "unit":  "1 Litre Tub",
+                            "price_pkr":  620,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.zM0-a1SATd8yTALkQWdE2QHaJQ?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-200",
+                            "category":  "Fast Food & Ready to Eat",
+                            "product_name":  "Zinger Burger",
+                            "unit":  "1 pc",
+                            "price_pkr":  380,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP.lwRn7A-EJ91mREwzJgzwGQHaFa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Karachi fast-food market rate"
+                        },
+                        {
+                            "item_id":  "ex-201",
+                            "category":  "Fast Food & Ready to Eat",
+                            "product_name":  "Chicken Burger",
+                            "unit":  "1 pc",
+                            "price_pkr":  280,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.y0yb2a2VGBMtJ5QBP9QsPgHaFa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi fast-food rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-202",
+                            "category":  "Fast Food & Ready to Eat",
+                            "product_name":  "Pizza",
+                            "unit":  "Medium",
+                            "price_pkr":  950,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP.8VzouWdzgENGrMPpXKZIiwHaEK?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi fast-food rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-203",
+                            "category":  "Fast Food & Ready to Eat",
+                            "product_name":  "Shawarma",
+                            "unit":  "1 Roll",
+                            "price_pkr":  250,
+                            "image_url":  "https://tse1.mm.bing.net/th/id/OIP.PMuOyLBZaTwpAEHT0ryQcAHaFa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi street-food rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-204",
+                            "category":  "Fast Food & Ready to Eat",
+                            "product_name":  "Sandwich",
+                            "unit":  "Club / 4 pcs",
+                            "price_pkr":  420,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP.2s-BgPh4Io8bAcbyvfWcmAHaE8?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Karachi fast-food market rate"
+                        },
+                        {
+                            "item_id":  "ex-205",
+                            "category":  "Fast Food & Ready to Eat",
+                            "product_name":  "Chicken Roll",
+                            "unit":  "1 Roll",
+                            "price_pkr":  240,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.mRMMuvGg-7oWrXZn0SdjMQHaLG?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Karachi roll corner rate"
+                        },
+                        {
+                            "item_id":  "ex-206",
+                            "category":  "Fast Food & Ready to Eat",
+                            "product_name":  "Fries",
+                            "unit":  "Regular Box",
+                            "price_pkr":  160,
+                            "image_url":  "https://tse2.mm.bing.net/th/id/OIP.Fn15n70fK_yOLFr7F48rZAHaE8?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Karachi fast-food market rate"
+                        },
+                        {
+                            "item_id":  "ex-207",
+                            "category":  "Fast Food & Ready to Eat",
+                            "product_name":  "Broast",
+                            "unit":  "Quarter",
+                            "price_pkr":  420,
+                            "image_url":  "https://tse2.mm.bing.net/th/id/OIP.5nZ9K1ZeutEtM50ajEB96QHaF7?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Karachi fast-food market rate"
+                        },
+                        {
+                            "item_id":  "ex-208",
+                            "category":  "Fast Food & Ready to Eat",
+                            "product_name":  "Biryani",
+                            "unit":  "Single Plate",
+                            "price_pkr":  320,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP.xcWWjYpIJaas-rik18vaHgHaFc?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi local eatery rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-209",
+                            "category":  "Fast Food & Ready to Eat",
+                            "product_name":  "Pulao",
+                            "unit":  "Single Plate",
+                            "price_pkr":  340,
+                            "image_url":  "https://tse1.mm.bing.net/th/id/OIP.nQSaJA20U1L3Ahhfk0_WJQHaFa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi local eatery rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-210",
+                            "category":  "Fast Food & Ready to Eat",
+                            "product_name":  "Samosa",
+                            "unit":  "1 pc",
+                            "price_pkr":  40,
+                            "image_url":  "https://tse1.mm.bing.net/th/id/OIP.pSCnTYvuLw-f4UR5OdXO_QHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Karachi street-food market rate"
+                        },
+                        {
+                            "item_id":  "ex-211",
+                            "category":  "Fast Food & Ready to Eat",
+                            "product_name":  "Pakora",
+                            "unit":  "Plate",
+                            "price_pkr":  150,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP.zZVpPITKqwC5BTvBVXeAtQHaE7?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Karachi street-food market rate"
+                        },
+                        {
+                            "item_id":  "ex-212",
+                            "category":  "Fast Food & Ready to Eat",
+                            "product_name":  "Chaat",
+                            "unit":  "Plate",
+                            "price_pkr":  180,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.iP58rGU2oiP2SPvduNDK4AHaE7?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi street-food rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-213",
+                            "category":  "Snacks & Sweets",
+                            "product_name":  "Chips",
+                            "unit":  "Standard Pack",
+                            "price_pkr":  50,
+                            "image_url":  "https://tse1.mm.bing.net/th/id/OIP.qJC5WSJJjp-hQ3SkvvzaOQHaJ4?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Karachi retail snack rate"
+                        },
+                        {
+                            "item_id":  "ex-214",
+                            "category":  "Snacks & Sweets",
+                            "product_name":  "Nimko",
+                            "unit":  "250 g Pack",
+                            "price_pkr":  220,
+                            "image_url":  "https://tse2.mm.bing.net/th/id/OIP.Eo-f1Qq_ZfKRjnlkoK2UkQHaGo?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi snack rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-215",
+                            "category":  "Snacks & Sweets",
+                            "product_name":  "Popcorn",
+                            "unit":  "Pack",
+                            "price_pkr":  80,
+                            "image_url":  "https://tse1.mm.bing.net/th/id/OIP.r2druHJ4qzEP6-w8KEFK_gHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi snack rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-216",
+                            "category":  "Snacks & Sweets",
+                            "product_name":  "Chocolate",
+                            "unit":  "Medium Bar",
+                            "price_pkr":  180,
+                            "image_url":  "https://tse2.mm.bing.net/th/id/OIP.6_jOM8ZmnXwcMKmFmgb9FgHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Karachi retail rate (Naheed.pk)"
+                        },
+                        {
+                            "item_id":  "ex-217",
+                            "category":  "Snacks & Sweets",
+                            "product_name":  "Candy",
+                            "unit":  "Pack",
+                            "price_pkr":  120,
+                            "image_url":  "https://tse1.mm.bing.net/th/id/OIP.TKD3iObXJdaRa0XeU7bQwAHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi confectionery rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-218",
+                            "category":  "Snacks & Sweets",
+                            "product_name":  "Chewing Gum",
+                            "unit":  "Pack",
+                            "price_pkr":  90,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.PPr51A5dKnipttYV_RphRgAAAA?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi confectionery rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-219",
+                            "category":  "Snacks & Sweets",
+                            "product_name":  "Mithai",
+                            "unit":  "500 g Box",
+                            "price_pkr":  750,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.-45hIVisTSn3lkdfGwNk7AHaFA?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi sweet shop rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-220",
+                            "category":  "Snacks & Sweets",
+                            "product_name":  "Almonds",
+                            "unit":  "250 g",
+                            "price_pkr":  750,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.mdKYXnRn2XaYbd2vbWT5YwHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi dry-fruit rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-221",
+                            "category":  "Snacks & Sweets",
+                            "product_name":  "Cashews",
+                            "unit":  "250 g",
+                            "price_pkr":  980,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.WqIoR0dEfbJTTvyDpVL75QHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi dry-fruit rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-222",
+                            "category":  "Snacks & Sweets",
+                            "product_name":  "Pistachio",
+                            "unit":  "250 g",
+                            "price_pkr":  1050,
+                            "image_url":  "https://tse2.mm.bing.net/th/id/OIP.3tH86D_66ZGfbBzeoDToigHaNh?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi dry-fruit rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-223",
+                            "category":  "Snacks & Sweets",
+                            "product_name":  "Walnuts",
+                            "unit":  "250 g",
+                            "price_pkr":  620,
+                            "image_url":  "https://tse1.mm.bing.net/th/id/OIP.lGQX5bDqNxd3dsZciMOKDgHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi dry-fruit rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-224",
+                            "category":  "Snacks & Sweets",
+                            "product_name":  "Peanuts",
+                            "unit":  "250 g",
+                            "price_pkr":  240,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP.VcMIoW25aOsXC68ffbeEYAHaLE?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi dry-fruit rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-225",
+                            "category":  "Snacks & Sweets",
+                            "product_name":  "Raisins",
+                            "unit":  "250 g",
+                            "price_pkr":  320,
+                            "image_url":  "https://tse2.mm.bing.net/th/id/OIP.5uR_pgcrKmLz0SWj2bfqFgHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi dry-fruit rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-226",
+                            "category":  "Beverages",
+                            "product_name":  "Black Tea",
+                            "unit":  "450 g Pack",
+                            "price_pkr":  820,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.h01W8StxXjnGJu2whzIqJwHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Karachi retail rate (Naheed/Metro)"
+                        },
+                        {
+                            "item_id":  "ex-227",
+                            "category":  "Beverages",
+                            "product_name":  "Green Tea",
+                            "unit":  "25 Tea Bags",
+                            "price_pkr":  280,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP.d5Lp2oPfEIfakuUZcwISdAHaHJ?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-228",
+                            "category":  "Beverages",
+                            "product_name":  "Coffee",
+                            "unit":  "100 g Jar",
+                            "price_pkr":  980,
+                            "image_url":  "https://tse2.mm.bing.net/th/id/OIP.erAPd82m92Tqb1PWq3lfMwHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-229",
+                            "category":  "Beverages",
+                            "product_name":  "Soft Drink",
+                            "unit":  "1.5 Litre",
+                            "price_pkr":  215,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP.8RUDTdVPnU4rnYpToG1epgHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Karachi retail rate (Naheed/Metro)"
+                        },
+                        {
+                            "item_id":  "ex-230",
+                            "category":  "Beverages",
+                            "product_name":  "Juice",
+                            "unit":  "1 Litre Pack",
+                            "price_pkr":  280,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.zM_WqyK7MU6H07LJ3LXB_wHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-231",
+                            "category":  "Beverages",
+                            "product_name":  "Squash",
+                            "unit":  "800 ml Bottle",
+                            "price_pkr":  420,
+                            "image_url":  "https://tse1.mm.bing.net/th/id/OIP.hI49BhwKS8qE7931fOiaigAAAA?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-232",
+                            "category":  "Beverages",
+                            "product_name":  "Sharbat",
+                            "unit":  "800 ml Bottle",
+                            "price_pkr":  460,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP.FRhef8xAdsuviT1ubb4dCwHaI3?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-233",
+                            "category":  "Beverages",
+                            "product_name":  "Energy Drink",
+                            "unit":  "250 ml Can",
+                            "price_pkr":  180,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP.8RUDTdVPnU4rnYpToG1epgHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-234",
+                            "category":  "Beverages",
+                            "product_name":  "Mineral Water",
+                            "unit":  "1.5 Litre",
+                            "price_pkr":  90,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP.VrLSyokHhZHX-EL8VFJsVgHaFo?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Karachi retail rate (Metro/Naheed)"
+                        },
+                        {
+                            "item_id":  "ex-235",
+                            "category":  "Beverages",
+                            "product_name":  "Flavoured Milk",
+                            "unit":  "200 ml Pack",
+                            "price_pkr":  95,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.HgDSOZAoPuZZqx7ZECRB0gHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-236",
+                            "category":  "Personal Care",
+                            "product_name":  "Bath Soap",
+                            "unit":  "Standard Bar",
+                            "price_pkr":  120,
+                            "image_url":  "https://tse1.mm.bing.net/th/id/OIP.eSY10uMQVWObzXOnKU6aZAHaF-?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Karachi retail rate (Naheed.pk)"
+                        },
+                        {
+                            "item_id":  "ex-237",
+                            "category":  "Personal Care",
+                            "product_name":  "Hand Wash",
+                            "unit":  "250 ml Pump",
+                            "price_pkr":  340,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP.n_u0s7dyPZ1Mxx2jxDm7zAHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-238",
+                            "category":  "Personal Care",
+                            "product_name":  "Shampoo",
+                            "unit":  "185 ml Bottle",
+                            "price_pkr":  450,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP.iVeiRE95ALfMpvkWJKCqlwHaE8?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-239",
+                            "category":  "Personal Care",
+                            "product_name":  "Conditioner",
+                            "unit":  "180 ml Bottle",
+                            "price_pkr":  480,
+                            "image_url":  "https://tse1.mm.bing.net/th/id/OIP.CIcpFgnMvnICjMuY7Pd4rAHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-240",
+                            "category":  "Personal Care",
+                            "product_name":  "Hair Oil",
+                            "unit":  "200 ml Bottle",
+                            "price_pkr":  320,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.C-kt-QLsvzn44TPuQoc-cAHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-241",
+                            "category":  "Personal Care",
+                            "product_name":  "Toothpaste",
+                            "unit":  "100 g Tube",
+                            "price_pkr":  260,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP.BtmUKrZJBdnt2uR3uyM3ngHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Karachi retail rate (Metro/Naheed)"
+                        },
+                        {
+                            "item_id":  "ex-242",
+                            "category":  "Personal Care",
+                            "product_name":  "Toothbrush",
+                            "unit":  "1 pc",
+                            "price_pkr":  140,
+                            "image_url":  "https://tse2.mm.bing.net/th/id/OIP.w4LROuDLvUGc_Fc77dzjkwHaHX?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-243",
+                            "category":  "Personal Care",
+                            "product_name":  "Face Wash",
+                            "unit":  "100 ml Tube",
+                            "price_pkr":  490,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.lyx61Yy4cFKd-_vTyekD2QHaD4?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-244",
+                            "category":  "Personal Care",
+                            "product_name":  "Lotion",
+                            "unit":  "200 ml Bottle",
+                            "price_pkr":  460,
+                            "image_url":  "https://tse1.mm.bing.net/th/id/OIP.45ekKMjaL93jkgXv3JgZMwHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-245",
+                            "category":  "Personal Care",
+                            "product_name":  "Deodorant",
+                            "unit":  "150 ml Spray",
+                            "price_pkr":  620,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP.C7Dm54OOHvFmbFc80a2NnwHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-246",
+                            "category":  "Personal Care",
+                            "product_name":  "Perfume",
+                            "unit":  "50 ml Bottle",
+                            "price_pkr":  1450,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP.-3TinsSqtn6S-bXbbbX94QHaHS?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-247",
+                            "category":  "Personal Care",
+                            "product_name":  "Shaving Cream",
+                            "unit":  "100 g Tube",
+                            "price_pkr":  260,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.MStgcAtofxsgxrqqwa-ryQHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-248",
+                            "category":  "Personal Care",
+                            "product_name":  "Razor",
+                            "unit":  "Pack of 2",
+                            "price_pkr":  240,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.Qu1JHhPP8Furs7CU75PBTAHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-249",
+                            "category":  "Personal Care",
+                            "product_name":  "Sanitary Pads",
+                            "unit":  "Pack of 8",
+                            "price_pkr":  290,
+                            "image_url":  "https://tse2.mm.bing.net/th/id/OIP._QzOTJxabQi27YEKEl87XQHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-250",
+                            "category":  "Household",
+                            "product_name":  "Detergent Powder",
+                            "unit":  "1 kg Pack",
+                            "price_pkr":  640,
+                            "image_url":  "https://tse2.mm.bing.net/th/id/OIP.vneweUVFK67kQ9hgXchZ_AHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Karachi retail rate (Naheed/Metro)"
+                        },
+                        {
+                            "item_id":  "ex-251",
+                            "category":  "Household",
+                            "product_name":  "Liquid Detergent",
+                            "unit":  "1 Litre",
+                            "price_pkr":  780,
+                            "image_url":  "https://tse1.mm.bing.net/th/id/OIP.DRYXEmRurLskNvHvqFtA8wHaIg?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-252",
+                            "category":  "Household",
+                            "product_name":  "Dishwash",
+                            "unit":  "500 ml Bottle",
+                            "price_pkr":  310,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP.cIyexY1cE5TLzvCvs83mpQHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-253",
+                            "category":  "Household",
+                            "product_name":  "Bleach",
+                            "unit":  "500 ml Bottle",
+                            "price_pkr":  220,
+                            "image_url":  "https://tse1.mm.bing.net/th/id/OIP.6bc2I2g6Z546cs9T_TwRjQHaNc?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-254",
+                            "category":  "Household",
+                            "product_name":  "Floor Cleaner",
+                            "unit":  "1 Litre",
+                            "price_pkr":  450,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP.QBtdaVDYOmFxWBiKwIJK8wHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-255",
+                            "category":  "Household",
+                            "product_name":  "Toilet Cleaner",
+                            "unit":  "500 ml",
+                            "price_pkr":  340,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP.rSAI69yPW0Q1UnAElrnGEAHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-256",
+                            "category":  "Household",
+                            "product_name":  "Glass Cleaner",
+                            "unit":  "500 ml Spray",
+                            "price_pkr":  320,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.I6qK7FfJiUl-0noQEM-p0gHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-257",
+                            "category":  "Household",
+                            "product_name":  "Tissue Box",
+                            "unit":  "100 Pulls",
+                            "price_pkr":  210,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.uu6mVA1UU5PCfuwgVzzn5wHaKe?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-258",
+                            "category":  "Household",
+                            "product_name":  "Toilet Roll",
+                            "unit":  "Pack of 4",
+                            "price_pkr":  320,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP.T-hD4Gx00gJ6-wRSaWYhNwHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-259",
+                            "category":  "Household",
+                            "product_name":  "Garbage Bags",
+                            "unit":  "Roll of 20",
+                            "price_pkr":  240,
+                            "image_url":  "https://tse2.mm.bing.net/th/id/OIP.BxxTQyx4ozlJRCXyw6yhAwHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-260",
+                            "category":  "Household",
+                            "product_name":  "Foil",
+                            "unit":  "1 Roll",
+                            "price_pkr":  380,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP._IWvYzKNx3_EKIv0C3VITgHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-261",
+                            "category":  "Household",
+                            "product_name":  "Cling Film",
+                            "unit":  "1 Roll",
+                            "price_pkr":  340,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP.1NzcWOrlq1qRVlbypUyY6QHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-262",
+                            "category":  "Household",
+                            "product_name":  "Insect Spray",
+                            "unit":  "400 ml Can",
+                            "price_pkr":  560,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP.TtAWqV6GoElqMOErW_c6xgHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-263",
+                            "category":  "Household",
+                            "product_name":  "Broom",
+                            "unit":  "1 pc",
+                            "price_pkr":  280,
+                            "image_url":  "https://tse2.mm.bing.net/th/id/OIP.oJXwBzif6aNsXYtn701thQHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-264",
+                            "category":  "Household",
+                            "product_name":  "Mop",
+                            "unit":  "1 pc",
+                            "price_pkr":  650,
+                            "image_url":  "https://tse1.mm.bing.net/th/id/OIP.xtK9bLXCDCGlMvgit3v7iwHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-265",
+                            "category":  "Baby Care",
+                            "product_name":  "Diapers",
+                            "unit":  "Medium Pack",
+                            "price_pkr":  1450,
+                            "image_url":  "https://tse1.mm.bing.net/th/id/OIP.ZIqELU4eFfTO_9VYUtKyNQHaLH?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-266",
+                            "category":  "Baby Care",
+                            "product_name":  "Baby Wipes",
+                            "unit":  "72 Wipes Pack",
+                            "price_pkr":  320,
+                            "image_url":  "https://tse1.mm.bing.net/th/id/OIP.fZXU0nqkyANGRL3_zKlMxwHaIy?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-267",
+                            "category":  "Baby Care",
+                            "product_name":  "Baby Lotion",
+                            "unit":  "200 ml",
+                            "price_pkr":  480,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.1N4XXBCjKa6qiHHYUB9UnQHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-268",
+                            "category":  "Baby Care",
+                            "product_name":  "Baby Shampoo",
+                            "unit":  "200 ml",
+                            "price_pkr":  490,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.unqxOKO4bLBzBQVNNygf8QHaIN?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-269",
+                            "category":  "Baby Care",
+                            "product_name":  "Infant Cereal",
+                            "unit":  "175 g Box",
+                            "price_pkr":  460,
+                            "image_url":  "https://tse1.mm.bing.net/th/id/OIP.YwLQda0Zb53Vs1wn8tQUEAHaES?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-270",
+                            "category":  "Baby Care",
+                            "product_name":  "Feeder",
+                            "unit":  "250 ml Bottle",
+                            "price_pkr":  380,
+                            "image_url":  "https://tse1.mm.bing.net/th/id/OIP.KAgGXMmEihAeofEw0OWU4AHaLH?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-271",
+                            "category":  "Crockery & Home",
+                            "product_name":  "Plates",
+                            "unit":  "Set of 6",
+                            "price_pkr":  1650,
+                            "image_url":  "https://tse2.mm.bing.net/th/id/OIP.-A3v0KjrzLLme7ccn7G8CQHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-272",
+                            "category":  "Crockery & Home",
+                            "product_name":  "Glasses",
+                            "unit":  "Set of 6",
+                            "price_pkr":  1100,
+                            "image_url":  "https://tse2.mm.bing.net/th/id/OIP.n8CB-jQWRLZk5vrubOIxMwHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-273",
+                            "category":  "Crockery & Home",
+                            "product_name":  "Mugs",
+                            "unit":  "1 pc",
+                            "price_pkr":  450,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.Vdc66DRsHDucoxhwJso64gHaKX?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Karachi gift/crockery market rate"
+                        },
+                        {
+                            "item_id":  "ex-274",
+                            "category":  "Crockery & Home",
+                            "product_name":  "Cooking Pots",
+                            "unit":  "1 pc",
+                            "price_pkr":  2400,
+                            "image_url":  "https://tse2.mm.bing.net/th/id/OIP.pFWd0XHOPIWH6xLkHfaXdgHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-275",
+                            "category":  "Crockery & Home",
+                            "product_name":  "Frying Pan",
+                            "unit":  "Non-Stick",
+                            "price_pkr":  1650,
+                            "image_url":  "https://tse2.mm.bing.net/th/id/OIP.ZWDVkZ30zZBV9KKuCam-kgHaHA?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-276",
+                            "category":  "Crockery & Home",
+                            "product_name":  "Pressure Cooker",
+                            "unit":  "5 Litre",
+                            "price_pkr":  5800,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.jI2cYKgFUqs1hD4OEY9bzwHaHt?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-277",
+                            "category":  "Crockery & Home",
+                            "product_name":  "Lunch Box",
+                            "unit":  "1 pc",
+                            "price_pkr":  480,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP.VBmYAfNzDI7Hp3hvB8qiQwHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-278",
+                            "category":  "Crockery & Home",
+                            "product_name":  "Water Bottle",
+                            "unit":  "1 Litre",
+                            "price_pkr":  450,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP.JtBgQ5q3fbj4gF6Q7JsTjQHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-279",
+                            "category":  "Crockery & Home",
+                            "product_name":  "Bedsheet",
+                            "unit":  "Double Set",
+                            "price_pkr":  2200,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.XfBkdJr6NfUXR3MB1p1PJgHaJG?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-280",
+                            "category":  "Crockery & Home",
+                            "product_name":  "Towel",
+                            "unit":  "Bath Size",
+                            "price_pkr":  850,
+                            "image_url":  "https://tse1.mm.bing.net/th/id/OIP.tPSz5p-8xvjp5O3E_9kqTgAAAA?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-281",
+                            "category":  "Clothing & Shoes",
+                            "product_name":  "Sabiha\u0027s (Women)",
+                            "unit":  "1 Suit",
+                            "price_pkr":  3200,
+                            "image_url":  "https://tse2.mm.bing.net/th/id/OIP.O0SfuPP63aQHxSAuaXC5FAHaJQ?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-282",
+                            "category":  "Clothing & Shoes",
+                            "product_name":  "Buraaq (Men)",
+                            "unit":  "1 Kurta",
+                            "price_pkr":  2800,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP.PsJtuce-ZpRd2mCeGnuUAAHaEK?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-283",
+                            "category":  "Clothing & Shoes",
+                            "product_name":  "Khilkariyan (Kids)",
+                            "unit":  "1 Outfit",
+                            "price_pkr":  1950,
+                            "image_url":  "https://tse1.mm.bing.net/th/id/OIP.78ZbcyBVCpS7WMykgOzP1gHaJQ?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-284",
+                            "category":  "Clothing & Shoes",
+                            "product_name":  "Shoes",
+                            "unit":  "1 Pair",
+                            "price_pkr":  2600,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.9ns_p4AbYcy7QaHdjOaIOQAAAA?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-285",
+                            "category":  "Clothing & Shoes",
+                            "product_name":  "Slippers",
+                            "unit":  "1 Pair",
+                            "price_pkr":  750,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.nOKQQNfwfBYzlkPzWN9jbAHaGy?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-286",
+                            "category":  "Stationery & Toys",
+                            "product_name":  "Notebook",
+                            "unit":  "1 pc",
+                            "price_pkr":  160,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP.qw4Vr8FIy_39-5ioHlahHQHaEK?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi stationery rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-287",
+                            "category":  "Stationery & Toys",
+                            "product_name":  "Pen",
+                            "unit":  "Pack of 5",
+                            "price_pkr":  150,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP.PV53WO-FmqgvcFFkdAu5DgHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi stationery rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-288",
+                            "category":  "Stationery & Toys",
+                            "product_name":  "Pencil",
+                            "unit":  "Box of 12",
+                            "price_pkr":  220,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.3-s9mOg689_qEde-XluhjgHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi stationery rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-289",
+                            "category":  "Stationery & Toys",
+                            "product_name":  "School Bag",
+                            "unit":  "1 pc",
+                            "price_pkr":  1850,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.I2L169pTdlaogzGMWWXJfgHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi retail rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-290",
+                            "category":  "Stationery & Toys",
+                            "product_name":  "Geometry Box",
+                            "unit":  "1 Box",
+                            "price_pkr":  320,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.k6NKAviFH-qfIzzaw4iPXAHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi stationery rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-291",
+                            "category":  "Stationery & Toys",
+                            "product_name":  "Toys",
+                            "unit":  "1 Set",
+                            "price_pkr":  650,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP.5jL_mhOvHDFhbz9hBzgnKgHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi toy/gift rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-292",
+                            "category":  "Pharmacy & Pet",
+                            "product_name":  "First Aid Items",
+                            "unit":  "First Aid Kit",
+                            "price_pkr":  550,
+                            "image_url":  "https://tse2.mm.bing.net/th/id/OIP.2DWQjv6sdgfMUENiozB0NQHaFj?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi pharmacy rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-293",
+                            "category":  "Pharmacy & Pet",
+                            "product_name":  "Vitamins",
+                            "unit":  "30 Tablets",
+                            "price_pkr":  780,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP.-a1I28Iv-A_G7dM1N_JFmAHaD4?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi pharmacy rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-294",
+                            "category":  "Pharmacy & Pet",
+                            "product_name":  "Cat Food",
+                            "unit":  "1.2 kg Pack",
+                            "price_pkr":  1450,
+                            "image_url":  "https://tse4.mm.bing.net/th/id/OIP.oq7TOJc02pPRqMp1eHrxeAHaHa?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi pet store rate (blank in Excel)"
+                        },
+                        {
+                            "item_id":  "ex-295",
+                            "category":  "Pharmacy & Pet",
+                            "product_name":  "Bird Feed",
+                            "unit":  "1 kg Pack",
+                            "price_pkr":  280,
+                            "image_url":  "https://tse3.mm.bing.net/th/id/OIP.BYHV0u8euimhA3Tn95XBDgHaJ4?w=320&h=320&c=7&rs=1&p=0",
+                            "source_or_notes":  "Estimated Karachi pet store rate (blank in Excel)"
+                        }
+                    ]
+}

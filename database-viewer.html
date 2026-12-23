@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bakala Express — SQL Database Table Viewer (116 Completed Orders)</title>
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .db-header-stats {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+    .db-chart-card {
+      background: var(--color-surface);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-md);
+      padding: 16px 18px;
+      margin-bottom: 20px;
+      box-shadow: var(--shadow-xs);
+    }
+    .db-chart-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+    }
+    .db-chart-head h2 {
+      margin: 0;
+      font-size: 15px;
+      font-weight: 800;
+    }
+    .db-legend {
+      display: flex;
+      gap: 14px;
+      font-size: 12px;
+      color: var(--color-text-secondary);
+      flex-wrap: wrap;
+    }
+    .db-legend-dot {
+      display: inline-block;
+      width: 10px;
+      height: 10px;
+      border-radius: 3px;
+      margin-right: 5px;
+      vertical-align: middle;
+    }
+    .hour-bars {
+      display: grid;
+      grid-template-columns: repeat(15, 1fr);
+      gap: 6px;
+      align-items: end;
+      height: 126px;
+      padding-top: 18px;
+    }
+    .hour-bar-col {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      height: 100%;
+      justify-content: flex-end;
+      gap: 4px;
+    }
+    .hour-bar-val {
+      font-size: 10.5px;
+      font-weight: 700;
+      color: var(--color-text-secondary);
+    }
+    .hour-bar-fill {
+      width: 100%;
+      max-width: 34px;
+      border-radius: 6px 6px 2px 2px;
+      background: #cbd5d0;
+      transition: height 200ms ease;
+      min-height: 4px;
+    }
+    .hour-bar-fill--peak {
+      background: var(--color-primary);
+    }
+    .hour-bar-lbl {
+      font-size: 10px;
+      color: var(--color-text-muted);
+      font-family: var(--font-mono);
+    }
+    .db-table-wrap {
+      background: var(--color-surface);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-xs);
+      overflow: hidden;
+    }
+    .db-table-scroll {
+      overflow-x: auto;
+      max-height: 62vh;
+    }
+    table.sql-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12.5px;
+      text-align: left;
+    }
+    table.sql-table thead th {
+      position: sticky;
+      top: 0;
+      z-index: 2;
+      background: var(--color-forest);
+      color: #ffffff;
+      font-weight: 700;
+      padding: 10px 12px;
+      white-space: nowrap;
+      font-size: 11.5px;
+      letter-spacing: 0.02em;
+    }
+    table.sql-table tbody td {
+      padding: 9px 12px;
+      border-bottom: 1px solid var(--color-border);
+      vertical-align: middle;
+      white-space: nowrap;
+    }
+    table.sql-table tbody tr:hover {
+      background: #f4faf6;
+    }
+    table.sql-table tbody tr:nth-child(even) {
+      background: #fafbfa;
+    }
+    table.sql-table tbody tr:nth-child(even):hover {
+      background: #f0f9f3;
+    }
+    .td-wrap {
+      white-space: normal !important;
+      min-width: 180px;
+      max-width: 280px;
+    }
+    .td-mono {
+      font-family: var(--font-mono);
+      font-size: 12px;
+    }
+    .td-num {
+      text-align: right;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+    }
+    .td-thumb {
+      width: 36px;
+      height: 36px;
+      border-radius: 6px;
+      object-fit: cover;
+      border: 1px solid var(--color-border);
+    }
+    .db-filters {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      align-items: center;
+      margin-bottom: 14px;
+    }
+    .db-filters select {
+      min-height: 40px;
+      padding: 7px 10px;
+      border: 1px solid var(--color-border-strong);
+      border-radius: var(--radius-sm);
+      background: var(--color-surface);
+      font-size: 13px;
+    }
+    .items-detail-box {
+      background: var(--color-surface-alt);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-sm);
+      padding: 10px 12px;
+      margin-top: 8px;
+    }
+    @media (max-width: 960px) {
+      .db-header-stats { grid-template-columns: repeat(2, 1fr); }
+      .hour-bars { gap: 3px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="app-header">
+    <div class="container app-header__inner">
+      <a href="database-viewer.html" class="brand">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none">
+            <rect width="32" height="32" rx="9" fill="currentColor"/>
+            <ellipse cx="16" cy="11" rx="8" ry="3.2" stroke="#fff" stroke-width="2"/>
+            <path d="M8 11v5c0 1.8 3.6 3.2 8 3.2s8-1.4 8-3.2v-5M8 16v5c0 1.8 3.6 3.2 8 3.2s8-1.4 8-3.2v-5" stroke="#fff" stroke-width="2"/>
+          </svg>
+        </span>
+        <span class="brand__text">
+          <span class="brand__name">Bakala Express &middot; Database Viewer</span>
+          <span class="brand__tagline">bakala_express_pilot.sql &middot; Interactive Table Explorer</span>
+        </span>
+      </a>
+      <div class="portal-topbar-meta">
+        <a href="index.html" target="_blank" rel="noopener" class="portal-link">Customer App ↗</a>
+        <a href="seller.html" target="_blank" rel="noopener" class="portal-link portal-link--seller">Seller Panel ↗</a>
+        <a href="rider.html" target="_blank" rel="noopener" class="portal-link portal-link--rider">Rider App ↗</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="db-root" class="app-main container"></main>
+
+  <!-- Order Line Items Modal -->
+  <div class="modal-backdrop" id="order-items-modal" hidden role="dialog" aria-modal="true">
+    <div class="modal-card" style="max-width:540px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;">
+        <h2 id="modal-order-title" style="margin:0;">Order Details</h2>
+        <button type="button" class="icon-btn" id="btn-close-order-modal" aria-label="Close">&times;</button>
+      </div>
+      <div id="modal-order-body" style="margin-top:12px;font-size:13.5px;"></div>
+    </div>
+  </div>
+
+  <script src="db-viewer-data.js"></script>
+  <script>
+    (function () {
+      'use strict';
+
+      const db = window.BAKALA_SQL_DB;
+      if (!db) {
+        document.getElementById('db-root').innerHTML =
+          '<div class="error-state"><h2>db-viewer-data.js not found</h2><p>Make sure db-viewer-data.js is in the same folder as database-viewer.html.</p></div>';
+        return;
+      }
+
+      const state = {
+        table: 'orders',
+        search: '',
+        dateFilter: 'ALL',
+        windowFilter: 'ALL'
+      };
+
+      const esc = (s) =>
+        String(s ?? '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+
+      const pkr = (n) => 'Rs. ' + Number(n || 0).toLocaleString('en-PK');
+
+      function getHour(ts) {
+        const m = String(ts || '').match(/\s(\d{2}):/);
+        return m ? parseInt(m[1], 10) : -1;
+      }
+
+      function getWindowLabel(ts) {
+        const h = getHour(ts);
+        if (h >= 11 && h < 13) return 'Morning Peak (11 AM–1 PM)';
+        if (h >= 16 && h < 22) return 'Evening Peak (4 PM–10 PM)';
+        return 'Off-Peak';
+      }
+
+      function getFilteredRows() {
+        const q = state.search.trim().toLowerCase();
+        const rows = db[state.table] || [];
+        return rows.filter((row) => {
+          if (state.table === 'orders') {
+            if (state.dateFilter !== 'ALL' && !String(row.created_at).startsWith(state.dateFilter)) return false;
+            if (state.windowFilter !== 'ALL') {
+              const h = getHour(row.created_at);
+              if (state.windowFilter === 'MORNING' && !(h >= 11 && h < 13)) return false;
+              if (state.windowFilter === 'EVENING' && !(h >= 16 && h < 22)) return false;
+              if (state.windowFilter === 'OFFPEAK' && ((h >= 11 && h < 13) || (h >= 16 && h < 22))) return false;
+            }
+          }
+          if (!q) return true;
+          return Object.values(row).some((v) => String(v ?? '').toLowerCase().includes(q));
+        });
+      }
+
+      function exportCsv(rows) {
+        if (!rows.length) return;
+        const headers = Object.keys(rows[0]);
+        const cell = (v) => '"' + String(v ?? '').replace(/"/g, '""') + '"';
+        const csv = [headers.join(','), ...rows.map((r) => headers.map((h) => cell(r[h])).join(','))].join('\r\n');
+        const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = `bakala_express_${state.table}.csv`;
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        setTimeout(() => URL.revokeObjectURL(url), 1000);
+      }
+
+      function renderHourlyChart() {
+        const counts = {};
+        for (let h = 8; h <= 22; h++) counts[h] = 0;
+        db.orders.forEach((o) => {
+          const h = getHour(o.created_at);
+          if (counts[h] !== undefined) counts[h]++;
+        });
+        const maxVal = Math.max(1, ...Object.values(counts));
+
+        const barsHtml = Object.keys(counts)
+          .map((hk) => {
+            const h = Number(hk);
+            const c = counts[h];
+            const pct = Math.round((c / maxVal) * 100);
+            const isPeak = (h >= 11 && h < 13) || (h >= 16 && h < 22);
+            const lbl = h === 12 ? '12p' : h > 12 ? `${h - 12}p` : `${h}a`;
+            return `
+              <div class="hour-bar-col" title="${lbl}: ${c} completed orders">
+                <span class="hour-bar-val">${c || ''}</span>
+                <div class="hour-bar-fill ${isPeak ? 'hour-bar-fill--peak' : ''}" style="height:${Math.max(4, pct)}%;"></div>
+                <span class="hour-bar-lbl">${lbl}</span>
+              </div>
+            `;
+          })
+          .join('');
+
+        return `
+          <section class="db-chart-card">
+            <div class="db-chart-head">
+              <h2>Completed Orders by Hour of Day (Dec 5 – Dec 23, 2026 PKT)</h2>
+              <div class="db-legend">
+                <span><span class="db-legend-dot" style="background:var(--color-primary);"></span>Peak Windows (11 AM–1 PM &amp; 4 PM–10 PM)</span>
+                <span><span class="db-legend-dot" style="background:#cbd5d0;"></span>Off-Peak Hours</span>
+              </div>
+            </div>
+            <div class="hour-bars">${barsHtml}</div>
+          </section>
+        `;
+      }
+
+      function renderTableHtml(rows) {
+        if (!rows.length) {
+          return '<div class="empty-state"><h2>No matching rows</h2><p>Try clearing your search or filter.</p></div>';
+        }
+
+        if (state.table === 'orders') {
+          return `
+            <table class="sql-table">
+              <thead>
+                <tr>
+                  <th>order_id</th>
+                  <th>created_at (PKT)</th>
+                  <th>time_window</th>
+                  <th>vendor</th>
+                  <th>customer</th>
+                  <th>gps_location</th>
+                  <th>rider</th>
+                  <th>status</th>
+                  <th>subtotal</th>
+                  <th>delivery_fee</th>
+                  <th>discount</th>
+                  <th>total_pkr</th>
+                  <th>rating</th>
+                  <th>items</th>
+                </tr>
+              </thead>
+              <tbody>
+                ${rows
+                  .map((o) => {
+                    const win = getWindowLabel(o.created_at);
+                    const badgeCls = win.startsWith('Off') ? 'status-badge--closed' : 'status-badge--open';
+                    const mapUrl = `https://www.google.com/maps?q=${encodeURIComponent(`${o.customer_lat},${o.customer_lng}`)}`;
+                    const itemCnt = db.order_items.filter((i) => i.order_id === o.order_id).length;
+                    return `
+                      <tr>
+                        <td class="td-mono"><strong>${esc(o.order_id)}</strong></td>
+                        <td class="td-mono">${esc(o.created_at)}</td>
+                        <td><span class="status-badge ${badgeCls}">${esc(win)}</span></td>
+                        <td class="td-wrap"><strong>${esc(o.vendor_name)}</strong> <span class="muted">(${esc(o.vendor_id)})</span></td>
+                        <td class="td-wrap"><strong>${esc(o.customer_name)}</strong><br><span class="muted">${esc(o.customer_phone)}</span></td>
+                        <td class="td-mono"><a href="${esc(mapUrl)}" target="_blank" rel="noopener">${o.customer_lat}, ${o.customer_lng} ↗</a></td>
+                        <td>${esc(o.rider_name)}</td>
+                        <td><span class="status-badge status-badge--delivered">${esc(o.status)}</span></td>
+                        <td class="td-num">${pkr(o.subtotal_pkr)}</td>
+                        <td class="td-num">${pkr(o.delivery_fee_pkr)}</td>
+                        <td class="td-num">${o.discount_pkr ? '-' + pkr(o.discount_pkr) : '—'}</td>
+                        <td class="td-num">${pkr(o.total_pkr)}</td>
+                        <td>${'★'.repeat(o.customer_rating || 5)}</td>
+                        <td><button type="button" class="btn btn--secondary btn--sm" data-view-order="${esc(o.order_id)}">${itemCnt} items</button></td>
+                      </tr>
+                    `;
+                  })
+                  .join('')}
+              </tbody>
+            </table>
+          `;
+        }
+
+        if (state.table === 'order_items') {
+          return `
+            <table class="sql-table">
+              <thead>
+                <tr>
+                  <th>order_item_id</th>
+                  <th>order_id</th>
+                  <th>product_id</th>
+                  <th>product_name</th>
+                  <th>category</th>
+                  <th>unit</th>
+                  <th>unit_price_pkr</th>
+                  <th>quantity</th>
+                  <th>line_total_pkr</th>
+                </tr>
+              </thead>
+              <tbody>
+                ${rows
+                  .map(
+                    (i) => `
+                      <tr>
+                        <td class="td-mono">${i.order_item_id}</td>
+                        <td class="td-mono"><strong>${esc(i.order_id)}</strong></td>
+                        <td class="td-mono">${esc(i.product_id)}</td>
+                        <td class="td-wrap"><strong>${esc(i.product_name)}</strong></td>
+                        <td>${esc(i.category)}</td>
+                        <td>${esc(i.unit)}</td>
+                        <td class="td-num">${pkr(i.unit_price_pkr)}</td>
+                        <td class="td-num">${i.quantity}</td>
+                        <td class="td-num">${pkr(i.line_total_pkr)}</td>
+                      </tr>
+                    `
+                  )
+                  .join('')}
+              </tbody>
+            </table>
+          `;
+        }
+
+        if (state.table === 'vendors') {
+          return `
+            <table class="sql-table">
+              <thead>
+                <tr>
+                  <th>vendor_id</th>
+                  <th>shop_name</th>
+                  <th>category</th>
+                  <th>operating_hours</th>
+                  <th>peak_hours</th>
+                  <th>completed_orders</th>
+                  <th>total_sales_pkr</th>
+                </tr>
+              </thead>
+              <tbody>
+                ${rows
+                  .map((v) => {
+                    const vOrders = db.orders.filter((o) => o.vendor_id === v.vendor_id);
+                    const sales = vOrders.reduce((s, o) => s + o.subtotal_pkr, 0);
+                    return `
+                      <tr>
+                        <td class="td-mono"><strong>${esc(v.vendor_id)}</strong></td>
+                        <td><strong>${esc(v.shop_name)}</strong></td>
+                        <td>${esc(v.category)}</td>
+                        <td>${esc(v.operating_hours)}</td>
+                        <td>${esc(v.peak_hours)}</td>
+                        <td class="td-num">${vOrders.length}</td>
+                        <td class="td-num">${pkr(sales)}</td>
+                      </tr>
+                    `;
+                  })
+                  .join('')}
+              </tbody>
+            </table>
+          `;
+        }
+
+        if (state.table === 'products') {
+          return `
+            <table class="sql-table">
+              <thead>
+                <tr>
+                  <th>photo</th>
+                  <th>product_id</th>
+                  <th>category</th>
+                  <th>product_name</th>
+                  <th>unit</th>
+                  <th>price_pkr</th>
+                </tr>
+              </thead>
+              <tbody>
+                ${rows
+                  .map(
+                    (p) => `
+                      <tr>
+                        <td><img class="td-thumb" src="${esc(p.image_url)}" alt="${esc(p.product_name)}" loading="lazy" referrerpolicy="no-referrer" /></td>
+                        <td class="td-mono">${esc(p.product_id)}</td>
+                        <td>${esc(p.category)}</td>
+                        <td class="td-wrap"><strong>${esc(p.product_name)}</strong></td>
+                        <td>${esc(p.unit)}</td>
+                        <td class="td-num">${pkr(p.price_pkr)}</td>
+                      </tr>
+                    `
+                  )
+                  .join('')}
+              </tbody>
+            </table>
+          `;
+        }
+
+        if (state.table === 'customers') {
+          return `
+            <table class="sql-table">
+              <thead>
+                <tr>
+                  <th>customer_id</th>
+                  <th>full_name</th>
+                  <th>phone</th>
+                  <th>default_address</th>
+                  <th>gps_pin</th>
+                  <th>orders_placed</th>
+                  <th>total_spent_pkr</th>
+                </tr>
+              </thead>
+              <tbody>
+                ${rows
+                  .map((c) => {
+                    const cOrders = db.orders.filter((o) => o.customer_id === c.customer_id);
+                    const spent = cOrders.reduce((s, o) => s + o.total_pkr, 0);
+                    const mapUrl = `https://www.google.com/maps?q=${encodeURIComponent(`${c.last_lat},${c.last_lng}`)}`;
+                    return `
+                      <tr>
+                        <td class="td-mono"><strong>${esc(c.customer_id)}</strong></td>
+                        <td><strong>${esc(c.full_name)}</strong></td>
+                        <td class="td-mono">${esc(c.phone)}</td>
+                        <td class="td-wrap">${esc(c.default_address)}</td>
+                        <td class="td-mono"><a href="${esc(mapUrl)}" target="_blank" rel="noopener">${c.last_lat}, ${c.last_lng} ↗</a></td>
+                        <td class="td-num">${cOrders.length}</td>
+                        <td class="td-num">${pkr(spent)}</td>
+                      </tr>
+                    `;
+                  })
+                  .join('')}
+              </tbody>
+            </table>
+          `;
+        }
+
+        // riders
+        return `
+          <table class="sql-table">
+            <thead>
+              <tr>
+                <th>rider_id</th>
+                <th>full_name</th>
+                <th>phone</th>
+                <th>vehicle_info</th>
+                <th>completed_deliveries</th>
+                <th>cod_collected_pkr</th>
+              </tr>
+            </thead>
+            <tbody>
+              ${rows
+                .map((r) => {
+                  const rOrders = db.orders.filter((o) => o.rider_id === r.rider_id);
+                  const cod = rOrders.reduce((s, o) => s + o.total_pkr, 0);
+                  const digits = String(r.phone || '').replace(/\D/g, '');
+                  const masked = digits.length >= 6 ? `${digits.slice(0, 4)}-*****${digits.slice(-2)}` : r.phone;
+                  return `
+                    <tr>
+                      <td class="td-mono"><strong>${esc(r.rider_id)}</strong></td>
+                      <td><strong>${esc(r.full_name)}</strong></td>
+                      <td class="td-mono">${esc(masked)}</td>
+                      <td>${esc(r.vehicle_info)}</td>
+                      <td class="td-num">${rOrders.length}</td>
+                      <td class="td-num">${pkr(cod)}</td>
+                    </tr>
+                  `;
+                })
+                .join('')}
+            </tbody>
+          </table>
+        `;
+      }
+
+      function render() {
+        const morningCnt = db.orders.filter((o) => {
+          const h = getHour(o.created_at);
+          return h >= 11 && h < 13;
+        }).length;
+        const eveningCnt = db.orders.filter((o) => {
+          const h = getHour(o.created_at);
+          return h >= 16 && h < 22;
+        }).length;
+        const totalGmv = db.orders.reduce((s, o) => s + o.total_pkr, 0);
+        const avgOrder = Math.round(totalGmv / db.orders.length);
+        const minOrder = Math.min(...db.orders.map((o) => o.total_pkr));
+        const maxOrder = Math.max(...db.orders.map((o) => o.total_pkr));
+
+        const uniqueDates = [...new Set(db.orders.map((o) => String(o.created_at).slice(0, 10)))];
+        const filteredRows = getFilteredRows();
+
+        const tabs = [
+          { key: 'orders', label: `orders (${db.orders.length})` },
+          { key: 'order_items', label: `order_items (${db.order_items.length})` },
+          { key: 'vendors', label: `vendors (${db.vendors.length})` },
+          { key: 'products', label: `products (${db.products.length})` },
+          { key: 'customers', label: `customers (${db.customers.length})` },
+          { key: 'riders', label: `riders (${db.riders.length})` }
+        ];
+
+        const orderFiltersHtml =
+          state.table === 'orders'
+            ? `
+              <select id="filter-date" aria-label="Filter by date">
+                <option value="ALL">All Dates (Dec 5 – Dec 23)</option>
+                ${uniqueDates
+                  .map((d) => `<option value="${esc(d)}" ${state.dateFilter === d ? 'selected' : ''}>${esc(d)}</option>`)
+                  .join('')}
+              </select>
+              <select id="filter-window" aria-label="Filter by time window">
+                <option value="ALL" ${state.windowFilter === 'ALL' ? 'selected' : ''}>All Hours (${db.orders.length})</option>
+                <option value="MORNING" ${state.windowFilter === 'MORNING' ? 'selected' : ''}>Morning Peak 11 AM–1 PM (${morningCnt})</option>
+                <option value="EVENING" ${state.windowFilter === 'EVENING' ? 'selected' : ''}>Evening Peak 4 PM–10 PM (${eveningCnt})</option>
+                <option value="OFFPEAK" ${state.windowFilter === 'OFFPEAK' ? 'selected' : ''}>Off-Peak (${db.orders.length - morningCnt - eveningCnt})</option>
+              </select>
+            `
+            : '';
+
+        document.getElementById('db-root').innerHTML = `
+          <div class="section-head">
+            <div>
+              <span class="muted" style="font-size:12.5px;">SQL Table Explorer &middot; Dec 5 – Dec 23, 2026 &middot; Flat Rs. 30 Delivery &middot; Range ${pkr(minOrder)}–${pkr(maxOrder)}</span>
+              <h1 style="margin:2px 0 0;font-size:23px;">Bakala Express Pilot Database</h1>
+            </div>
+            <button type="button" class="btn btn--primary btn--sm" id="btn-export-csv">⬇ Export Current Table (CSV / Excel)</button>
+          </div>
+
+          <div class="db-header-stats">
+            <div class="kpi-card kpi-card--accent">
+              <div class="kpi-card__label">Completed Orders</div>
+              <div class="kpi-card__value">${db.orders.length}</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-card__label">Total GMV</div>
+              <div class="kpi-card__value">${pkr(totalGmv)}</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-card__label">Avg Order Value</div>
+              <div class="kpi-card__value">${pkr(avgOrder)}</div>
+            </div>
+            <div class="kpi-card kpi-card--warn">
+              <div class="kpi-card__label">11 AM – 1 PM Peak</div>
+              <div class="kpi-card__value">${morningCnt} <span class="muted" style="font-size:13px;">(${Math.round((morningCnt * 100) / db.orders.length)}%)</span></div>
+            </div>
+            <div class="kpi-card kpi-card--accent">
+              <div class="kpi-card__label">4 PM – 10 PM Peak</div>
+              <div class="kpi-card__value">${eveningCnt} <span class="muted" style="font-size:13px;">(${Math.round((eveningCnt * 100) / db.orders.length)}%)</span></div>
+            </div>
+          </div>
+
+          ${renderHourlyChart()}
+
+          <div class="chip-row" role="tablist" aria-label="Database tables">
+            ${tabs
+              .map(
+                (t) => `
+                  <button type="button" class="filter-chip ${state.table === t.key ? 'is-active' : ''}" data-table="${t.key}">
+                    ${esc(t.label)}
+                  </button>
+                `
+              )
+              .join('')}
+          </div>
+
+          <div class="db-filters">
+            <div class="search-box" style="max-width:360px;">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+              <input type="text" id="db-search" value="${esc(state.search)}" placeholder="Search inside ${esc(state.table)}..." autocomplete="off" />
+            </div>
+            ${orderFiltersHtml}
+            <span class="muted" style="margin-left:auto;font-size:13px;">Showing <strong>${filteredRows.length}</strong> row${filteredRows.length === 1 ? '' : 's'}</span>
+          </div>
+
+          <div class="db-table-wrap">
+            <div class="db-table-scroll">
+              ${renderTableHtml(filteredRows)}
+            </div>
+          </div>
+        `;
+
+        // Bind interactive controls
+        document.getElementById('btn-export-csv').addEventListener('click', () => exportCsv(filteredRows));
+
+        const searchEl = document.getElementById('db-search');
+        searchEl.addEventListener('input', (e) => {
+          state.search = e.target.value;
+          const pos = e.target.selectionStart;
+          render();
+          const ref = document.getElementById('db-search');
+          if (ref) {
+            ref.focus();
+            ref.setSelectionRange(pos, pos);
+          }
+        });
+
+        const dateEl = document.getElementById('filter-date');
+        if (dateEl) {
+          dateEl.addEventListener('change', (e) => {
+            state.dateFilter = e.target.value;
+            render();
+          });
+        }
+
+        const winEl = document.getElementById('filter-window');
+        if (winEl) {
+          winEl.addEventListener('change', (e) => {
+            state.windowFilter = e.target.value;
+            render();
+          });
+        }
+      }
+
+      function openOrderModal(orderId) {
+        const order = db.orders.find((o) => o.order_id === orderId);
+        if (!order) return;
+        const items = db.order_items.filter((i) => i.order_id === orderId);
+        const mapUrl = `https://www.google.com/maps?q=${encodeURIComponent(`${order.customer_lat},${order.customer_lng}`)}`;
+
+        document.getElementById('modal-order-title').textContent = `${order.order_id} — ${order.vendor_name}`;
+        document.getElementById('modal-order-body').innerHTML = `
+          <div><strong>Customer:</strong> ${esc(order.customer_name)} (${esc(order.customer_phone)})</div>
+          <div style="margin-top:4px;"><strong>Address:</strong> ${esc(order.delivery_address)}</div>
+          <div style="margin-top:4px;"><strong>GPS Pin:</strong> <span class="gps-coords">${order.customer_lat}, ${order.customer_lng}</span> <a href="${esc(mapUrl)}" target="_blank" rel="noopener">Open Google Maps ↗</a></div>
+          <div style="margin-top:4px;"><strong>Rider:</strong> ${esc(order.rider_name)} (${esc(order.rider_id)})</div>
+          <div style="margin-top:4px;"><strong>Timeline:</strong> Placed ${esc(order.created_at)} &rarr; Delivered ${esc(order.delivered_at)}</div>
+          <div class="items-detail-box">
+            <strong>Line Items (${items.length}):</strong>
+            <ul style="margin:6px 0 0;padding-left:18px;">
+              ${items.map((i) => `<li>${i.quantity} &times; <strong>${esc(i.product_name)}</strong> (${esc(i.unit)}) &mdash; ${pkr(i.line_total_pkr)}</li>`).join('')}
+            </ul>
+          </div>
+          <div style="margin-top:10px;display:flex;justify-content:space-between;font-weight:700;">
+            <span>Total Paid (${esc(order.payment_method)})${order.promo_code ? ' · ' + esc(order.promo_code) : ''}</span>
+            <span>${pkr(order.total_pkr)}</span>
+          </div>
+        `;
+        document.getElementById('order-items-modal').hidden = false;
+      }
+
+      document.addEventListener('click', (e) => {
+        const tabBtn = e.target.closest('[data-table]');
+        if (tabBtn) {
+          state.table = tabBtn.getAttribute('data-table');
+          state.search = '';
+          render();
+          return;
+        }
+        const viewBtn = e.target.closest('[data-view-order]');
+        if (viewBtn) {
+          openOrderModal(viewBtn.getAttribute('data-view-order'));
+        }
+      });
+
+      const modal = document.getElementById('order-items-modal');
+      document.getElementById('btn-close-order-modal').addEventListener('click', () => (modal.hidden = true));
+      modal.addEventListener('click', (e) => {
+        if (e.target === modal) modal.hidden = true;
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') modal.hidden = true;
+      });
+
+      render();
+    })();
+  </script>
+</body>
+</html>
